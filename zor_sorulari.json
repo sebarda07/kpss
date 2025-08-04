@@ -1,0 +1,22 @@
+{
+    "zor": {
+        "zor": [
+            {
+                "category": "zor",
+                "difficulty": "zor",
+                "topic": "ticaret",
+                "question": "Türkiye'nin 'transit ticaret' potansiyelini artıran temel faktör aşağıdakilerden hangisidir?",
+                "options": [
+                    "Asya ve Avrupa arasında köprü konumunda olması",
+                    "Kendi üretiminin fazla olması",
+                    "Nüfusunun genç ve dinamik olması",
+                    "İç pazarının geniş olması",
+                    "Komşu ülkelerle iyi ilişkiler kurması"
+                ],
+                "correct_answer": "Asya ve Avrupa arasında köprü konumunda olması",
+                "hint": "Transit ticaret, bir ülkenin coğrafi konumunun sunduğu bir avantajdır.",
+                "wrong_answer_explanation": "Transit ticaret, bir ülkenin iki veya daha fazla bölge arasında mal geçişine imkan sağlamasıdır. Türkiye'nin Asya ve Avrupa kıtaları arasında bir köprü konumunda olması, önemli enerji ve ticaret yolları üzerinde bulunması, transit ticaret potansiyelini artıran temel faktördür. Diğerleri dolaylı veya farklı ticaret türleriyle ilgilidir."
+            }
+        ]
+    }
+}

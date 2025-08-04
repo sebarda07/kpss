@@ -1,0 +1,884 @@
+[
+    {
+        "name_surname": "Ahmet Yesevi",
+        "birth_date": "1093",
+        "era": "Osmanlı İmparatorluğu (Öncü Dönem)",
+        "biography": "Türkistan coğrafyasında yaşamış, Hoca Ahmet Yesevi olarak bilinen büyük Türk mutasavvıfı ve şairidir. Yesevilik tarikatının kurucusudur. Anadolu'nun Türkleşmesi ve İslamlaşmasında önemli rol oynamıştır. Hikmetleriyle tanınır.",
+        "feature": "Yesevilik tarikatının kurucusu, 'Divan-ı Hikmet' eseri, Türk-İslam sentezinin öncüsü."
+    },
+    {
+        "name_surname": "Mevlana Celaleddin Rumi",
+        "birth_date": "1207",
+        "era": "Osmanlı İmparatorluğu (Öncü Dönem)",
+        "biography": "Büyük İslam alimi, mutasavvıf ve şairdir. 'Mesnevi' adlı eseriyle tanınır. Hoşgörü, sevgi ve barış felsefesiyle tüm dünyada etkili olmuştur. Mevlevilik tarikatının manevi kurucusudur.",
+        "feature": "'Mesnevi' eseri, 'Gel ne olursan ol yine gel' sözü, Mevlevilik tarikatının manevi kurucusu."
+    },
+    {
+        "name_surname": "Hacı Bektaş Veli",
+        "birth_date": "1209",
+        "era": "Osmanlı İmparatorluğu (Öncü Dönem)",
+        "biography": "Anadolu'da yaşamış büyük Türk mutasavvıfı ve düşünürüdür. Bektaşilik tarikatının kurucusudur. Anadolu'daki Türkmenlerin İslamlaşmasında ve yerleşik hayata geçişinde etkili olmuştur. 'Makalat' adlı eseri vardır.",
+        "feature": "Bektaşilik tarikatının kurucusu, 'Makalat' eseri, Anadolu'nun manevi mimarlarından."
+    },
+    {
+        "name_surname": "Yunus Emre",
+        "birth_date": "1238",
+        "era": "Osmanlı İmparatorluğu (Öncü Dönem)",
+        "biography": "Anadolu'da yaşamış büyük Türk halk şairi ve mutasavvıfıdır. Şiirlerinde ilahi aşkı, insan sevgisini ve hoşgörüyü işlemiştir. Türkçenin gelişimine büyük katkı sağlamıştır. 'Risaletü'n-Nushiyye' en bilinen eseridir.",
+        "feature": "Türk halk şiirinin öncüsü, 'Risaletü'n-Nushiyye' eseri, Türkçe şiirin gelişimi."
+    },
+    {
+        "name_surname": "Osman Gazi",
+        "birth_date": "1258",
+        "era": "Osmanlı İmparatorluğu Kuruluş",
+        "biography": "Osmanlı Beyliği'nin kurucusu ve ilk padişahı. Söğüt ve Domaniç civarında küçük bir beylik olarak başlayan Osmanlı'yı devlet yapısına dönüştürmüştür. Adına ilk hutbe okutulmuş ve ilk Osmanlı parası (akçe) bastırılmıştır.",
+        "feature": "Osmanlı Beyliği'nin kurucusu, ilk Osmanlı akçesi, ilk hutbe."
+    },
+    {
+        "name_surname": "Orhan Gazi",
+        "birth_date": "1281",
+        "era": "Osmanlı İmparatorluğu Kuruluş",
+        "biography": "Osmanlı Beyliği'nin ikinci hükümdarıdır. Babası Osman Gazi'den devraldığı beyliği önemli ölçüde genişletmiş, ilk düzenli orduyu (Yaya ve Müsellem) kurmuş ve ilk Osmanlı medresesini (İznik Orhaniye Medresesi) açmıştır. Bursa'yı fethederek başkent yapmıştır.",
+        "feature": "İlk düzenli ordu (Yaya ve Müsellem), ilk medrese (İznik Orhaniye Medresesi), Bursa'nın fethi."
+    },
+    {
+        "name_surname": "I. Murad (Hüdavendigâr)",
+        "birth_date": "1326",
+        "era": "Osmanlı İmparatorluğu Yükselme",
+        "biography": "Osmanlı İmparatorluğu'nun 3. padişahı. Rumeli'deki fetihleri hızlandırmış, Sazlıdere ve I. Kosova Savaşları'nı kazanmıştır. Yeniçeri Ocağı'nın temelleri onun döneminde atılmıştır. Savaş meydanında şehit düşen ilk ve tek Osmanlı padişahıdır.",
+        "feature": "Sazlıdere ve I. Kosova Savaşları, Edirne'nin fethi, Yeniçeri Ocağı'nın kurulması, savaş meydanında şehit düşen ilk padişah."
+    },
+    {
+        "name_surname": "Hacı Bayram Veli",
+        "birth_date": "1352",
+        "era": "Osmanlı İmparatorluğu (Kuruluş/Yükselme)",
+        "biography": "Anadolu'da yaşamış büyük Türk mutasavvıfı ve Bayramilik tarikatının kurucusudur. Fatih Sultan Mehmet'in hocası Akşemseddin'in de hocasıdır. Ankara'da Hacı Bayram Camii ve Türbesi bulunmaktadır.",
+        "feature": "Bayramilik tarikatının kurucusu, Ankara'da Hacı Bayram Camii, Akşemseddin'in hocası."
+    },
+    {
+        "name_surname": "Yıldırım Bayezid",
+        "birth_date": "1360",
+        "era": "Osmanlı İmparatorluğu Yükselme",
+        "biography": "Osmanlı İmparatorluğu'nun 4. padişahı. Hızlı hareket etme yeteneği nedeniyle 'Yıldırım' lakabını almıştır. Niğbolu Zaferi'ni kazanmış ancak Ankara Savaşı'nda Timur'a yenilerek esir düşmüştür. İstanbul'u ilk kuşatan Osmanlı padişahıdır.",
+        "feature": "Niğbolu Zaferi, İstanbul Kuşatması, Ankara Savaşı'nda Timur'a esir düşmesi, 'Yıldırım' lakabı."
+    },
+    {
+        "name_surname": "Çelebi Mehmet",
+        "birth_date": "1389",
+        "era": "Osmanlı İmparatorluğu Yükselme",
+        "biography": "Osmanlı İmparatorluğu'nun 5. padişahı. Ankara Savaşı sonrası yaşanan Fetret Devri'ne son vererek devleti yeniden toparlamış ve 'Osmanlı'nın ikinci kurucusu' olarak anılmıştır. Venedik ile ilk deniz savaşını yapmıştır.",
+        "feature": "Fetret Devri'ne son vermesi, Osmanlı birliğini yeniden sağlaması, 'Devletin ikinci kurucusu' unvanı."
+    },
+    {
+        "name_surname": "Akşemseddin",
+        "birth_date": "1389",
+        "era": "Osmanlı İmparatorluğu Yükselme",
+        "biography": "Fatih Sultan Mehmet'in hocası ve İstanbul'un fethinin manevi mimarlarından biridir. Tıp ve tasavvuf alanında önemli bilgiler edinmiştir. Fatih'i İstanbul'un fethine teşvik etmiştir.",
+        "feature": "Fatih Sultan Mehmet'in hocası, İstanbul'un fethinin manevi mimarı, tıp ve tasavvuf alimi."
+    },
+    {
+        "name_surname": "II. Murad",
+        "birth_date": "1404",
+        "era": "Osmanlı İmparatorluğu Yükselme",
+        "biography": "Osmanlı İmparatorluğu'nun 6. padişahı. Balkanlarda önemli fetihler yapmış, Varna ve II. Kosova Savaşları'nı kazanmıştır. İki kez tahttan feragat etmesiyle bilinir. Fatih Sultan Mehmet'in babasıdır.",
+        "feature": "Varna ve II. Kosova Savaşları, Edirne-Segedin Antlaşması, Osmanlı'nın Balkanlardaki hakimiyetini pekiştirmesi."
+    },
+    {
+        "name_surname": "Fatih Sultan Mehmet",
+        "birth_date": "1432",
+        "era": "Osmanlı İmparatorluğu Yükselme",
+        "biography": "Osmanlı İmparatorluğu'nun 7. padişahı. 1453 yılında İstanbul'u fethederek Bizans İmparatorluğu'na son vermiştir. Bilim ve sanata önem veren, çok yönlü bir kişiliğe sahipti. 'Kayser-i Rum' unvanını kullanmıştır.",
+        "feature": "İstanbul'un Fatihi, Roma İmparatoru unvanı, Top ve kuşatma tekniklerinde yenilikler, 'Kanunname-i Ali Osman'."
+    },
+    {
+        "name_surname": "II. Bayezid",
+        "birth_date": "1447",
+        "era": "Osmanlı İmparatorluğu Yükselme",
+        "biography": "Osmanlı İmparatorluğu'nun 8. padişahı. Babası Fatih Sultan Mehmet'in aksine daha barışçıl bir politika izlemiştir. Cem Sultan olayı ve Şahkulu İsyanı dönemin önemli olaylarıdır. 'Sofu Bayezid' olarak anılır.",
+        "feature": "Cem Sultan olayı, Şahkulu İsyanı, Osmanlı donanmasının güçlendirilmesi, 'Sofu Bayezid' lakabı."
+    },
+    {
+        "name_surname": "Cem Sultan",
+        "birth_date": "1459",
+        "era": "Osmanlı İmparatorluğu Yükselme",
+        "biography": "Fatih Sultan Mehmet'in oğlu ve II. Bayezid'in kardeşi. Taht kavgasına girmiş, Rodos Şövalyeleri'ne sığınarak Avrupa'da esir hayatı yaşamıştır. Osmanlı'nın iç meselesi uluslararası bir sorun haline gelmiştir.",
+        "feature": "Taht kavgaları, Rodos Şövalyeleri'ne sığınma, Avrupa'da esir hayatı, Cem Sultan Olayı."
+    },
+    {
+        "name_surname": "Piri Reis",
+        "birth_date": "1465",
+        "era": "Osmanlı İmparatorluğu Yükselme",
+        "biography": "Osmanlı denizcisi ve haritacısı. Dünya haritaları ve 'Kitab-ı Bahriye' adlı eseriyle tanınır. Amerika kıtasını gösteren haritaları günümüze ulaşmıştır. Denizcilik alanındaki dehasıyla bilinir.",
+        "feature": "Dünya haritaları ve 'Kitab-ı Bahriye' adlı eseri. Denizcilik alanındaki dehası."
+    },
+    {
+        "name_surname": "Yavuz Sultan Selim",
+        "birth_date": "1470",
+        "era": "Osmanlı İmparatorluğu Yükselme",
+        "biography": "Osmanlı İmparatorluğu'nun 9. padişahı. Kısa saltanatına rağmen Osmanlı topraklarını üç katına çıkarmış, Doğu'da büyük fetihler yapmıştır. Mercidabık ve Ridaniye Savaşları ile Halifelik Osmanlı'ya geçmiştir.",
+        "feature": "Mercidabık ve Ridaniye Savaşları, Mısır'ın Fethi, Halifeliğin Osmanlı'ya geçişi, Doğu'daki fetihler."
+    },
+    {
+        "name_surname": "Barbaros Hayreddin Paşa",
+        "birth_date": "1478",
+        "era": "Osmanlı İmparatorluğu Yükselme",
+        "biography": "Osmanlı İmparatorluğu'nun ünlü denizcisi ve Kaptan-ı Deryası. Akdeniz'de Osmanlı hakimiyetini pekiştirmiş, Preveze Deniz Zaferi'ni kazanmıştır. Cezayir'i Osmanlı topraklarına katmıştır.",
+        "feature": "Preveze Deniz Zaferi, Cezayir'in fethi, Osmanlı donanmasının güçlendirilmesi, Akdeniz'de Türk Gölü hakimiyeti."
+    },
+    {
+        "name_surname": "Mimar Sinan",
+        "birth_date": "1489",
+        "era": "Osmanlı İmparatorluğu Yükselme",
+        "biography": "Osmanlı İmparatorluğu'nun en büyük mimarı ve baş mimarı. Kanuni Sultan Süleyman, II. Selim ve III. Murad dönemlerinde görev yapmıştır. Çok sayıda cami, köprü ve külliye inşa etmiştir. 'Koca Sinan' olarak da bilinir.",
+        "feature": "Selimiye Camii, Süleymaniye Camii, Şehzade Camii gibi önemli eserlerin mimarı, 'Koca Sinan' lakabı."
+    },
+    {
+        "name_surname": "Şeyhülislam Ebussuud Efendi",
+        "birth_date": "1490",
+        "era": "Osmanlı İmparatorluğu Yükselme",
+        "biography": "Kanuni Sultan Süleyman döneminin en önemli hukukçularından ve şeyhülislamıdır. Kanunnamelerin hazırlanmasında ve İslam hukukunun yorumlanmasında büyük rol oynamıştır. 'Muhteşem Kanunname' olarak bilinen kanunları derlemiştir.",
+        "feature": "Kanuni döneminin Şeyhülislamı, Osmanlı hukuk sistemine katkıları, Kanunnamelerin düzenlenmesi."
+    },
+    {
+        "name_surname": "Kanuni Sultan Süleyman",
+        "birth_date": "1494",
+        "era": "Osmanlı İmparatorluğu Yükselme",
+        "biography": "Osmanlı İmparatorluğu'nun 10. padişahı ve en uzun süre tahtta kalan padişahıdır. Hukuk, sanat ve mimaride büyük gelişmeler yaşanmıştır. Batıda 'Muhteşem Süleyman' olarak bilinir. Osmanlı Devleti'ni en geniş sınırlarına ulaştırmıştır.",
+        "feature": "Mohaç Meydan Muharebesi, Rodos'un Fethi, Kanunname-i Ali Osman'ın düzenlenmesi, Osmanlı'nın en parlak dönemi."
+    },
+    {
+        "name_surname": "Sokullu Mehmet Paşa",
+        "birth_date": "1506",
+        "era": "Osmanlı İmparatorluğu Yükselme",
+        "biography": "Kanuni Sultan Süleyman, II. Selim ve III. Murad dönemlerinde sadrazamlık yapmış önemli bir devlet adamıdır. Osmanlı'nın en güçlü dönemlerinde devlete yön vermiştir. Don-Volga ve Süveyş Kanalı projelerini gündeme getirmiştir.",
+        "feature": "Don-Volga Kanal Projesi, Süveyş Kanalı Projesi, Kıbrıs'ın Fethi, İnebahtı Deniz Savaşı."
+    },
+    {
+        "name_surname": "Kuyucu Murat Paşa",
+        "birth_date": "1535",
+        "era": "Osmanlı İmparatorluğu Duraklama",
+        "biography": "Osmanlı sadrazamı. Celali İsyanları'nı çok sert yöntemlerle bastırmasıyla tanınır. Kuyulara cesetleri attırması nedeniyle 'Kuyucu' lakabını almıştır. I. Ahmet döneminde görev yapmıştır.",
+        "feature": "Celali İsyanları'nın sert bir şekilde bastırılması, 'Kuyucu' lakabı."
+    },
+    {
+        "name_surname": "Sultan I. Ahmet",
+        "birth_date": "1590",
+        "era": "Osmanlı İmparatorluğu Duraklama",
+        "biography": "Osmanlı İmparatorluğu'nun 14. padişahı. Genç yaşta tahta geçmiş, Ekber ve Erşed sistemini getirmiştir. Sultan Ahmet Camii (Mavi Cami) onun döneminde inşa edilmiştir. Kuyucu Murat Paşa ile Celali İsyanlarını bastırmıştır.",
+        "feature": "Ekber ve Erşed Sistemi, Sultan Ahmet Camii'nin inşası, Celali İsyanları'nın bastırılması."
+    },
+    {
+        "name_surname": "Koçi Bey",
+        "birth_date": "1590",
+        "era": "Osmanlı İmparatorluğu Duraklama",
+        "biography": "17. yüzyıl Osmanlı devlet adamı ve düşünürüdür. Osmanlı Devleti'nin içinde bulunduğu durumu ve çözüm yollarını anlatan 'Koçi Bey Risalesi' adlı eseriyle tanınır. IV. Murad ve İbrahim dönemlerinde yaşamıştır.",
+        "feature": "'Koçi Bey Risalesi' adlı eseri, Osmanlı'daki bozulmanın nedenleri ve çözüm önerileri sunması."
+    },
+    {
+        "name_surname": "Tarhuncu Ahmet Paşa",
+        "birth_date": "1592",
+        "era": "Osmanlı İmparatorluğu Duraklama",
+        "biography": "Osmanlı sadrazamı. Mali alanda yaptığı reformlarla tanınır. Bütçe açığını kapatmak için sert tedbirler almış, ancak bu yüzden öldürülmüştür. İlk modern bütçeyi hazırlayan kişi olarak kabul edilir.",
+        "feature": "İlk modern bütçeyi hazırlaması, mali reformlar, israfı önleme çabaları."
+    },
+    {
+        "name_surname": "Sultan II. Osman (Genç Osman)",
+        "birth_date": "1604",
+        "era": "Osmanlı İmparatorluğu Duraklama",
+        "biography": "Osmanlı İmparatorluğu'nun 16. padişahı. Genç yaşta tahta geçmiş, ıslahatlar yapmaya çalışmıştır. Yeniçeri Ocağı'nı kaldırmak istemiş, ancak Yeniçeriler tarafından öldürülmüştür. Osmanlı tarihinde tahttan indirilip öldürülen ilk padişahtır.",
+        "feature": "Yeniçeriler tarafından öldürülen ilk padişah, ıslahat çabaları, Hotin Seferi."
+    },
+    {
+        "name_surname": "Katip Çelebi",
+        "birth_date": "1609",
+        "era": "Osmanlı İmparatorluğu Duraklama",
+        "biography": "Osmanlı İmparatorluğu'nun önemli bilim adamı ve bibliyografıdır. Tarih, coğrafya, tıp, astronomi gibi birçok alanda eserler vermiştir. 'Cihannüma' ve 'Keşfü'z-Zünun' en bilinen eserleridir.",
+        "feature": "'Cihannüma' (coğrafya) ve 'Keşfü'z-Zünun' (bibliyografya) adlı eserleri, Osmanlı'da bilimsel düşüncenin gelişmesine katkısı."
+    },
+    {
+        "name_surname": "Hezarfen Ahmet Çelebi",
+        "birth_date": "1609",
+        "era": "Osmanlı İmparatorluğu Duraklama",
+        "biography": "17. yüzyılda yaşamış, kendi yaptığı kanatlarla Galata Kulesi'nden Üsküdar'a uçtuğu rivayet edilen Osmanlı bilginidir. Bu uçuş denemesiyle ünlenmiştir. Evliya Çelebi Seyahatnamesi'nde ondan bahseder.",
+        "feature": "Kendi yaptığı kanatlarla uçuş denemesi, Türk havacılık tarihinde önemli bir figür."
+    },
+    {
+        "name_surname": "Lagari Hasan Çelebi",
+        "birth_date": "1610",
+        "era": "Osmanlı İmparatorluğu Duraklama",
+        "biography": "17. yüzyılda yaşamış, kendi yaptığı barut roketiyle uçuş denemesi yaptığı rivayet edilen Osmanlı bilginidir. IV. Murad'ın kızının düğününde bu gösteriyi yapmıştır. Evliya Çelebi Seyahatnamesi'nde ondan da bahseder.",
+        "feature": "Kendi yaptığı roketle uçuş denemesi, erken dönem roketçilik çalışmaları."
+    },
+    {
+        "name_surname": "Evliya Çelebi",
+        "birth_date": "1611",
+        "era": "Osmanlı İmparatorluğu Duraklama",
+        "biography": "Osmanlı İmparatorluğu'nun en büyük seyyahlarından biridir. Yaklaşık 50 yıl boyunca Osmanlı topraklarını ve komşu ülkeleri gezerek gözlemlerini 'Seyahatname' adlı eserinde toplamıştır. Eseri 17. yüzyıl coğrafyası ve kültürü hakkında önemli bilgiler sunar.",
+        "feature": "'Seyahatname' adlı eseri, 17. yüzyıl Osmanlı ve dünya coğrafyası hakkında önemli bilgiler sunması."
+    },
+    {
+        "name_surname": "Sultan IV. Murat",
+        "birth_date": "1612",
+        "era": "Osmanlı İmparatorluğu Duraklama",
+        "biography": "Osmanlı İmparatorluğu'nun 17. padişahı. Genç yaşta tahta geçmiş, devlet otoritesini yeniden sağlamıştır. Tütün ve içki yasağı uygulamış, Bağdat'ı yeniden fethetmiştir. Disiplinli ve sert bir padişahtır.",
+        "feature": "Bağdat'ın Fethi, Tütün ve içki yasağı, devlet otoritesini yeniden sağlaması."
+    },
+    {
+        "name_surname": "Köprülü Fazıl Ahmet Paşa",
+        "birth_date": "1637",
+        "era": "Osmanlı İmparatorluğu Duraklama",
+        "biography": "Köprülü ailesinden gelen başarılı bir sadrazamdır. Girit'in fethini tamamlamış, Lehistan ve Avusturya ile başarılı antlaşmalar yapmıştır. Köprülüler döneminin önemli isimlerindendir. Osmanlı ekonomisini düzeltmeye çalışmıştır.",
+        "feature": "Girit'in fethi, Bucaş Antlaşması, Vasvar Antlaşması, Köprülüler döneminin devamı."
+    },
+    {
+        "name_surname": "Sultan IV. Mehmet (Avcı Mehmet)",
+        "birth_date": "1642",
+        "era": "Osmanlı İmparatorluğu Duraklama",
+        "biography": "Osmanlı İmparatorluğu'nun 19. padişahı. Avcılığa olan düşkünlüğü nedeniyle 'Avcı Mehmet' olarak anılmıştır. Saltanatının ilk dönemlerinde Köprülüler dönemiyle devletin toparlanması yaşanmıştır. II. Viyana Kuşatması onun döneminde gerçekleşmiştir.",
+        "feature": "'Avcı Mehmet' lakabı, Köprülüler dönemi, II. Viyana Kuşatması'nın onun döneminde gerçekleşmesi."
+    },
+    {
+        "name_surname": "Sultan II. Mustafa",
+        "birth_date": "1664",
+        "era": "Osmanlı İmparatorluğu Gerileme",
+        "biography": "Osmanlı İmparatorluğu'nun 22. padişahı. Edirne Vakası ile tahttan indirilmiştir. Karlofça Antlaşması onun döneminde imzalanmıştır. Ordu başında sefere çıkan son padişahlardan biridir.",
+        "feature": "Karlofça Antlaşması, Edirne Vakası, ordu başında sefere çıkan son padişahlardan biri."
+    },
+    {
+        "name_surname": "Nevşehirli Damat İbrahim Paşa",
+        "birth_date": "1666",
+        "era": "Osmanlı İmparatorluğu Lale Devri",
+        "biography": "Lale Devri'nin önemli sadrazamıdır. III. Ahmet döneminde görev yapmıştır. Barışçı politikalar izlemiş, sanata ve kültüre önem vermiştir. Patrona Halil İsyanı ile görevinden alınmış ve idam edilmiştir.",
+        "feature": "Lale Devri'nin sadrazamı, barışçı politika, sanata ve kültüre önem, Patrona Halil İsyanı."
+    },
+    {
+        "name_surname": "Sultan III. Ahmet",
+        "birth_date": "1673",
+        "era": "Osmanlı İmparatorluğu Lale Devri",
+        "biography": "Osmanlı İmparatorluğu'nun 23. padişahı. Lale Devri olarak bilinen dönemin padişahıdır. Sanata, kültüre ve yeniliklere önem vermiştir. İlk Türk matbaası onun döneminde kurulmuştur. Patrona Halil İsyanı ile tahttan indirilmiştir.",
+        "feature": "Lale Devri padişahı, ilk Türk matbaası, sanata ve kültüre önem."
+    },
+    {
+        "name_surname": "İbrahim Müteferrika",
+        "birth_date": "1674",
+        "era": "Osmanlı İmparatorluğu Lale Devri",
+        "biography": "Osmanlı İmparatorluğu'nda ilk Türk matbaasını kuran Macar asıllı Osmanlı aydını. Matbaacılık ve yayıncılık alanında önemli çalışmalar yapmıştır. Batıdan bilimsel eserleri çevirmiştir.",
+        "feature": "İlk Türk matbaasının kurucusu, matbaacılık ve yayıncılık alanındaki öncülüğü."
+    },
+    {
+        "name_surname": "Humbaracı Ahmet Paşa (Comte de Bonneval)",
+        "birth_date": "1675",
+        "era": "Osmanlı İmparatorluğu Gerileme",
+        "biography": "Fransız asıllı Osmanlı askeri. Osmanlı ordusunda topçu sınıfını (Humbaracı Ocağı) modernize etmiştir. III. Ahmet ve I. Mahmut dönemlerinde görev yapmıştır. Asıl adı Claude Alexandre de Bonneval'dir.",
+        "feature": "Humbaracı Ocağı'nın modernizasyonu, Osmanlı ordusuna Batılı tarzda yenilikler getirmesi."
+    },
+    {
+        "name_surname": "Sultan I. Mahmut",
+        "birth_date": "1696",
+        "era": "Osmanlı İmparatorluğu Gerileme",
+        "biography": "Osmanlı İmparatorluğu'nun 24. padişahı. Lale Devri'nin sonu ve Patrona Halil İsyanı sonrası tahta geçmiştir. Batılılaşma hareketlerini askeri alanda sürdürmüştür. Humbaracı Ahmet Paşa onun döneminde görev yapmıştır.",
+        "feature": "Patrona Halil İsyanı sonrası tahta geçiş, askeri reformlar, Humbaracı Ahmet Paşa'nın çalışmaları."
+    },
+    {
+        "name_surname": "Koca Ragıp Paşa",
+        "birth_date": "1703",
+        "era": "Osmanlı İmparatorluğu Gerileme",
+        "biography": "Osmanlı sadrazamı ve şair. Barışçı politikalar izlemiş, devletin maliyesini düzeltmeye çalışmıştır. Bilim ve sanata önem vermiş, kütüphaneler kurmuştur. Döneminin en bilgili devlet adamlarından biridir.",
+        "feature": "Barışçı politika, mali reformlar, bilim ve sanata destek, şair kimliği."
+    },
+    {
+        "name_surname": "Cezayirli Gazi Hasan Paşa",
+        "birth_date": "1713",
+        "era": "Osmanlı İmparatorluğu Gerileme",
+        "biography": "Osmanlı Kaptan-ı Deryası. Rus-Türk Savaşı'nda (1768-1774) Çeşme Deniz Savaşı'nda yenilgiye uğramıştır. Donanmayı yeniden inşa etmeye çalışmıştır. Yanında her zaman bir aslanla dolaşmasıyla tanınır.",
+        "feature": "Osmanlı donanmasının ıslahı, 'Aslanlı Paşa' lakabı, Çeşme Deniz Savaşı."
+    },
+    {
+        "name_surname": "Sultan III. Mustafa",
+        "birth_date": "1717",
+        "era": "Osmanlı İmparatorluğu Gerileme",
+        "biography": "Osmanlı İmparatorluğu'nun 26. padişahı. Rusya ile savaşlar yaşamıştır. Denizcilik alanında ıslahatlar yapmaya çalışmıştır. Sürat Topçuları Ocağı'nı kurmuştur.",
+        "feature": "Sürat Topçuları Ocağı, denizcilik ıslahatları, Rusya ile savaşlar."
+    },
+    {
+        "name_surname": "Sultan I. Abdülhamid",
+        "birth_date": "1725",
+        "era": "Osmanlı İmparatorluğu Gerileme",
+        "biography": "Osmanlı İmparatorluğu'nun 27. padişahı. Küçük Kaynarca Antlaşması onun döneminde imzalanmıştır. Askeri alanda ıslahatlar yapmaya çalışmıştır. İstihkam Okulu'nu kurmuştur.",
+        "feature": "Küçük Kaynarca Antlaşması, İstihkam Okulu'nun kuruluşu, askeri ıslahatlar."
+    },
+    {
+        "name_surname": "Alemdar Mustafa Paşa",
+        "birth_date": "1765",
+        "era": "Osmanlı İmparatorluğu Gerileme",
+        "biography": "Rusçuk Ayanı. II. Mahmut'u tahta çıkarmıştır. Sened-i İttifak'ın imzalanmasında etkili olmuştur. Nizam-ı Cedit ordusunu yeniden kurmaya çalışmış, ancak Kabakçı Mustafa İsyanı'na benzer bir isyanla öldürülmüştür.",
+        "feature": "Sened-i İttifak, Rusçuk Ayanı, Nizam-ı Cedit'i yeniden kurma çabası."
+    },
+    {
+        "name_surname": "Sultan IV. Mustafa",
+        "birth_date": "1779",
+        "era": "Osmanlı İmparatorluğu Dağılma",
+        "biography": "Osmanlı İmparatorluğu'nun 29. padişahı. Alemdar Mustafa Paşa tarafından tahta çıkarılmış, ancak kısa süre sonra öldürülmüştür. Nizam-ı Cedit'e karşı çıkan isyanlar onun döneminde yaşanmıştır.",
+        "feature": "Kısa saltanat dönemi, Alemdar Mustafa Paşa'nın etkisi, Nizam-ı Cedit karşıtı isyanlar."
+    },
+    {
+        "name_surname": "Sultan II. Mahmut",
+        "birth_date": "1785",
+        "era": "Osmanlı İmparatorluğu Dağılma",
+        "biography": "Osmanlı İmparatorluğu'nda köklü reformlar yapan padişahtır. Yeniçeri Ocağı'nı kaldırmış (Vaka-i Hayriye), Divan-ı Hümayun'u kaldırıp nazırlıkları kurmuştur. Fes giyme zorunluluğu getirmiştir. Posta teşkilatını kurmuş, ilk nüfus sayımını yaptırmıştır.",
+        "feature": "Vaka-i Hayriye (Yeniçeri Ocağı'nın kaldırılması), Tanzimat Fermanı'nın öncüsü, modernleşme hareketleri, ilk nüfus sayımı."
+    },
+    {
+        "name_surname": "Şeyh Şamil",
+        "birth_date": "1797",
+        "era": "Osmanlı İmparatorluğu (Kafkasya)",
+        "biography": "Kafkasya'da Rus işgaline karşı direnişin lideri, Dağıstan ve Çeçenistan'ın 3. İmamı. Uzun yıllar süren gerilla savaşıyla Ruslara karşı mücadele etmiştir. Osmanlı Devleti ile ilişkileri olmuştur.",
+        "feature": "Kafkasya direnişinin lideri, Ruslara karşı gerilla savaşı, 'Kafkas Kartalı'."
+    },
+    {
+        "name_surname": "Mustafa Reşit Paşa",
+        "birth_date": "1800",
+        "era": "Osmanlı İmparatorluğu Tanzimat Dönemi",
+        "biography": "Tanzimat Fermanı'nı hazırlayan ve ilan eden Osmanlı sadrazamıdır. Batılılaşma ve modernleşme hareketlerinin öncülerindendir. Osmanlı diplomasisinde önemli rol oynamıştır.",
+        "feature": "Tanzimat Fermanı'nın mimarı, Batılılaşma hareketlerinin öncüsü, diplomatik başarılar."
+    },
+    {
+        "name_surname": "Fuad Paşa (Keçecizade Fuat Paşa)",
+        "birth_date": "1814",
+        "era": "Osmanlı İmparatorluğu Tanzimat Dönemi",
+        "biography": "Osmanlı sadrazamı. Tanzimat ve Islahat dönemlerinin önemli devlet adamlarından biridir. Dışişleri Bakanlığı da yapmıştır. Osmanlı'nın Batılılaşma sürecinde önemli katkıları olmuştur.",
+        "feature": "Tanzimat ve Islahat dönemlerinin önemli devlet adamı, Dışişleri Bakanlığı."
+    },
+    {
+        "name_surname": "Ali Paşa (Mehmet Emin Ali Paşa)",
+        "birth_date": "1815",
+        "era": "Osmanlı İmparatorluğu Tanzimat Dönemi",
+        "biography": "Osmanlı sadrazamı. Islahat Fermanı'nın hazırlanmasında ve ilanında önemli rol oynamıştır. Osmanlı diplomasisinde etkili olmuş, Kırım Savaşı sonrası Paris Antlaşması'nda Osmanlı'yı temsil etmiştir.",
+        "feature": "Islahat Fermanı'nın hazırlanması, Paris Antlaşması'nda delege, Osmanlı diplomasisinde önemli rol."
+    },
+    {
+        "name_surname": "Hüseyin Avni Paşa",
+        "birth_date": "1820",
+        "era": "Osmanlı İmparatorluğu Tanzimat Dönemi",
+        "biography": "Osmanlı sadrazamı ve askeri. Abdülaziz'i tahttan indiren darbede rol oynamıştır. Çerkes Hasan Olayı'nda öldürülmüştür. Tanzimat döneminin önemli isimlerindendir.",
+        "feature": "Abdülaziz'i tahttan indiren darbede rol, Çerkes Hasan Olayı."
+    },
+    {
+        "name_surname": "Ahmet Cevdet Paşa",
+        "birth_date": "1822",
+        "era": "Osmanlı İmparatorluğu Tanzimat Dönemi",
+        "biography": "Osmanlı devlet adamı, tarihçi, hukukçu ve eğitimci. Mecelle'yi hazırlayan komisyona başkanlık etmiştir. Osmanlı tarih yazıcılığında önemli bir yere sahiptir. 'Kısas-ı Enbiya' ve 'Tevarih-i Cevdet' en bilinen eserleridir.",
+        "feature": "Mecelle'nin hazırlanması, 'Kısas-ı Enbiya' ve 'Tevarih-i Cevdet' eserleri, Osmanlı'da modern hukuk ve tarihçiliğin öncüsü."
+    },
+    {
+        "name_surname": "Sultan Abdülmecid",
+        "birth_date": "1823",
+        "era": "Osmanlı İmparatorluğu Dağılma",
+        "biography": "Osmanlı İmparatorluğu'nun 31. padişahı. Tanzimat Fermanı'nı ilan etmiş, Islahat Fermanı'nı çıkarmıştır. Kırım Savaşı onun döneminde yaşanmıştır. İlk dış borçlanma bu dönemde yapılmıştır.",
+        "feature": "Tanzimat Fermanı, Islahat Fermanı, Kırım Savaşı, ilk dış borçlanma."
+    },
+    {
+        "name_surname": "Ziya Paşa",
+        "birth_date": "1825",
+        "era": "Osmanlı İmparatorluğu Tanzimat Dönemi",
+        "biography": "Tanzimat Dönemi'nin önemli şair, yazar ve devlet adamlarından biridir. Yeni Osmanlılar Cemiyeti üyesidir. Şiirlerinde ve yazılarında Batılılaşma, adalet ve hürriyet konularını işlemiştir. 'Terci-i Bend' ve 'Terkib-i Bend' en bilinen eserleridir.",
+        "feature": "'Terci-i Bend', 'Terkib-i Bend' gibi eserleri, 'Şiir ve İnşa' makalesi, Yeni Osmanlılar Cemiyeti üyesi."
+    },
+    {
+        "name_surname": "Şinasi",
+        "birth_date": "1826",
+        "era": "Osmanlı İmparatorluğu Tanzimat Dönemi",
+        "biography": "Türk gazeteci, yazar ve düşünür. İlk özel gazete olan 'Tercüman-ı Ahvâl'i çıkarmıştır. İlk tiyatro eseri olan 'Şair Evlenmesi'ni yazmıştır. Türk edebiyatında Batılılaşmanın öncülerindendir.",
+        "feature": "İlk özel gazete ('Tercüman-ı Ahvâl'), ilk tiyatro eseri ('Şair Evlenmesi'), Batılılaşmanın öncüsü."
+    },
+    {
+        "name_surname": "Sultan Abdülaziz",
+        "birth_date": "1830",
+        "era": "Osmanlı İmparatorluğu Dağılma",
+        "biography": "Osmanlı İmparatorluğu'nun 32. padişahı. Batılılaşma hareketlerini desteklemiş, Avrupa seyahati yapmıştır. İlk demiryolları ve Darüşşafaka onun döneminde açılmıştır. Donanmayı güçlendirmeye çalışmıştır.",
+        "feature": "İlk Avrupa seyahati yapan padişah, ilk demiryolları, Darüşşafaka'nın kuruluşu."
+    },
+    {
+        "name_surname": "Gazi Osman Paşa",
+        "birth_date": "1832",
+        "era": "Osmanlı İmparatorluğu Son Dönem",
+        "biography": "Plevne Kahramanı olarak bilinen Osmanlı mareşalidir. 93 Harbi'nde Plevne Savunması ile büyük ün kazanmıştır. Osmanlı ordusunun modernleşmesinde rol oynamıştır. 'Gazi' unvanını almıştır.",
+        "feature": "Plevne Savunması, 93 Harbi (1877-1878 Osmanlı-Rus Savaşı) kahramanı, 'Gazi' unvanı."
+    },
+    {
+        "name_surname": "Tanzimat Fermanı",
+        "birth_date": "1839",
+        "era": "Osmanlı İmparatorluğu Tanzimat Dönemi",
+        "biography": "Sultan Abdülmecid döneminde ilan edilen, Osmanlı Devleti'nde modernleşme ve hukuk devleti ilkesini getiren önemli bir belgedir. Gülhane Hatt-ı Hümayunu olarak da bilinir. Mustafa Reşit Paşa tarafından hazırlanmıştır.",
+        "feature": "Hukuk üstünlüğü, can ve mal güvenliği, vergi adaleti, eşitlik ilkesi."
+    },
+    {
+        "name_surname": "Sultan V. Murad",
+        "birth_date": "1840",
+        "era": "Osmanlı İmparatorluğu Dağılma",
+        "biography": "Osmanlı İmparatorluğu'nun 33. padişahı. Sadece 93 gün tahtta kalmış, akıl sağlığı sorunları nedeniyle tahttan indirilmiştir. Jön Türkler tarafından desteklenmiştir. Meşrutiyet yanlısıydı.",
+        "feature": "En kısa süre tahtta kalan padişahlardan biri, akıl sağlığı sorunları, Jön Türkler'in etkisi."
+    },
+    {
+        "name_surname": "Namık Kemal",
+        "birth_date": "1840",
+        "era": "Osmanlı İmparatorluğu Tanzimat Dönemi",
+        "biography": "Tanzimat Dönemi'nin önemli düşünür, yazar ve şairlerinden biridir. 'Vatan Yahut Silistre' adlı tiyatro eseriyle tanınır. Vatanseverlik, hürriyet ve adalet gibi kavramları savunmuştur. 'Vatan Şairi' olarak bilinir.",
+        "feature": "'Vatan Yahut Silistre' oyunu, 'Hürriyet Kasidesi', Yeni Osmanlılar Cemiyeti üyesi, vatan şairi."
+    },
+    {
+        "name_surname": "Sultan II. Abdülhamid",
+        "birth_date": "1842",
+        "era": "Osmanlı İmparatorluğu Dağılma",
+        "biography": "Osmanlı İmparatorluğu'nun 34. padişahı. Meşrutiyet'i ilan etmiş, ancak daha sonra askıya almıştır. Eğitim, demiryolu ve haberleşme alanlarında önemli gelişmeler yaşanmıştır. Panislamizm politikası izlemiştir. Yıldız Sarayı'ndan devleti yönetmiştir.",
+        "feature": "Duyun-u Umumiye'nin kurulması, Hamidiye Alayları, Yıldız Sarayı'nda ikamet etmesi. Panislamizm politikası."
+    },
+    {
+        "name_surname": "Ahmed Midhat Efendi",
+        "birth_date": "1844",
+        "era": "Osmanlı İmparatorluğu Tanzimat Dönemi",
+        "biography": "Türk yazar, gazeteci ve yayıncı. Halk için yazan, popüler edebiyatın öncülerindendir. 'Felatun Bey ile Rakım Efendi' en bilinen eseridir. Çok sayıda roman, hikaye ve makale yazmıştır.",
+        "feature": "Halk için edebiyat, 'Felatun Bey ile Rakım Efendi' romanı, 'Kırk Ambar' dergisi."
+    },
+    {
+        "name_surname": "Şemsettin Sami",
+        "birth_date": "1850",
+        "era": "Osmanlı İmparatorluğu Tanzimat Dönemi",
+        "biography": "Arnavut asıllı Türk yazar, dilbilimci ve sözlükçü. İlk Türkçe romanlardan 'Taaşşuk-ı Talat ve Fitnat'ı yazmıştır. 'Kamus-ı Türkî' adlı büyük Türkçe sözlüğü hazırlamıştır. Türk diline ve edebiyatına büyük katkıları olmuştur.",
+        "feature": "'Kamus-ı Türkî' adlı sözlük, 'Taaşşuk-ı Talat ve Fitnat' romanı, Türk dilbilimine katkı."
+    },
+    {
+        "name_surname": "İsmail Gaspıralı",
+        "birth_date": "1851",
+        "era": "Osmanlı İmparatorluğu Türkçülük",
+        "biography": "Kırım Tatarı aydın, eğitimci ve yayıncı. Türkçülük akımının önemli temsilcilerindendir. 'Dilde, Fikirde, İşte Birlik' şiarıyla Türk dünyasında birliği savunmuştur. 'Tercüman' gazetesini çıkarmıştır.",
+        "feature": "Türkçülük akımının öncüsü, 'Tercüman' gazetesi, 'Dilde, Fikirde, İşte Birlik' ilkesi."
+    },
+    {
+        "name_surname": "Şerif Hüseyin",
+        "birth_date": "1853",
+        "era": "Osmanlı İmparatorluğu Son Dönem",
+        "biography": "Mekke Emiri. I. Dünya Savaşı sırasında İngilizlerle anlaşarak Osmanlı'ya karşı Arap İsyanı'nı başlatmıştır. Haşimi ailesindendir.",
+        "feature": "Arap İsyanı'nın lideri, Mekke Emiri, İngilizlerle işbirliği."
+    },
+    {
+        "name_surname": "Islahat Fermanı",
+        "birth_date": "1856",
+        "era": "Osmanlı İmparatorluğu Tanzimat Dönemi",
+        "biography": "Kırım Savaşı sonrası Paris Antlaşması öncesinde, Avrupalı devletlerin baskısıyla ilan edilen ferman. Azınlıklara daha fazla haklar tanımış, eşitlik ilkesini pekiştirmiştir. Osmanlı'nın iç işlerine karışılmasına zemin hazırlamıştır.",
+        "feature": "Azınlık hakları, eşitlik, cizye ve haraç kaldırılması, gayrimüslimlerin memur olabilmesi."
+    },
+    {
+        "name_surname": "Müşir Ethem Paşa",
+        "birth_date": "1856",
+        "era": "Osmanlı İmparatorluğu Son Dönem",
+        "biography": "1897 Osmanlı-Yunan Savaşı'nda (Dömeke Meydan Muharebesi) Osmanlı ordusuna komuta eden mareşal. Bu savaşta Yunan ordusunu yenilgiye uğratmıştır. II. Abdülhamid döneminin önemli komutanlarındandır.",
+        "feature": "1897 Osmanlı-Yunan Savaşı'nda komutanlık, Dömeke Meydan Muharebesi'nin galibi."
+    },
+    {
+        "name_surname": "Mahmut Şevket Paşa",
+        "birth_date": "1856",
+        "era": "Osmanlı İmparatorluğu Son Dönem",
+        "biography": "Osmanlı askeri ve devlet adamı. 31 Mart Vakası'nı bastıran Hareket Ordusu'nun komutanıdır. Harbiye Nazırlığı ve Sadrazamlık yapmıştır. İttihat ve Terakki ile yakın ilişkileri olmuştur.",
+        "feature": "31 Mart Vakası'nı bastıran Hareket Ordusu komutanı, Bab-ı Ali Baskını sonrası sadrazamlık."
+    },
+    {
+        "name_surname": "Ahmet Rıza Bey",
+        "birth_date": "1858",
+        "era": "Osmanlı İmparatorluğu Jön Türkler",
+        "biography": "Jön Türk hareketinin önemli liderlerinden ve İttihat ve Terakki Cemiyeti'nin kurucularından. Meşrutiyetin yeniden ilan edilmesi için mücadele etmiştir. Meclis-i Mebusan başkanlığı yapmıştır.",
+        "feature": "Jön Türk hareketinin lideri, İttihat ve Terakki'nin kurucularından, Meclis-i Mebusan Başkanı."
+    },
+    {
+        "name_surname": "Rıfat Börekçi",
+        "birth_date": "1860",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Türkiye Cumhuriyeti'nin ilk Diyanet İşleri Başkanı. Milli Mücadele'yi desteklemiş, Ankara Müftüsü olarak fetvalar yayımlamıştır. Cumhuriyetin ilk yıllarında önemli dini görevler üstlenmiştir. Atatürk'ün yakın çevresindendir.",
+        "feature": "Türkiye'nin ilk Diyanet İşleri Başkanı, Milli Mücadele'ye dini destek, Ankara Müftüsü."
+    },
+    {
+        "name_surname": "Sultan VI. Mehmet Vahdettin",
+        "birth_date": "1861",
+        "era": "Osmanlı İmparatorluğu Son Dönem",
+        "biography": "Osmanlı İmparatorluğu'nun son padişahı. Milli Mücadele döneminde tahtta bulunmuş, daha sonra yurt dışına çıkmıştır. Saltanatı 1922'de kaldırılmıştır.",
+        "feature": "Osmanlı'nın son padişahı, Milli Mücadele döneminde tahtta olması, saltanatın kaldırılması."
+    },
+    {
+        "name_surname": "Genç Osmanlılar",
+        "birth_date": "1865",
+        "era": "Osmanlı İmparatorluğu Tanzimat Dönemi",
+        "biography": "Osmanlı aydınları tarafından kurulan gizli bir cemiyettir. Meşrutiyet yönetimine geçilmesini, anayasal bir düzenin kurulmasını ve Batılılaşmayı savunmuşlardır. Namık Kemal, Ziya Paşa gibi isimler öne çıkmıştır.",
+        "feature": "Meşrutiyet yanlısı, anayasal düzen, Batılılaşma, Yeni Osmanlılar Cemiyeti."
+    },
+    {
+        "name_surname": "Fahreddin Paşa",
+        "birth_date": "1868",
+        "era": "I. Dünya Savaşı Medine Savunması",
+        "biography": "Medine Müdafii olarak bilinen Osmanlı komutanıdır. I. Dünya Savaşı sırasında Medine'yi İngiliz ve Arap kuvvetlerine karşı uzun süre savunmuştur. 'Çöl Kaplanı' lakabını almıştır.",
+        "feature": "Medine Savunması, 'Çöl Kaplanı' lakabı, kutsal emanetlerin korunması."
+    },
+    {
+        "name_surname": "Cevat Çobanlı Paşa",
+        "birth_date": "1870",
+        "era": "I. Dünya Savaşı Çanakkale Cephesi",
+        "biography": "Çanakkale Savaşı'nda 15. Kolordu Komutanı olarak görev yapmış, Boğaz'ın savunmasında önemli rol oynamıştır. 'Çanakkale Geçilmez' sözünün mimarlarındandır. Milli Mücadele'ye katılmıştır.",
+        "feature": "Çanakkale Savaşı'nda Boğaz savunması, 'Çanakkale Geçilmez' sözü, 15. Kolordu Komutanı."
+    },
+    {
+        "name_surname": "Cemal Paşa (İttihatçı)",
+        "birth_date": "1872",
+        "era": "Osmanlı İmparatorluğu Son Dönem",
+        "biography": "İttihat ve Terakki Cemiyeti'nin önde gelen liderlerinden ve Bahriye Nazırı. I. Dünya Savaşı'nda Suriye ve Filistin cephelerinde komutanlık yapmıştır. 'Üç Paşalar'dan biridir. Suriye'de önemli reformlar yapmıştır.",
+        "feature": "İttihat ve Terakki'nin lideri, Bahriye Nazırı, Kanal Harekatı, 'Üç Paşalar'dan biri."
+    },
+    {
+        "name_surname": "Mehmet Akif Ersoy",
+        "birth_date": "1873",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Türk şair, yazar, düşünür ve siyasetçi. Türkiye Cumhuriyeti'nin ulusal marşı olan İstiklal Marşı'nın yazarıdır. Milli Mücadele'ye vaazları ve yazılarıyla destek vermiştir. 'Safahat' adlı eseriyle tanınır.",
+        "feature": "İstiklal Marşı'nın yazarı, Safahat eseri, Milli Mücadele'nin manevi liderlerinden."
+    },
+    {
+        "name_surname": "Nurettin Paşa (Sakallı Nurettin)",
+        "birth_date": "1873",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Osmanlı ve Türk askeri. Milli Mücadele döneminde Doğu Cephesi'nde ve Batı Cephesi'nde görev almıştır. İzmir'in kurtuluşunda önemli rol oynamıştır. 'Sakallı Nurettin Paşa' olarak da bilinir.",
+        "feature": "Doğu ve Batı Cephelerinde komutanlık, İzmir'in kurtuluşunda rol, Sakarya Meydan Muharebesi'ne katılım."
+    },
+    {
+        "name_surname": "Talat Paşa (İttihatçı)",
+        "birth_date": "1874",
+        "era": "Osmanlı İmparatorluğu Son Dönem",
+        "biography": "İttihat ve Terakki Cemiyeti'nin önemli liderlerinden ve Osmanlı Sadrazamı. I. Dünya Savaşı döneminde Osmanlı siyasetinde etkili olmuştur. Ermeni Tehciri'nde rolü olduğu iddia edilmektedir. 'Üç Paşalar'dan biridir.",
+        "feature": "İttihat ve Terakki'nin lideri, Osmanlı Sadrazamı, I. Dünya Savaşı politikaları."
+    },
+    {
+        "name_surname": "Yusuf Akçura",
+        "birth_date": "1876",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Tatar asıllı Türk tarihçi, yazar ve siyasetçi. Türkçülük akımının önemli temsilcilerindendir. Milli Mücadele'ye düşünsel destek vermiş, Türk Ocakları'nın kurucularından olmuştur. 'Üç Tarz-ı Siyaset' adlı makalesiyle tanınır.",
+        "feature": "Türkçülük akımının öncüsü, 'Üç Tarz-ı Siyaset' makalesi, Türk Ocakları'nın kurucularından."
+    },
+    {
+        "name_surname": "Fevzi Çakmak Paşa",
+        "birth_date": "1876",
+        "era": "Kurtuluş Savaşı ve Cumhuriyet",
+        "biography": "Türk Kurtuluş Savaşı'nın önemli komutanlarından ve Türkiye Cumhuriyeti'nin ilk Mareşali. Genelkurmay Başkanlığı yapmıştır. Büyük Taarruz'da önemli rol oynamıştır. Atatürk'ün en yakın silah arkadaşlarından biridir.",
+        "feature": "Büyük Taarruz'da önemli rol, Türkiye'nin ilk Mareşali, uzun süre Genelkurmay Başkanlığı."
+    },
+    {
+        "name_surname": "Ziya Gökalp",
+        "birth_date": "1876",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Türk sosyolog, yazar ve düşünür. Türk milliyetçiliğinin önemli ideologlarından biridir. Milli Mücadele'ye düşünsel zemin hazırlamış, Türkçülük ve halkçılık fikirlerini savunmuştur. 'Türkçülüğün Esasları' en bilinen eseridir.",
+        "feature": "'Türkçülüğün Esasları' eseri, Türk milliyetçiliğinin ideologu, halkçılık ve milliyetçilik kavramları."
+    },
+    {
+        "name_surname": "Şahin Bey",
+        "birth_date": "1877",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Antep Savunması'nın önemli komutanlarından biridir. Fransız işgaline karşı Antep halkını örgütlemiş ve savunmaya liderlik etmiştir. Şehit düşene kadar mücadele etmiştir. Asıl adı Sait'tir.",
+        "feature": "Antep Savunması'nın lideri, 'Şahin Bey Köprüsü' direnişi, şehit düşen kahraman."
+    },
+    {
+        "name_surname": "Sütçü İmam",
+        "birth_date": "1878",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Maraş Milli Mücadelesi'nin sembol isimlerinden biridir. Fransız askerlerinin Türk kadınlarına yönelik tacizine karşı ilk kurşunu atarak Maraş direnişini başlatmıştır. Halkın direniş ruhunu ateşlemiştir.",
+        "feature": "Maraş Milli Mücadelesi'nin başlangıcı, ilk kurşunu atan kahraman, halk direnişinin sembolü."
+    },
+    {
+        "name_surname": "Prens Sabahattin",
+        "birth_date": "1879",
+        "era": "Osmanlı İmparatorluğu Jön Türkler",
+        "biography": "Sultan II. Abdülhamid'in yeğeni ve Jön Türk hareketinin önemli isimlerinden. Adem-i Merkeziyetçilik (yerinden yönetim) ve özel teşebbüs fikirlerini savunmuştur. İttihat ve Terakki'ye karşı muhalif bir duruş sergilemiştir.",
+        "feature": "Adem-i Merkeziyetçilik fikri, özel teşebbüs, Jön Türk muhalifi."
+    },
+    {
+        "name_surname": "Ali Çetinkaya",
+        "birth_date": "1879",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Türk asker ve siyasetçi. Milli Mücadele döneminde Afyonkarahisar ve çevresinde Kuvâ-yi Milliye'yi örgütlemiştir. Cumhuriyet döneminde bakanlık ve TBMM başkanvekilliği yapmıştır. İstiklal Mahkemeleri'nde görev almıştır.",
+        "feature": "Kuvâ-yi Milliye'nin önemli isimlerinden, İstiklal Mahkemeleri'nde görev, Afyonkarahisar direnişi."
+    },
+    {
+        "name_surname": "Dr. Rıza Nur",
+        "birth_date": "1879",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Türk tıp doktoru, siyasetçi ve yazar. Milli Mücadele'ye katılmış, TBMM'de milletvekilliği ve bakanlık yapmıştır. Lozan Barış Antlaşması'nda ikinci delege olarak görev almıştır. Türkçülük akımına yakınlığıyla bilinir.",
+        "feature": "Lozan Barış Antlaşması'nda ikinci delege, Sağlık Bakanlığı, Milli Mücadele'ye katkı."
+    },
+    {
+        "name_surname": "Fethi Okyar",
+        "birth_date": "1880",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Türk asker, siyasetçi ve diplomat. Milli Mücadele'ye katılmış, Cumhuriyet döneminde Başbakanlık ve TBMM Başkanlığı yapmıştır. Serbest Cumhuriyet Fırkası'nı kurmuştur. Atatürk'ün yakın arkadaşıdır.",
+        "feature": "Serbest Cumhuriyet Fırkası'nın kurucusu, Başbakanlık, TBMM Başkanlığı, diplomatik görevler."
+    },
+    {
+        "name_surname": "Enver Paşa",
+        "birth_date": "1881",
+        "era": "Osmanlı İmparatorluğu Son Dönem",
+        "biography": "İttihat ve Terakki Cemiyeti'nin önde gelen liderlerinden ve Osmanlı Harbiye Nazırı. I. Dünya Savaşı'nda Osmanlı İmparatorluğu'nun Almanya yanında savaşa girmesinde etkili olmuştur. Turancılık ideolojisini benimsemiştir. Sarıkamış Harekatı'nın sorumlularından biridir.",
+        "feature": "İttihat ve Terakki'nin lideri, Sarıkamış Harekatı, Bab-ı Ali Baskını, Turancılık."
+    },
+    {
+        "name_surname": "Mustafa Kemal Atatürk",
+        "birth_date": "1881",
+        "era": "Kurtuluş Savaşı ve Cumhuriyet",
+        "biography": "Türk Kurtuluş Savaşı'nın lideri, Türkiye Cumhuriyeti'nin kurucusu ve ilk Cumhurbaşkanı. Askeri dehası ve yaptığı inkılaplarla Türk tarihine damga vurmuştur. Çanakkale Savaşı'nda ve Kurtuluş Savaşı'nda önemli zaferler kazanmıştır.",
+        "feature": "Çanakkale Savaşı, Kurtuluş Savaşı'nın liderliği, Türkiye Cumhuriyeti'nin kuruluşu, Harf İnkılabı, Tevhid-i Tedrisat Kanunu."
+    },
+    {
+        "name_surname": "Refik Saydam",
+        "birth_date": "1881",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Türk tıp doktoru, asker ve siyasetçi. Milli Mücadele'ye katılmış, Cumhuriyet döneminde Sağlık ve Sosyal Yardım Bakanlığı ve Başbakanlık yapmıştır. Hıfzıssıhha Enstitüsü'nün kurucusudur. Türkiye'de sağlık alanındaki önemli isimlerdendir.",
+        "feature": "Hıfzıssıhha Enstitüsü'nün kurucusu, Sağlık Bakanlığı, Başbakanlık, Milli Mücadele'ye katkı."
+    },
+    {
+        "name_surname": "Rauf Orbay",
+        "birth_date": "1881",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Türk deniz subayı ve siyasetçi. Mondros Mütarekesi'ni imzalayan heyette yer almış, Kurtuluş Savaşı'nda önemli görevler üstlenmiştir. Amasya Genelgesi'nde imzası bulunmaktadır. Terakkiperver Cumhuriyet Fırkası'nın kurucularındandır.",
+        "feature": "Mondros Mütarekesi'ni imzalayan heyette, Amasya Genelgesi'nde imzası var, Terakkiperver Cumhuriyet Fırkası kurucusu."
+    },
+    {
+        "name_surname": "Ali Fuat Cebesoy",
+        "birth_date": "1882",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Türk Kurtuluş Savaşı'nın önemli komutanlarından. Batı Cephesi'nde görev almış, daha sonra Moskova Büyükelçiliği yapmıştır. Kuvâ-yi Milliye'nin önemli isimlerinden biridir. Geyve ve Gediz Muharebeleri'nde rol oynamıştır.",
+        "feature": "Kuvâ-yi Milliye'nin önemli isimlerinden, Geyve ve Gediz Muharebeleri, Moskova Büyükelçiliği."
+    },
+    {
+        "name_surname": "Kazım Karabekir Paşa",
+        "birth_date": "1882",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Türk Kurtuluş Savaşı'nın Doğu Cephesi Komutanı. Yetim çocuklara sahip çıkmasıyla tanınır. Cumhuriyetin ilk muhaliflerinden olmuştur. Gümrü Antlaşması'nı imzalamıştır. 'Şark Fatihi' olarak da bilinir.",
+        "feature": "Doğu Cephesi Komutanı, Gümrü Antlaşması, Yetimler Babası."
+    },
+    {
+        "name_surname": "Dr. Adnan Adıvar",
+        "birth_date": "1882",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Türk tıp doktoru, yazar ve siyasetçi. Halide Edip Adıvar'ın eşidir. Milli Mücadele'ye katılmış, TBMM'de milletvekilliği ve bakanlık yapmıştır. Bilim tarihi alanında önemli eserleri vardır.",
+        "feature": "TBMM'de önemli görevler, Milli Mücadele'ye katkı, bilim tarihi araştırmaları."
+    },
+    {
+        "name_surname": "Kâzım Özalp",
+        "birth_date": "1882",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Türk asker ve siyasetçi. Milli Mücadele döneminde Batı Cephesi'nde görev almış, TBMM'de önemli görevler üstlenmiştir. Cumhuriyetin ilk yıllarında Milli Savunma Bakanlığı yapmıştır. İstiklal Madalyası sahibidir.",
+        "feature": "Batı Cephesi komutanı, TBMM Başkanlığı, Milli Savunma Bakanlığı, İstiklal Madalyası sahibi."
+    },
+    {
+        "name_surname": "Celal Nuri İleri",
+        "birth_date": "1882",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Türk yazar, hukukçu ve siyasetçi. Milli Mücadele döneminde İstanbul'da direniş hareketlerine katılmış, Cumhuriyet döneminde milletvekilliği yapmıştır. İslami modernleşme ve Batılılaşma üzerine yazmıştır. 'İnkılap ve İnkılapçılık' adlı eseri vardır.",
+        "feature": "Milli Mücadele'ye düşünsel destek, İslami modernleşme, hukukçu ve yazar kimliği."
+    },
+    {
+        "name_surname": "Demirci Mehmet Efe",
+        "birth_date": "1883",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Milli Mücadele döneminde Denizli ve çevresinde efelik yaparak direniş hareketlerine katılmıştır. Yunan işgaline karşı mücadele etmiş, Kuvâ-yi Milliye'nin önemli isimlerinden olmuştur. Daha sonra düzenli orduya katılmıştır.",
+        "feature": "Denizli ve çevresinde Kuvâ-yi Milliye lideri, Yunan işgaline karşı direniş."
+    },
+    {
+        "name_surname": "Halide Edip Adıvar",
+        "birth_date": "1884",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Türk yazar, siyasetçi ve akademisyen. Kurtuluş Savaşı'nda cephede görev almış, milli mücadeleye yazıları ve konuşmalarıyla destek vermiştir. 'Sinekli Bakkal', 'Vurun Kahpeye' gibi önemli eserleri vardır. Onbaşı rütbesiyle cephede bulunmuştur.",
+        "feature": "Sinekli Bakkal, Vurun Kahpeye gibi eserleri. Onbaşı rütbesiyle cephede görev almıştır."
+    },
+    {
+        "name_surname": "İsmet İnönü",
+        "birth_date": "1884",
+        "era": "Kurtuluş Savaşı ve Cumhuriyet",
+        "biography": "Türk Kurtuluş Savaşı komutanlarından, Türkiye Cumhuriyeti'nin ikinci Cumhurbaşkanı. Lozan Barış Antlaşması'nda Türk heyetine başkanlık etmiştir. İnönü Savaşları'ndaki başarılarıyla tanınır. Çok Partili Hayata Geçiş döneminde önemli rol oynamıştır.",
+        "feature": "İnönü Savaşları, Lozan Barış Antlaşması'nda başdelege, Çok Partili Hayata Geçiş."
+    },
+    {
+        "name_surname": "Hamdullah Suphi Tanrıöver",
+        "birth_date": "1885",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Türk yazar, siyasetçi ve eğitimci. Milli Mücadele'ye vaazları ve konuşmalarıyla destek vermiş, Türk Ocağı'nın önemli isimlerinden olmuştur. İstiklal Marşı'nın kabulünde rol oynamıştır. Milli Eğitim Bakanlığı da yapmıştır.",
+        "feature": "Türk Ocağı'nın lideri, Milli Mücadele'nin hatiplerinden, İstiklal Marşı'nın TBMM'de okunmasında rolü."
+    },
+    {
+        "name_surname": "Hasan Saka",
+        "birth_date": "1885",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Türk siyasetçi ve devlet adamı. Milli Mücadele'ye katılmış, Cumhuriyet döneminde Dışişleri Bakanlığı ve Başbakanlık yapmıştır. Lozan Barış Antlaşması'nda delege olarak görev almıştır. Ekonomik konularda uzmanlaşmıştır.",
+        "feature": "Dışişleri Bakanlığı, Başbakanlık, Lozan Barış Antlaşması'nda delege."
+    },
+    {
+        "name_surname": "Nuri Demirağ",
+        "birth_date": "1886",
+        "era": "Osmanlı İmparatorluğu / Türkiye Cumhuriyeti",
+        "biography": "Türk iş adamı, sanayici ve siyasetçi. Cumhuriyet döneminin ilk uçak fabrikasını kurmuş, demiryolu inşaatlarında önemli rol oynamıştır. 'Demirağ' soyadını Atatürk vermiştir. Türk havacılık ve demiryolu sanayisine büyük katkıları olmuştur.",
+        "feature": "İlk Türk uçak fabrikası (Nuri Demirağ Uçak Fabrikası), demiryolu müteahhitliği, Sivas Divriği'de demir madeni işletmeciliği."
+    },
+    {
+        "name_surname": "Refet Bele",
+        "birth_date": "1887",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Türk Kurtuluş Savaşı'nın önemli komutanlarından. Güney Cephesi'nde görev almış, daha sonra siyasi hayatta yer almıştır. Milli Mücadele'ye katılan ilk komutanlardandır. Mudanya Mütarekesi'nde görev almıştır.",
+        "feature": "Güney Cephesi'nde önemli rol, Milli Mücadele'ye katılan ilk komutanlardan."
+    },
+    {
+        "name_surname": "Şükrü Saraçoğlu",
+        "birth_date": "1887",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Türk siyasetçi ve devlet adamı. Cumhuriyet döneminde çeşitli bakanlıklar ve Başbakanlık yapmıştır. İkinci Dünya Savaşı yıllarında Türkiye'nin dış politikasında etkili olmuştur. Fenerbahçe Spor Kulübü başkanlığı da yapmıştır.",
+        "feature": "Başbakanlık, İkinci Dünya Savaşı döneminde dış politika, Fenerbahçe Spor Kulübü başkanlığı."
+    },
+    {
+        "name_surname": "Hasan Tahsin",
+        "birth_date": "1888",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Gazeteci ve vatansever. İzmir'in işgalinde ilk kurşunu atarak Milli Mücadele'nin sembol isimlerinden biri olmuştur. Asıl adı Osman Nevres'tir. İşgalcilere karşı direnişin fitilini ateşlemiştir.",
+        "feature": "İzmir'in işgalinde ilk kurşunu atan kişi, Milli Mücadele'nin sembolü, gazeteci."
+    },
+    {
+        "name_surname": "Kara Fatma (Fatma Seher Erden)",
+        "birth_date": "1888",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Milli Mücadele döneminde Batı Cephesi'nde savaşmış kadın kahramanlardan biridir. Kendi çetesiyle birlikte düşmana karşı mücadele etmiş, askeri başarılar elde etmiştir. Atatürk tarafından 'Fatma Bacı' olarak anılmıştır.",
+        "feature": "Milli Mücadele'nin kadın kahramanlarından, Batı Cephesi'nde aktif rol, çete lideri."
+    },
+    {
+        "name_surname": "Jön Türkler",
+        "birth_date": "1889",
+        "era": "Osmanlı İmparatorluğu II. Meşrutiyet Dönemi",
+        "biography": "II. Abdülhamid yönetimine karşı çıkan, meşrutiyetin yeniden ilanını savunan aydın ve asker grubudur. İttihat ve Terakki Cemiyeti'nin öncülüdür. 1908'de II. Meşrutiyet'in ilanında etkili olmuşlardır.",
+        "feature": "II. Meşrutiyet'in ilanında rol, İttihat ve Terakki'nin temeli, 'Hürriyet Kahramanları'."
+    },
+    {
+        "name_surname": "İttihat ve Terakki Cemiyeti",
+        "birth_date": "1889",
+        "era": "Osmanlı İmparatorluğu II. Meşrutiyet Dönemi",
+        "biography": "Osmanlı İmparatorluğu'nun son döneminde etkili olan siyasi parti. II. Meşrutiyet'in ilanında ve Bab-ı Ali Baskını ile yönetimi ele geçirmede önemli rol oynamıştır. Enver, Talat ve Cemal Paşalar önde gelen liderleridir.",
+        "feature": "II. Meşrutiyet, Bab-ı Ali Baskını, I. Dünya Savaşı'na giriş, 'Üç Paşalar'."
+    },
+    {
+        "name_surname": "Kılıç Ali Bey",
+        "birth_date": "1889",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Türk asker ve siyasetçi. Milli Mücadele döneminde Kuvâ-yi Milliye'nin önemli liderlerinden biri olmuştur. Gaziantep ve çevresinde Fransızlara karşı mücadele etmiştir. İstiklal Mahkemeleri'nde görev yapmıştır.",
+        "feature": "Kuvâ-yi Milliye lideri, Gaziantep savunması, İstiklal Mahkemeleri'nde görev."
+    },
+    {
+        "name_surname": "Reşat Nuri Güntekin",
+        "birth_date": "1889",
+        "era": "Yakın Çağ",
+        "biography": "Türk yazar, öğretmen ve siyasetçi. 'Çalıkuşu' romanıyla tanınır. Anadolu'yu ve Anadolu insanını eserlerinde işlemiştir. Milli Eğitim Bakanlığı müfettişliği de yapmıştır.",
+        "feature": "'Çalıkuşu' romanı, Anadolu gerçekçiliği, öğretmen yazar."
+    },
+    {
+        "name_surname": "Reşit Galip",
+        "birth_date": "1893",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Türk tıp doktoru, siyasetçi ve eğitimci. Cumhuriyet döneminde Milli Eğitim Bakanlığı yapmıştır. 'Andımız'ın yazarıdır. Türk Dil Kurumu'nun kurulmasında rol oynamıştır. Dil ve tarih araştırmalarına önem vermiştir.",
+        "feature": "Milli Eğitim Bakanlığı, 'Andımız'ın yazarı, Türk Dil Kurumu'nın kuruluşu."
+    },
+    {
+        "name_surname": "Yörük Ali Efe",
+        "birth_date": "1895",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Milli Mücadele döneminde Aydın ve çevresinde efelik yaparak direniş hareketlerine katılmıştır. Yunan işgaline karşı Kuvâ-yi Milliye'nin önemli liderlerinden biri olmuştur. Halk arasında büyük saygı görmüştür.",
+        "feature": "Aydın ve çevresinde Kuvâ-yi Milliye lideri, Yunan işgaline karşı direniş, efelik geleneğinin temsilcisi."
+    },
+    {
+        "name_surname": "Adnan Menderes",
+        "birth_date": "1899",
+        "era": "Yakın Çağ",
+        "biography": "Türk siyasetçi, Demokrat Parti'nin kurucularından ve Türkiye Cumhuriyeti'nin ilk seçilmiş başbakanı. 1950'de iktidara gelerek tek parti dönemine son vermiştir. 27 Mayıs 1960 darbesiyle görevinden alınmış ve idam edilmiştir.",
+        "feature": "Demokrat Parti kurucusu, ilk seçilmiş Başbakan, 27 Mayıs Darbesi, Yassıada yargılamaları."
+    },
+    {
+        "name_surname": "Peyami Safa",
+        "birth_date": "1899",
+        "era": "Yakın Çağ",
+        "biography": "Türk yazar ve gazeteci. Romanlarında psikolojik tahlillere ağırlık vermiştir. 'Fatih-Harbiye', 'Yalnızız' gibi önemli eserleri vardır. Doğu-Batı çatışması ve aydın sorunlarını işlemiştir.",
+        "feature": "'Fatih-Harbiye', 'Yalnızız', psikolojik romanlar, Doğu-Batı çatışması."
+    },
+    {
+        "name_surname": "Ahmet Hamdi Tanpınar",
+        "birth_date": "1901",
+        "era": "Yakın Çağ",
+        "biography": "Türk şair, yazar, edebiyat tarihçisi ve akademisyen. 'Beş Şehir' ve 'Saatleri Ayarlama Enstitüsü' gibi önemli eserleri vardır. Edebiyat ve sanat alanında derinlemesine analizler yapmıştır.",
+        "feature": "'Beş Şehir', 'Saatleri Ayarlama Enstitüsü', edebiyat tarihçisi, akademisyen."
+    },
+    {
+        "name_surname": "Nazım Hikmet Ran",
+        "birth_date": "1902",
+        "era": "Yakın Çağ",
+        "biography": "Türk şair, oyun yazarı ve senarist. Serbest nazımın öncülerindendir. Komünist düşünceleri nedeniyle uzun yıllar hapis yatmış ve sürgünde yaşamıştır. Dünya edebiyatında tanınan önemli bir şairdir.",
+        "feature": "Serbest nazım öncüsü, 'Memleketimden İnsan Manzaraları' eseri, dünya çapında tanınan şair."
+    },
+    {
+        "name_surname": "Necip Fazıl Kısakürek",
+        "birth_date": "1904",
+        "era": "Yakın Çağ",
+        "biography": "Türk şair, yazar ve düşünür. 'Kaldırımlar' şiiriyle tanınır. İslamcı düşüncenin önemli temsilcilerinden biridir. 'Büyük Doğu' dergisini çıkarmıştır.",
+        "feature": "'Kaldırımlar' şiiri, 'Büyük Doğu' dergisi, İslamcı düşünür."
+    },
+    {
+        "name_surname": "Sabahattin Ali",
+        "birth_date": "1907",
+        "era": "Yakın Çağ",
+        "biography": "Türk yazar, şair ve gazeteci. Toplumcu gerçekçi edebiyatın önemli temsilcilerindendir. 'Kürk Mantolu Madonna', 'İçimizdeki Şeytan' gibi önemli eserleri vardır. Siyasi görüşleri nedeniyle baskı görmüştür.",
+        "feature": "'Kürk Mantolu Madonna', 'İçimizdeki Şeytan', toplumcu gerçekçi yazar."
+    },
+    {
+        "name_surname": "Nezahat Onbaşı",
+        "birth_date": "1909",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Türk Kurtuluş Savaşı'nın en genç kahramanlarından biridir. Babasıyla birlikte cephede savaşmış, onbaşı rütbesi almıştır. Cesaretiyle tanınır. Henüz 12 yaşındayken cephede görev almıştır.",
+        "feature": "Kurtuluş Savaşı'nın en genç kahramanı, cephede savaşması, onbaşı rütbesi."
+    },
+    {
+        "name_surname": "Cahit Sıtkı Tarancı",
+        "birth_date": "1910",
+        "era": "Yakın Çağ",
+        "biography": "Türk şair. 'Otuz Beş Yaş Şiiri' ile tanınır. Şiirlerinde ölüm, yaşama sevinci ve yalnızlık gibi temaları işlemiştir. Saf şiir anlayışının önemli temsilcilerindendir.",
+        "feature": "'Otuz Beş Yaş Şiiri', ölüm teması, saf şiir anlayışı."
+    },
+    {
+        "name_surname": "Orhan Veli Kanık",
+        "birth_date": "1914",
+        "era": "Yakın Çağ",
+        "biography": "Türk şair. Garip akımının kurucularından biridir. Şiirlerinde sade bir dil ve günlük hayatın konularını işlemiştir. Türk şiirine yeni bir soluk getirmiştir.",
+        "feature": "Garip akımının öncüsü, 'Yaprak' dergisi, sade dil ve günlük hayat temalı şiirler."
+    },
+    {
+        "name_surname": "Aziz Nesin",
+        "birth_date": "1915",
+        "era": "Yakın Çağ",
+        "biography": "Türk mizah yazarı, öykücü ve oyun yazarı. Toplumcu gerçekçi edebiyatın önemli temsilcilerindendir. Eserlerinde toplumsal eleştiri ve mizahı ustaca birleştirmiştir. Çok sayıda ödül kazanmıştır.",
+        "feature": "Mizah yazarı, toplumsal eleştiri, 'Zübük', 'Yaşar Ne Yaşar Ne Yaşamaz' eserleri."
+    },
+    {
+        "name_surname": "Cemil Meriç",
+        "birth_date": "1916",
+        "era": "Yakın Çağ",
+        "biography": "Türk yazar, düşünür ve çevirmen. Doğu-Batı sentezi üzerine yaptığı çalışmalarla tanınır. Eserlerinde kültür, medeniyet, aydın ve toplum ilişkilerini derinlemesine incelemiştir. 'Bu Ülke' en bilinen eseridir.",
+        "feature": "'Bu Ülke' eseri, Doğu-Batı sentezi, düşünür, çevirmen."
+    },
+    {
+        "name_surname": "Yaşar Kemal",
+        "birth_date": "1923",
+        "era": "Yakın Çağ",
+        "biography": "Türk romancı, öykücü ve gazeteci. Türk edebiyatının en önemli isimlerinden biridir. 'İnce Memed' romanıyla tanınır. Eserlerinde Anadolu insanının yaşamını, doğayı ve toplumsal sorunları işlemiştir. Nobel Edebiyat Ödülü'ne aday gösterilmiştir.",
+        "feature": "'İnce Memed' romanı, Çukurova gerçekçiliği, Nobel adayı yazar."
+    },
+    {
+        "name_surname": "Şerife Bacı",
+        "birth_date": "Bilinmiyor (Kurtuluş Savaşı Dönemi)",
+        "era": "Kurtuluş Savaşı",
+        "biography": "Kurtuluş Savaşı'nın kadın kahramanlarından biridir. İnebolu'dan cepheye cephane taşırken şehit düşmüştür. Türk kadınının Milli Mücadele'deki fedakarlığının sembolüdür. Kış şartlarında donarak vefat etmiştir.",
+        "feature": "İnebolu-Kastamonu cephane sevkiyatı, şehit düşen kadın kahraman, Milli Mücadele'deki kadın fedakarlığının sembolü."
+    }
+]

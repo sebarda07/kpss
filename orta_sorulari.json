@@ -1,0 +1,22 @@
+{
+    "orta": {
+        "orta": [
+            {
+                "category": "orta",
+                "difficulty": "orta",
+                "topic": "ticaret",
+                "question": "Türkiye'nin dış ticaretinde 'ithalat'ın temel nedenleri arasında aşağıdakilerden hangisi yer almaz?",
+                "options": [
+                    "Enerji kaynaklarında dışa bağımlılık",
+                    "Sanayi için ham madde ihtiyacı",
+                    "Teknolojik ürünlerin yetersizliği",
+                    "Tarımsal ürün fazlası",
+                    "Nüfusun artan tüketim talepleri"
+                ],
+                "correct_answer": "Tarımsal ürün fazlası",
+                "hint": "Tarımsal ürün fazlası, ihracatın nedenidir, ithalatın değil.",
+                "wrong_answer_explanation": "Türkiye'nin ithalatının temel nedenleri arasında enerji kaynaklarında dışa bağımlılık, sanayi için ham madde ve ara malı ihtiyacı, teknolojik ürünlerdeki yetersizlik ve nüfusun artan tüketim talepleri yer alır. Tarımsal ürün fazlası ise ihracatın nedenidir, ithalatın değil; hatta tarımsal fazlalık ihracatı artırarak ithalatı dengelemeye yardımcı olur."
+            }
+        ]
+    }
+}

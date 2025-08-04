@@ -1,0 +1,58 @@
+{
+    "ösym sordu": {
+        "yargı": [
+            {
+                "category": "ösym sordu",
+                "difficulty": "yargı",
+                "topic": "vatandaslik",
+                "question": "Anayasa Mahkemesi'nin görev ve yetkileri arasında aşağıdakilerden hangisi yer almaz?",
+                "options": [
+                    "Kanunların Anayasa'ya uygunluğunu denetlemek",
+                    "Siyasi partilerin kapatılması davalarına bakmak",
+                    "Yüce Divan sıfatıyla yargılama yapmak",
+                    "Uyuşmazlık Mahkemesi başkanını seçmek",
+                    "Hâkimler ve Savcılar Kurulu üyelerini atamak"
+                ],
+                "correct_answer": "Hâkimler ve Savcılar Kurulu üyelerini atamak",
+                "hint": "HSK üyelerinin atanması farklı bir organın yetkisindedir.",
+                "wrong_answer_explanation": "Hâkimler ve Savcılar Kurulu (HSK) üyelerinin atanması yetkisi Cumhurbaşkanı ve TBMM'ye aittir. Anayasa Mahkemesi'nin böyle bir yetkisi yoktur. Diğer görevler Anayasa Mahkemesi'nin görev ve yetkileri arasındadır."
+            }
+        ],
+        "idare hukuku": [
+            {
+                "category": "ösym sordu",
+                "difficulty": "idare hukuku",
+                "topic": "vatandaslik",
+                "question": "İdare hukukunda 'idari vesayet' yetkisi ile ilgili olarak aşağıdaki ifadelerden hangisi yanlıştır?",
+                "options": [
+                    "Merkezi idarenin yerel yönetimler üzerindeki denetim aracıdır.",
+                    "İdari işlemin hukuka uygunluğunu denetler.",
+                    "İdari işlemin yerindeliğini denetleyebilir.",
+                    "Yerel yönetimlerin özerkliğini kısıtlayıcı bir yetkidir.",
+                    "Sadece kanunla verilebilir."
+                ],
+                "correct_answer": "İdari işlemin yerindeliğini denetleyebilir.",
+                "hint": "İdari vesayet, genel olarak hukuka uygunluk denetimiyle sınırlıdır.",
+                "wrong_answer_explanation": "İdari vesayet, merkezi idarenin yerel yönetimler üzerindeki hukuka uygunluk denetimi aracıdır. Yerindelik denetimi (işlemin amaca uygunluğu, faydalılığı) ise genellikle idari vesayet yetkisi kapsamında değildir, ancak bazı istisnai durumlarda kanunla açıkça belirtilirse yerindelik denetimi de yapılabilir. Ancak genel kural, idari vesayetin hukuka uygunluk denetimiyle sınırlı olmasıdır."
+            }
+        ],
+        "ösym sordu": [
+            {
+                "category": "ösym sordu",
+                "topic": "osmanlı devleti siyasi",
+                "difficulty": "ösym sordu",
+                "question": "Osmanlı Devleti'nde 'Sened-i İttifak'ın (1808) imzalanmasının temel amacı ve sonuçları düşünüldüğünde, aşağıdaki ifadelerden hangisi yanlıştır?",
+                "options": [
+                    "Padişahın yetkilerini ilk kez kanunla sınırlandırmıştır.",
+                    "II. Mahmut döneminde imzalanmıştır.",
+                    "Ayanların varlığını resmen tanımıştır.",
+                    "Merkezi otoriteyi güçlendirmeyi hedeflemiştir.",
+                    "Meşrutiyet yönetimine geçişi sağlamıştır."
+                ],
+                "correct_answer": "Meşrutiyet yönetimine geçişi sağlamıştır.",
+                "hint": "Bu belge, Meşrutiyet'i değil, padişahın yetkilerinin kısıtlanmasının ilk adımıdır.",
+                "wrong_answer_explanation": "Sened-i İttifak, padişahın yetkilerini ilk kez kanunla sınırlandıran, II. Mahmut döneminde ayanlarla imzalanan bir belgedir. Ayanların varlığını resmen tanımış ve merkezi otoriteyi güçlendirme amacı taşımıştır. Ancak Meşrutiyet yönetimine geçişi sağlamamış, sadece bu yönde atılan ilk adım olmuştur. Meşrutiyet, Kanun-i Esasi ile gelmiştir."
+            }
+        ]
+    }
+}

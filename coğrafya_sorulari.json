@@ -1,0 +1,364 @@
+{
+    "coğrafya": {
+        "kolay": [
+            {
+                "category": "coğrafya",
+                "difficulty": "kolay",
+                "topic": "türkiye'nin coğrafi konumu",
+                "question": "Türkiye, hangi yarım kürede yer almaktadır?",
+                "options": [
+                    "Kuzey Yarım Küre",
+                    "Güney Yarım Küre",
+                    "Doğu Yarım Küre",
+                    "Batı Yarım Küre",
+                    "Ekvator üzerinde"
+                ],
+                "correct_answer": "Kuzey Yarım Küre",
+                "hint": "Türkiye'nin dört mevsimi belirgin olarak yaşaması bu durumla ilişkilidir.",
+                "wrong_answer_explanation": "Türkiye, başlangıç meridyeninin doğusunda ve Ekvator'un kuzeyinde yer alır. Bu nedenle Kuzey Yarım Küre'de bulunmaktadır."
+            },
+            {
+                "category": "coğrafya",
+                "difficulty": "kolay",
+                "topic": "türkiye'nin fiziki özellikleri",
+                "question": "Türkiye'nin en uzun akarsuyu aşağıdakilerden hangisidir?",
+                "options": [
+                    "Kızılırmak",
+                    "Fırat",
+                    "Dicle",
+                    "Sakarya",
+                    "Yeşilırmak"
+                ],
+                "correct_answer": "Kızılırmak",
+                "hint": "Tamamı Türkiye sınırları içinde olan en uzun akarsudur.",
+                "wrong_answer_explanation": "Kızılırmak, tamamı Türkiye sınırları içinde doğup denize dökülen en uzun akarsuyumuzdur. Fırat ve Dicle ise Türkiye'den doğup başka ülkelere akar."
+            },
+            {
+                "category": "coğrafya",
+                "difficulty": "kolay",
+                "topic": "türkiye'nin nüfus ve yerleşme",
+                "question": "Türkiye'de nüfus yoğunluğunun en fazla olduğu bölge aşağıdakilerden hangisidir?",
+                "options": [
+                    "Marmara Bölgesi",
+                    "Ege Bölgesi",
+                    "Akdeniz Bölgesi",
+                    "İç Anadolu Bölgesi",
+                    "Doğu Anadolu Bölgesi"
+                ],
+                "correct_answer": "Marmara Bölgesi",
+                "hint": "Sanayi, ticaret ve ulaşım olanakları bu bölgede gelişmiştir.",
+                "wrong_answer_explanation": "Marmara Bölgesi, sanayi, ticaret, ulaşım ve hizmet sektörlerinin gelişmiş olması nedeniyle Türkiye'nin en fazla nüfus yoğunluğuna sahip bölgesidir. Özellikle İstanbul, Kocaeli, Bursa gibi şehirler bu yoğunluğun ana nedenidir."
+            },
+            {
+                "category": "coğrafya",
+                "difficulty": "kolay",
+                "topic": "madenler ve enerji kaynakları",
+                "question": "Türkiye'nin en önemli 'Linyit' yatakları aşağıdaki illerden hangisinde yoğunlaşmıştır?",
+                "options": [
+                    "Kütahya (Seyitömer, Tunçbilek)",
+                    "Zonguldak",
+                    "Adana",
+                    "Mersin",
+                    "İzmir"
+                ],
+                "correct_answer": "Kütahya (Seyitömer, Tunçbilek)",
+                "hint": "Bu maden, termik santrallerde elektrik üretiminde kullanılır.",
+                "wrong_answer_explanation": "Türkiye linyit rezervleri açısından zengin bir ülkedir. En önemli linyit yatakları Kütahya (Seyitömer, Tunçbilek, Tavşanlı), Afyon (Dinar), Manisa (Soma), Muğla (Yatağan), Kahramanmaraş (Afşin-Elbistan) gibi yerlerde yoğunlaşmıştır. Soruda 'yoğunlaşmıştır' ifadesiyle en büyük ve önemli yataklardan biri kastedildiğinde Kütahya öne çıkar."
+            }
+        ],
+        "orta": [
+            {
+                "category": "coğrafya",
+                "difficulty": "orta",
+                "topic": "türkiye'nin iklimi ve bitki örtüsü",
+                "question": "Türkiye'de 'Karadeniz İklimi'nin temel özelliği aşağıdakilerden hangisidir?",
+                "options": [
+                    "Her mevsim yağışlı olması",
+                    "Yazların sıcak ve kurak geçmesi",
+                    "Kışların çok soğuk ve kar yağışlı olması",
+                    "Yıllık sıcaklık farklarının fazla olması",
+                    "Bitki örtüsünün bozkır olması"
+                ],
+                "correct_answer": "Her mevsim yağışlı olması",
+                "hint": "Bu durum, bölgedeki ormanların gür olmasını sağlar.",
+                "wrong_answer_explanation": "Karadeniz İklimi'nin en belirgin özelliği, her mevsim yağış almasıdır. Bu durum, bölgedeki ormanların gür ve çeşitli olmasına olanak tanır. Yazların sıcak ve kurak geçmesi Akdeniz, kışların çok soğuk ve kar yağışlı olması ile yıllık sıcaklık farklarının fazla olması karasal iklimin özellikleridir."
+            },
+            {
+                "category": "coğrafya",
+                "difficulty": "orta",
+                "topic": "türkiye'nin iklimi ve bitki örtüsü",
+                "question": "Türkiye'de 'Fön Rüzgarları'nın etkili olduğu yerlerde görülen temel özellik aşağıdakilerden hangisidir?",
+                "options": [
+                    "Sıcaklık ve kuraklığı artırması",
+                    "Yağışları artırması",
+                    "Nem oranını yükseltmesi",
+                    "Sıcaklık ve nemi düşürmesi",
+                    "Sadece kış aylarında etkili olması"
+                ],
+                "correct_answer": "Sıcaklık ve kuraklığı artırması",
+                "hint": "Bu rüzgarlar, dağların yamaçlarından aşağıya doğru eserken ısınır.",
+                "wrong_answer_explanation": "Fön rüzgarları, bir dağın yamacından aşağıya doğru inerken sürtünme ve sıkışma nedeniyle ısınan, kuru rüzgarlardır. Bu rüzgarların etkili olduğu yerlerde sıcaklık artar ve hava kurur. Türkiye'de Akdeniz ve Karadeniz bölgelerinde dağların iç yamaçlarında etkili olabilirler."
+            },
+            {
+                "category": "coğrafya",
+                "difficulty": "orta",
+                "topic": "türkiye'nin fiziki özellikleri",
+                "question": "Türkiye'de 'Tektonik Göller'in en yoğun olarak bulunduğu bölge aşağıdakilerden hangisidir?",
+                "options": [
+                    "Göller Yöresi (Batı Toroslar)",
+                    "Doğu Anadolu Bölgesi",
+                    "Karadeniz Bölgesi",
+                    "İç Anadolu Bölgesi",
+                    "Marmara Bölgesi"
+                ],
+                "correct_answer": "Göller Yöresi (Batı Toroslar)",
+                "hint": "Bu bölgede fay hatları ve çöküntü alanları yaygındır.",
+                "wrong_answer_explanation": "Türkiye'de tektonik hareketler sonucu oluşan çöküntü alanlarında meydana gelen tektonik göller, özellikle Batı Toroslar'da yer alan Göller Yöresi'nde (Burdur, Eğirdir, Beyşehir, Salda gibi göllerin bulunduğu alan) yoğunlaşmıştır."
+            },
+            {
+                "category": "coğrafya",
+                "difficulty": "orta",
+                "topic": "türkiye'nin fiziki özellikleri",
+                "question": "Türkiye'de 'Karstik Şekiller'in (mağara, düden, obruk vb.) en yaygın olduğu bölge aşağıdakilerden hangisidir?",
+                "options": [
+                    "Akdeniz Bölgesi",
+                    "İç Anadolu Bölgesi",
+                    "Doğu Anadolu Bölgesi",
+                    "Ege Bölgesi",
+                    "Marmara Bölgesi"
+                ],
+                "correct_answer": "Akdeniz Bölgesi",
+                "hint": "Bu bölgede kalkerli araziler yaygındır.",
+                "wrong_answer_explanation": "Karstik şekiller, suda kolay çözünebilen kayaçların (kalker, jips, kaya tuzu) yaygın olduğu bölgelerde görülür. Türkiye'de kalkerli arazilerin en yaygın olduğu bölge Akdeniz Bölgesi'dir. Bu nedenle mağara, düden, obruk gibi karstik şekiller en çok bu bölgede bulunur."
+            },
+            {
+                "category": "coğrafya",
+                "difficulty": "orta",
+                "topic": "türkiye'nin nüfus ve yerleşme",
+                "question": "Türkiye'de 'Beyin Göçü'nün temel nedenlerinden biri aşağıdakilerden hangisidir?",
+                "options": [
+                    "Nitelikli iş gücünün yurt dışında daha iyi imkanlar bulması",
+                    "Kırsal kesimde iş imkanlarının azalması",
+                    "Kentlerde yaşam maliyetinin artması",
+                    "Doğal afetler",
+                    "Eğitim seviyesinin düşüklüğü"
+                ],
+                "correct_answer": "Nitelikli iş gücünün yurt dışında daha iyi imkanlar bulması",
+                "hint": "Bu göç türü, genellikle eğitimli ve uzman kişileri kapsar.",
+                "wrong_answer_explanation": "'Beyin Göçü', eğitimli ve nitelikli iş gücünün, kendi ülkesindeki imkanların yetersizliği veya yurt dışında daha iyi çalışma, araştırma ve yaşam koşulları bulması nedeniyle başka ülkelere göç etmesidir. Kırsal kesimden göç veya yaşam maliyeti gibi faktörler, genel iç göç nedenleridir."
+            },
+            {
+                "category": "coğrafya",
+                "difficulty": "orta",
+                "topic": "tarım",
+                "question": "Türkiye'de 'Çay' tarımının sadece Doğu Karadeniz Bölgesi'nde yapılmasının temel nedeni nedir?",
+                "options": [
+                    "Her mevsim yağışlı ve ılıman iklim koşulları",
+                    "Toprak yapısının uygun olması",
+                    "Güneşlenme süresinin uzun olması",
+                    "Nüfus yoğunluğunun fazla olması",
+                    "Tarım alanlarının geniş olması"
+                ],
+                "correct_answer": "Her mevsim yağışlı ve ılıman iklim koşulları",
+                "hint": "Çay bitkisi, bol ve düzenli yağış ister.",
+                "wrong_answer_explanation": "Çay bitkisi, her mevsim düzenli ve bol yağış, ılıman sıcaklıklar isteyen özel bir iklim bitkisidir. Türkiye'de bu koşulları en iyi sağlayan bölge Doğu Karadeniz Bölgesi'dir (özellikle Rize çevresi). Bu nedenle çay tarımı sadece bu bölgede yoğunlaşmıştır."
+            },
+            {
+                "category": "coğrafya",
+                "difficulty": "orta",
+                "topic": "madenler ve enerji kaynakları",
+                "question": "Türkiye'de 'Petrol'ün ilk kez çıkarıldığı ve günümüzde de önemli üretim merkezlerinden biri olan şehir aşağıdakilerden hangisidir?",
+                "options": [
+                    "Batman",
+                    "Adıyaman",
+                    "Diyarbakır",
+                    "Siirt",
+                    "Mardin"
+                ],
+                "correct_answer": "Batman",
+                "hint": "Bu şehir, adını petrolle özdeşleştirmiştir.",
+                "wrong_answer_explanation": "Türkiye'de petrol ilk kez 1940 yılında Batman'ın Raman Dağı'nda bulunmuş ve çıkarılmaya başlanmıştır. Günümüzde de Batman, Türkiye'nin en önemli petrol üretim ve rafineri merkezlerinden biridir."
+            },
+            {
+                "category": "coğrafya",
+                "difficulty": "orta",
+                "topic": "sanayi ve endüstri",
+                "question": "Türkiye'de 'Şeker Fabrikaları'nın dağılışında temel belirleyici faktör aşağıdakilerden hangisidir?",
+                "options": [
+                    "Ham maddeye yakınlık",
+                    "Ulaşım olanakları",
+                    "Pazar alanlarına yakınlık",
+                    "Enerji kaynaklarına yakınlık",
+                    "İş gücü temini"
+                ],
+                "correct_answer": "Ham maddeye yakınlık",
+                "hint": "Şeker pancarı, kısa sürede bozulabilen bir üründür.",
+                "wrong_answer_explanation": "Şeker pancarı, hasat edildikten sonra kısa sürede bozulabilen bir tarım ürünüdür. Bu nedenle şeker fabrikaları, şeker pancarı ekim alanlarına yakın yerlerde kurulur. Ham maddeye yakınlık, şeker sanayisi için temel belirleyici faktördür."
+            },
+            {
+                "category": "coğrafya",
+                "difficulty": "orta",
+                "topic": "ulaşım",
+                "question": "Türkiye'de 'Karayolu Ulaşımı'nın en gelişmiş olmasının temel nedeni aşağıdakilerden hangisidir?",
+                "options": [
+                    "Her yere ulaşım imkanı sağlaması ve esnek olması",
+                    "En ucuz ulaşım yolu olması",
+                    "En hızlı ulaşım yolu olması",
+                    "Yük taşıma kapasitesinin en yüksek olması",
+                    "Devletin sadece karayolu yatırımı yapması"
+                ],
+                "correct_answer": "Her yere ulaşım imkanı sağlaması ve esnek olması",
+                "hint": "Kapıdan kapıya hizmet sunabilen tek ulaşım türüdür.",
+                "wrong_answer_explanation": "Karayolu ulaşımı, Türkiye'de en yaygın ve gelişmiş ulaşım türüdür. Bunun temel nedeni, diğer ulaşım türlerine göre daha esnek olması, her yere ulaşım imkanı sağlaması ve kapıdan kapıya hizmet sunabilmesidir. En ucuz veya en hızlı olması gibi ifadeler her zaman doğru değildir."
+            },
+            {
+                "category": "coğrafya",
+                "difficulty": "orta",
+                "topic": "ticaret",
+                "question": "Türkiye'nin dış ticaretinde 'İhracat' kalemleri arasında en büyük paya sahip olan ürün grubu aşağıdakilerden hangisidir?",
+                "options": [
+                    "Otomotiv ve makine sanayi ürünleri",
+                    "Tarım ürünleri",
+                    "Tekstil ürünleri",
+                    "Madencilik ürünleri",
+                    "Kimyasal ürünler"
+                ],
+                "correct_answer": "Otomotiv ve makine sanayi ürünleri",
+                "hint": "Türkiye'nin sanayi üretimindeki gelişimi bu durumu destekler.",
+                "wrong_answer_explanation": "Türkiye'nin dış ticaretinde, özellikle son yıllarda sanayi ürünleri, tarım ürünlerinin önüne geçmiştir. Otomotiv ve makine sanayi ürünleri, Türkiye'nin ihracatında en büyük paya sahip ürün grupları arasında yer almaktadır. Beyaz eşya, elektronik gibi ürünler de bu gruba dahildir."
+            }
+        ],
+        "zor": [
+            {
+                "category": "coğrafya",
+                "difficulty": "zor",
+                "topic": "türkiye'nin iklimi ve bitki örtüsü",
+                "question": "Türkiye'de 'Maki' bitki örtüsünün tahrip edilmesiyle ortaya çıkan, daha seyrek ve bodur çalılardan oluşan bitki topluluğuna ne ad verilir?",
+                "options": [
+                    "Garig",
+                    "Psödomaki",
+                    "Bozkır",
+                    "Antropojen Bozkır",
+                    "Tayga"
+                ],
+                "correct_answer": "Garig",
+                "hint": "Bu bitki örtüsü, Akdeniz iklim bölgesinde maki ormanlarının yok edilmesiyle oluşur.",
+                "wrong_answer_explanation": "Maki bitki örtüsünün tahrip edilmesiyle ortaya çıkan, daha seyrek ve bodur çalılardan oluşan bitki topluluğuna 'Garig' denir. Psödomaki Karadeniz'de, Antropojen Bozkır ise insan eliyle ormanların tahrip edilmesiyle oluşan bozkırlardır."
+            },
+            {
+                "category": "coğrafya",
+                "difficulty": "zor",
+                "topic": "türkiye'nin fiziki özellikleri",
+                "question": "Bir akarsuyun denize döküldüğü yerde, taşıdığı alüvyonları biriktirerek oluşturduğu üçgen biçimli ovaya ne ad verilir?",
+                "options": [
+                    "Delta ovası",
+                    "Tektonik ova",
+                    "Karstik ova",
+                    "Polye",
+                    "Peneplen"
+                ],
+                "correct_answer": "Delta ovası",
+                "hint": "Çukurova, Bafra ve Çarşamba ovaları bu tür ovalara örnektir.",
+                "wrong_answer_explanation": "Akarsuların denize döküldüğü yerlerde, taşıdıkları alüvyonları biriktirmesiyle oluşan verimli ovalara 'Delta Ovası' denir. Tektonik ovalar fay hatları üzerinde, karstik ovalar ise erime sonucu oluşur."
+            },
+            {
+                "category": "coğrafya",
+                "difficulty": "zor",
+                "topic": "hayvancılık",
+                "question": "Türkiye'de 'İpekböcekçiliği'nin son yıllarda üretim miktarının azalmasının temel nedeni aşağıdakilerden hangisidir?",
+                "options": [
+                    "Sentetik ipliğin yaygınlaşması",
+                    "Dut ağacı sayısının azalması",
+                    "İklim değişiklikleri",
+                    "Nüfus artışı",
+                    "Tarım alanlarının daralması"
+                ],
+                "correct_answer": "Sentetik ipliğin yaygınlaşması",
+                "hint": "Bu durum, doğal ipeğe olan talebi azaltmıştır.",
+                "wrong_answer_explanation": "İpekböcekçiliği, dut ağacına ve ipekböceği kozasına dayalı bir faaliyettir. Son yıllarda sentetik ipliğin yaygınlaşması ve daha ucuz olması, doğal ipeğe olan talebi azaltmış ve ipekböcekçiliği üretiminin düşmesine neden olmuştur. Dut ağacı sayısının azalması da bir etken olsa da, temel neden sentetik ürünlerin rekabetidir."
+            }
+        ],
+        "ösym sordu": [
+            {
+                "category": "coğrafya",
+                "difficulty": "ösym sordu",
+                "topic": "türkiye'nin iklimi ve bitki örtüsü",
+                "question": "Türkiye'de 'Yaz kuraklığı'nın en belirgin olduğu iklim tipi aşağıdakilerden hangisidir?",
+                "options": [
+                    "Akdeniz İklimi",
+                    "Karasal İklim",
+                    "Karadeniz İklimi",
+                    "Marmara Geçiş İklimi",
+                    "Sert Karasal İklim"
+                ],
+                "correct_answer": "Akdeniz İklimi",
+                "hint": "Bu iklim tipi, yazları sıcak ve kurak, kışları ılık ve yağışlı geçer.",
+                "wrong_answer_explanation": "Akdeniz İklimi, yazları sıcak ve kurak, kışları ılık ve yağışlı geçen bir iklim tipidir. Türkiye'de Akdeniz ve Ege kıyılarında yayılış gösterir. Yaz kuraklığı, bu iklimin en belirgin özelliğidir."
+            },
+            {
+                "category": "coğrafya",
+                "difficulty": "ösym sordu",
+                "topic": "türkiye'nin fiziki özellikleri",
+                "question": "Türkiye'de 'Volkanik Dağlar'ın en yoğun olarak bulunduğu bölge aşağıdakilerden hangisidir?",
+                "options": [
+                    "Doğu Anadolu Bölgesi",
+                    "İç Anadolu Bölgesi",
+                    "Akdeniz Bölgesi",
+                    "Ege Bölgesi",
+                    "Karadeniz Bölgesi"
+                ],
+                "correct_answer": "Doğu Anadolu Bölgesi",
+                "hint": "Ağrı, Süphan, Nemrut, Tendürek gibi dağlar bu bölgededir.",
+                "wrong_answer_explanation": "Türkiye'de volkanik dağlar, özellikle Doğu Anadolu Bölgesi'nde (Ağrı, Süphan, Nemrut, Tendürek) ve İç Anadolu Bölgesi'nde (Erciyes, Hasan Dağı, Melendiz, Karadağ, Karacadağ) yaygın olarak bulunur. Ancak en yoğun ve yüksek volkanik dağlar Doğu Anadolu'dadır."
+            },
+            {
+                "category": "coğrafya",
+                "difficulty": "ösym sordu",
+                "topic": "madenler ve enerji kaynakları",
+                "question": "Türkiye'de 'Jeotermal Enerji' potansiyelinin en yüksek olduğu ve bu enerjiden elektrik üretimi yapılan bölge aşağıdakilerden hangisidir?",
+                "options": [
+                    "Ege Bölgesi",
+                    "Marmara Bölgesi",
+                    "Akdeniz Bölgesi",
+                    "İç Anadolu Bölgesi",
+                    "Doğu Anadolu Bölgesi"
+                ],
+                "correct_answer": "Ege Bölgesi",
+                "hint": "Fay hatlarının yoğun olduğu bir bölgedir.",
+                "wrong_answer_explanation": "Türkiye, jeotermal enerji potansiyeli açısından oldukça zengindir. Fay hatlarının yoğun olduğu Ege Bölgesi (Denizli-Sarayköy, Aydın-Germencik) jeotermal enerji üretiminde ve elektrik üretiminde en önde gelen bölgemizdir."
+            },
+            {
+                "category": "coğrafya",
+                "difficulty": "ösym sordu",
+                "topic": "turizm",
+                "question": "Türkiye'de 'Kültür Turizmi' açısından önemli potansiyele sahip olan ve UNESCO Dünya Mirası Listesi'nde yer alan yerlerden biri olmayan aşağıdakilerden hangisidir?",
+                "options": [
+                    "Pamukkale Hierapolis",
+                    "Göbeklitepe",
+                    "Nemrut Dağı",
+                    "Kapadokya",
+                    "Antalya (Deniz Turizmi)"
+                ],
+                "correct_answer": "Antalya (Deniz Turizmi)",
+                "hint": "Antalya daha çok deniz ve kum turizmiyle öne çıkar.",
+                "wrong_answer_explanation": "Pamukkale Hierapolis, Göbeklitepe, Nemrut Dağı ve Kapadokya, Türkiye'nin UNESCO Dünya Mirası Listesi'nde yer alan ve kültür turizmi açısından büyük öneme sahip yerleridir. Antalya ise ağırlıklı olarak deniz, kum, güneş turizmiyle bilinir, kültürel mirasları olsa da genel olarak deniz turizmiyle öne çıkar."
+            },
+            {
+                "category": "coğrafya",
+                "difficulty": "ösym sordu",
+                "topic": "bölgeler coğrafyası",
+                "question": "Türkiye'de 'Narenciye' tarımının en yoğun yapıldığı bölge aşağıdakilerden hangisidir?",
+                "options": [
+                    "Akdeniz Bölgesi",
+                    "Ege Bölgesi",
+                    "Marmara Bölgesi",
+                    "Karadeniz Bölgesi",
+                    "Güneydoğu Anadolu Bölgesi"
+                ],
+                "correct_answer": "Akdeniz Bölgesi",
+                "hint": "Bu bitkiler, kış ılıklığına ihtiyaç duyar.",
+                "wrong_answer_explanation": "Narenciye (turunçgiller) tarımı, kış ılıklığına ihtiyaç duyan bitkilerdir. Türkiye'de bu koşulları en iyi sağlayan ve narenciye üretiminin en yoğun yapıldığı bölge Akdeniz Bölgesi'dir. Özellikle Adana, Mersin, Hatay ve Antalya illeri narenciye üretiminde öne çıkar."
+            }
+        ]
+    }
+}

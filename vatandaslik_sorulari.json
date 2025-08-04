@@ -1,0 +1,716 @@
+{
+    "vatandaslik": {
+        "kolay": [
+            {
+                "category": "vatandaslik",
+                "difficulty": "kolay",
+                "topic": "temel hukuk kavramları",
+                "question": "Hukuk kurallarının temel özelliklerinden biri olan 'yaptırım' (müeyyide) ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+                "options": [
+                    "Maddi bir zorlama içerir.",
+                    "Devlet gücüyle desteklenir.",
+                    "Hukuk kurallarına uyulmaması durumunda uygulanır.",
+                    "Sadece para cezası şeklinde olabilir.",
+                    "Cezalandırma veya tazminat amacı taşır."
+                ],
+                "correct_answer": "Sadece para cezası şeklinde olabilir.",
+                "hint": "Yaptırımlar, hapis, tazminat gibi farklı biçimlerde de olabilir.",
+                "wrong_answer_explanation": "Hukuk kurallarının yaptırımları sadece para cezası şeklinde olmaz; hapis cezası, iptal, cebri icra, tazminat gibi farklı şekillerde de karşımıza çıkabilir. Yaptırım, hukuk kuralına uyulmadığında devlet gücüyle uygulanan tepkidir."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "kolay",
+                "topic": "temel hukuk kavramları",
+                "question": "Hukuk kurallarının temel özelliklerinden biri olan 'yaptırım' (müeyyide) ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+                "options": [
+                    "Maddi bir zorlama içerir.",
+                    "Devlet gücüyle desteklenir.",
+                    "Hukuk kurallarına uyulmaması durumunda uygulanır.",
+                    "Sadece para cezası şeklinde olabilir.",
+                    "Cezalandırma veya tazminat amacı taşır."
+                ],
+                "correct_answer": "Sadece para cezası şeklinde olabilir.",
+                "hint": "Yaptırımlar, hapis, tazminat gibi farklı biçimlerde de olabilir.",
+                "wrong_answer_explanation": "Hukuk kurallarının yaptırımları sadece para cezası şeklinde olmaz; hapis cezası, iptal, cebri icra, tazminat gibi farklı şekillerde de karşımıza çıkabilir. Yaptırım, hukuk kuralına uyulmadığında devlet gücüyle uygulanan tepkidir."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "kolay",
+                "topic": "temel hukuk kavramları",
+                "question": "Hukuk kurallarının temel özelliklerinden biri olan 'yaptırım' (müeyyide) ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+                "options": [
+                    "Maddi bir zorlama içerir.",
+                    "Devlet gücüyle desteklenir.",
+                    "Hukuk kurallarına uyulmaması durumunda uygulanır.",
+                    "Sadece para cezası şeklinde olabilir.",
+                    "Cezalandırma veya tazminat amacı taşır."
+                ],
+                "correct_answer": "Sadece para cezası şeklinde olabilir.",
+                "hint": "Yaptırımlar, hapis, tazminat gibi farklı biçimlerde de olabilir.",
+                "wrong_answer_explanation": "Hukuk kurallarının yaptırımları sadece para cezası şeklinde olmaz; hapis cezası, iptal, cebri icra, tazminat gibi farklı şekillerde de karşımıza çıkabilir. Yaptırım, hukuk kuralına uyulmadığında devlet gücüyle uygulanan tepkidir."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "kolay",
+                "topic": "temel hukuk kavramları",
+                "question": "Hukukun yazılı kaynakları arasında aşağıdakilerden hangisi yer almaz?",
+                "options": [
+                    "Kanun",
+                    "Tüzük",
+                    "Yönetmelik",
+                    "Uluslararası Antlaşma",
+                    "Örf ve Adet Hukuku"
+                ],
+                "correct_answer": "Örf ve Adet Hukuku",
+                "hint": "Bu, hukukun yazısız kaynaklarından biridir.",
+                "wrong_answer_explanation": "Örf ve adet hukuku, hukukun yazısız kaynakları arasında yer alır. Kanun, tüzük, yönetmelik ve uluslararası antlaşmalar ise hukukun yazılı kaynaklarıdır."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "kolay",
+                "topic": "temel hukuk kavramları",
+                "question": "Hukukun yazılı kaynakları arasında aşağıdakilerden hangisi yer almaz?",
+                "options": [
+                    "Kanun",
+                    "Tüzük",
+                    "Yönetmelik",
+                    "Uluslararası Antlaşma",
+                    "Örf ve Adet Hukuku"
+                ],
+                "correct_answer": "Örf ve Adet Hukuku",
+                "hint": "Bu, hukukun yazısız kaynaklarından biridir.",
+                "wrong_answer_explanation": "Örf ve adet hukuku, hukukun yazısız kaynakları arasında yer alır. Kanun, tüzük, yönetmelik ve uluslararası antlaşmalar ise hukukun yazılı kaynaklarıdır."
+            }
+        ],
+        "orta": [
+            {
+                "category": "vatandaslik",
+                "difficulty": "orta",
+                "topic": "anayasal kavramlar",
+                "question": "1982 Anayasası'na göre, 'anayasanın üstünlüğü ve bağlayıcılığı' ilkesi ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+                "options": [
+                    "Yasama, yürütme ve yargı organları anayasa hükümlerine uymak zorundadır.",
+                    "Sadece yasama organı anayasaya uymak zorundadır.",
+                    "Anayasa hükümleri, kanunlardan sonra gelir.",
+                    "Uluslararası antlaşmalar anayasadan üstündür.",
+                    "Anayasa, sadece temel hak ve özgürlükleri düzenler."
+                ],
+                "correct_answer": "Yasama, yürütme ve yargı organları anayasa hükümlerine uymak zorundadır.",
+                "hint": "Anayasa, devletin temel hukuk belgesi olup, tüm organları bağlar.",
+                "wrong_answer_explanation": "1982 Anayasası'nın 11. maddesi 'Anayasa hükümleri, yasama, yürütme ve yargı organlarını, idare makamlarını ve diğer kuruluş ve kişileri bağlayan temel hukuk kurallarıdır.' der. Bu, anayasanın üstünlüğünü ve herkes için bağlayıcı olduğunu ifade eder."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "orta",
+                "topic": "türk anayasa tarihi",
+                "question": "Türk anayasa tarihinde 'Kanun-i Esasi' hangi yılda kabul edilmiştir?",
+                "options": [
+                    "1876",
+                    "1921",
+                    "1924",
+                    "1961",
+                    "1982"
+                ],
+                "correct_answer": "1876",
+                "hint": "Bu anayasa, Osmanlı Devleti'nin ilk anayasasıdır.",
+                "wrong_answer_explanation": "Kanun-i Esasi, Osmanlı Devleti'nin ilk anayasası olup 1876 yılında kabul edilmiştir. Diğer yıllar Cumhuriyet döneminin anayasalarına aittir."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "orta",
+                "topic": "temel hak ödevler",
+                "question": "1982 Anayasası'na göre, herkesin yaşama, maddi ve manevi varlığını koruma ve geliştirme hakkı hangi temel haklar grubunda yer alır?",
+                "options": [
+                    "Kişi Hakları ve Ödevleri",
+                    "Sosyal ve Ekonomik Haklar ve Ödevler",
+                    "Siyasi Haklar ve Ödevler",
+                    "Çevre Hakları",
+                    "Eğitim Hakları"
+                ],
+                "correct_answer": "Kişi Hakları ve Ödevleri",
+                "hint": "Bu haklar, bireyin doğuştan sahip olduğu ve devletin müdahale edemeyeceği haklardır.",
+                "wrong_answer_explanation": "Yaşama, maddi ve manevi varlığı koruma ve geliştirme hakkı, bireyin temel haklarından olup 'Kişi Hakları ve Ödevleri' başlığı altında düzenlenmiştir. Bu haklar, devletin bireye müdahale edemeyeceği, dokunulmaz, devredilmez haklardır."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "orta",
+                "topic": "anayasal kavramlar",
+                "question": "1982 Anayasası'na göre, 'anayasanın üstünlüğü ve bağlayıcılığı' ilkesi ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+                "options": [
+                    "Yasama, yürütme ve yargı organları anayasa hükümlerine uymak zorundadır.",
+                    "Sadece yasama organı anayasaya uymak zorundadır.",
+                    "Anayasa hükümleri, kanunlardan sonra gelir.",
+                    "Uluslararası antlaşmalar anayasadan üstündür.",
+                    "Anayasa, sadece temel hak ve özgürlükleri düzenler."
+                ],
+                "correct_answer": "Yasama, yürütme ve yargı organları anayasa hükümlerine uymak zorundadır.",
+                "hint": "Anayasa, devletin temel hukuk belgesi olup, tüm organları bağlar.",
+                "wrong_answer_explanation": "1982 Anayasası'nın 11. maddesi 'Anayasa hükümleri, yasama, yürütme ve yargı organlarını, idare makamlarını ve diğer kuruluş ve kişileri bağlayan temel hukuk kurallarıdır.' der. Bu, anayasanın üstünlüğünü ve herkes için bağlayıcı olduğunu ifade eder."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "orta",
+                "topic": "türk anayasa tarihi",
+                "question": "Türk anayasa tarihinde 'Kanun-i Esasi' hangi yılda kabul edilmiştir?",
+                "options": [
+                    "1876",
+                    "1921",
+                    "1924",
+                    "1961",
+                    "1982"
+                ],
+                "correct_answer": "1876",
+                "hint": "Bu anayasa, Osmanlı Devleti'nin ilk anayasasıdır.",
+                "wrong_answer_explanation": "Kanun-i Esasi, Osmanlı Devleti'nin ilk anayasası olup 1876 yılında kabul edilmiştir. Diğer yıllar Cumhuriyet döneminin anayasalarına aittir."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "orta",
+                "topic": "temel hak ödevler",
+                "question": "1982 Anayasası'na göre, herkesin yaşama, maddi ve manevi varlığını koruma ve geliştirme hakkı hangi temel haklar grubunda yer alır?",
+                "options": [
+                    "Kişi Hakları ve Ödevleri",
+                    "Sosyal ve Ekonomik Haklar ve Ödevler",
+                    "Siyasi Haklar ve Ödevler",
+                    "Çevre Hakları",
+                    "Eğitim Hakları"
+                ],
+                "correct_answer": "Kişi Hakları ve Ödevleri",
+                "hint": "Bu haklar, bireyin doğuştan sahip olduğu ve devletin müdahale edemeyeceği haklardır.",
+                "wrong_answer_explanation": "Yaşama, maddi ve manevi varlığı koruma ve geliştirme hakkı, bireyin temel haklarından olup 'Kişi Hakları ve Ödevleri' başlığı altında düzenlenmiştir. Bu haklar, devletin bireye müdahale edemeyeceği, dokunulmaz, devredilmez haklardır."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "orta",
+                "topic": "anayasal kavramlar",
+                "question": "1982 Anayasası'na göre, 'anayasanın üstünlüğü ve bağlayıcılığı' ilkesi ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+                "options": [
+                    "Yasama, yürütme ve yargı organları anayasa hükümlerine uymak zorundadır.",
+                    "Sadece yasama organı anayasaya uymak zorundadır.",
+                    "Anayasa hükümleri, kanunlardan sonra gelir.",
+                    "Uluslararası antlaşmalar anayasadan üstündür.",
+                    "Anayasa, sadece temel hak ve özgürlükleri düzenler."
+                ],
+                "correct_answer": "Yasama, yürütme ve yargı organları anayasa hükümlerine uymak zorundadır.",
+                "hint": "Anayasa, devletin temel hukuk belgesi olup, tüm organları bağlar.",
+                "wrong_answer_explanation": "1982 Anayasası'nın 11. maddesi 'Anayasa hükümleri, yasama, yürütme ve yargı organlarını, idare makamlarını ve diğer kuruluş ve kişileri bağlayan temel hukuk kurallarıdır.' der. Bu, anayasanın üstünlüğünü ve herkes için bağlayıcı olduğunu ifade eder."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "orta",
+                "topic": "türk anayasa tarihi",
+                "question": "Türk anayasa tarihinde 'Kanun-i Esasi' hangi yılda kabul edilmiştir?",
+                "options": [
+                    "1876",
+                    "1921",
+                    "1924",
+                    "1961",
+                    "1982"
+                ],
+                "correct_answer": "1876",
+                "hint": "Bu anayasa, Osmanlı Devleti'nin ilk anayasasıdır.",
+                "wrong_answer_explanation": "Kanun-i Esasi, Osmanlı Devleti'nin ilk anayasası olup 1876 yılında kabul edilmiştir. Diğer yıllar Cumhuriyet döneminin anayasalarına aittir."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "orta",
+                "topic": "temel hak ödevler",
+                "question": "1982 Anayasası'na göre, herkesin yaşama, maddi ve manevi varlığını koruma ve geliştirme hakkı hangi temel haklar grubunda yer alır?",
+                "options": [
+                    "Kişi Hakları ve Ödevleri",
+                    "Sosyal ve Ekonomik Haklar ve Ödevler",
+                    "Siyasi Haklar ve Ödevler",
+                    "Çevre Hakları",
+                    "Eğitim Hakları"
+                ],
+                "correct_answer": "Kişi Hakları ve Ödevleri",
+                "hint": "Bu haklar, bireyin doğuştan sahip olduğu ve devletin müdahale edemeyeceği haklardır.",
+                "wrong_answer_explanation": "Yaşama, maddi ve manevi varlığı koruma ve geliştirme hakkı, bireyin temel haklarından olup 'Kişi Hakları ve Ödevleri' başlığı altında düzenlenmiştir. Bu haklar, devletin bireye müdahale edemeyeceği, dokunulmaz, devredilmez haklardır."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "orta",
+                "topic": "anayasal kavramlar",
+                "question": "1982 Anayasası'na göre, 'Temel Hak ve Hürriyetlerin Sınırlanması' ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+                "options": [
+                    "Sadece kanunla sınırlanabilir.",
+                    "Cumhurbaşkanlığı Kararnamesi ile sınırlanabilir.",
+                    "Yönetmelik ile sınırlanabilir.",
+                    "Sadece olağanüstü hallerde sınırlanabilir.",
+                    "Hiçbir şekilde sınırlanamaz."
+                ],
+                "correct_answer": "Sadece kanunla sınırlanabilir.",
+                "hint": "Bu, anayasal bir güvencedir.",
+                "wrong_answer_explanation": "1982 Anayasası'nın 13. maddesine göre, temel hak ve hürriyetler, ancak kanunla ve Anayasa'nın ilgili maddelerinde belirtilen sınırlama sebeplerine bağlı olarak sınırlanabilir. Cumhurbaşkanlığı Kararnamesi veya yönetmelik ile sınırlanamaz."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "orta",
+                "topic": "türk anayasa tarihi",
+                "question": "Türk anayasa tarihinde, 'Çok Partili Hayata Geçiş'in ilk denemesinin yapıldığı anayasa aşağıdakilerden hangisidir?",
+                "options": [
+                    "1924 Anayasası",
+                    "1961 Anayasası",
+                    "1982 Anayasası",
+                    "Kanun-i Esasi (1876)",
+                    "1921 Teşkilat-ı Esasiye Kanunu"
+                ],
+                "correct_answer": "1924 Anayasası",
+                "hint": "Bu anayasa döneminde Terakkiperver Cumhuriyet Fırkası ve Serbest Cumhuriyet Fırkası gibi partiler kurulmuştur.",
+                "wrong_answer_explanation": "Türk anayasa tarihinde çok partili hayata geçişin ilk denemeleri 1924 Anayasası döneminde (Terakkiperver Cumhuriyet Fırkası ve Serbest Cumhuriyet Fırkası'nın kurulmasıyla) yaşanmıştır. 1961 Anayasası ise çok partili hayatın tam anlamıyla yerleştiği bir dönemin anayasasıdır."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "orta",
+                "topic": "temel hak ödevler",
+                "question": "1982 Anayasası'na göre, 'Sosyal ve Ekonomik Haklar ve Ödevler' grubunda yer alan haklardan biri aşağıdakilerden hangisidir?",
+                "options": [
+                    "Eğitim ve Öğrenim Hakkı",
+                    "Özel Hayatın Gizliliği",
+                    "Düşünce ve Kanaat Hürriyeti",
+                    "Konut Dokunulmazlığı",
+                    "Seçme ve Seçilme Hakkı"
+                ],
+                "correct_answer": "Eğitim ve Öğrenim Hakkı",
+                "hint": "Bu haklar, devletin sosyal devlet ilkesi gereği sağlamakla yükümlü olduğu haklardır.",
+                "wrong_answer_explanation": "Eğitim ve Öğrenim Hakkı, 1982 Anayasası'nda 'Sosyal ve Ekonomik Haklar ve Ödevler' başlığı altında düzenlenmiştir. Özel hayatın gizliliği, düşünce ve kanaat hürriyeti, konut dokunulmazlığı 'Kişi Hakları ve Ödevleri' grubunda; seçme ve seçilme hakkı ise 'Siyasi Haklar ve Ödevler' grubunda yer alır."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "orta",
+                "topic": "anayasal kavramlar",
+                "question": "1982 Anayasası'na göre, 'Temel Hak ve Hürriyetlerin Sınırlanması' ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+                "options": [
+                    "Sadece kanunla sınırlanabilir.",
+                    "Cumhurbaşkanlığı Kararnamesi ile sınırlanabilir.",
+                    "Yönetmelik ile sınırlanabilir.",
+                    "Sadece olağanüstü hallerde sınırlanabilir.",
+                    "Hiçbir şekilde sınırlanamaz."
+                ],
+                "correct_answer": "Sadece kanunla sınırlanabilir.",
+                "hint": "Bu, anayasal bir güvencedir.",
+                "wrong_answer_explanation": "1982 Anayasası'nın 13. maddesine göre, temel hak ve hürriyetler, ancak kanunla ve Anayasa'nın ilgili maddelerinde belirtilen sınırlama sebeplerine bağlı olarak sınırlanabilir. Cumhurbaşkanlığı Kararnamesi veya yönetmelik ile sınırlanamaz."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "orta",
+                "topic": "türk anayasa tarihi",
+                "question": "Türk anayasa tarihinde, 'Çok Partili Hayata Geçiş'in ilk denemesinin yapıldığı anayasa aşağıdakilerden hangisidir?",
+                "options": [
+                    "1924 Anayasası",
+                    "1961 Anayasası",
+                    "1982 Anayasası",
+                    "Kanun-i Esasi (1876)",
+                    "1921 Teşkilat-ı Esasiye Kanunu"
+                ],
+                "correct_answer": "1924 Anayasası",
+                "hint": "Bu anayasa döneminde Terakkiperver Cumhuriyet Fırkası ve Serbest Cumhuriyet Fırkası gibi partiler kurulmuştur.",
+                "wrong_answer_explanation": "Türk anayasa tarihinde çok partili hayata geçişin ilk denemeleri 1924 Anayasası döneminde (Terakkiperver Cumhuriyet Fırkası ve Serbest Cumhuriyet Fırkası'nın kurulmasıyla) yaşanmıştır. 1961 Anayasası ise çok partili hayatın tam anlamıyla yerleştiği bir dönemin anayasasıdır."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "orta",
+                "topic": "temel hak ödevler",
+                "question": "1982 Anayasası'na göre, 'Sosyal ve Ekonomik Haklar ve Ödevler' grubunda yer alan haklardan biri aşağıdakilerden hangisidir?",
+                "options": [
+                    "Eğitim ve Öğrenim Hakkı",
+                    "Özel Hayatın Gizliliği",
+                    "Düşünce ve Kanaat Hürriyeti",
+                    "Konut Dokunulmazlığı",
+                    "Seçme ve Seçilme Hakkı"
+                ],
+                "correct_answer": "Eğitim ve Öğrenim Hakkı",
+                "hint": "Bu haklar, devletin sosyal devlet ilkesi gereği sağlamakla yükümlü olduğu haklardır.",
+                "wrong_answer_explanation": "Eğitim ve Öğrenim Hakkı, 1982 Anayasası'nda 'Sosyal ve Ekonomik Haklar ve Ödevler' başlığı altında düzenlenmiştir. Özel hayatın gizliliği, düşünce ve kanaat hürriyeti, konut dokunulmazlığı 'Kişi Hakları ve Ödevleri' grubunda; seçme ve seçilme hakkı ise 'Siyasi Haklar ve Ödevler' grubunda yer alır."
+            }
+        ],
+        "zor": [
+            {
+                "category": "vatandaslik",
+                "difficulty": "zor",
+                "topic": "yasama",
+                "question": "Türkiye Büyük Millet Meclisi'nin görev ve yetkileri arasında aşağıdakilerden hangisi yer almaz?",
+                "options": [
+                    "Kanun çıkarmak",
+                    "Uluslararası antlaşmaları onaylamak",
+                    "Bütçe ve kesin hesap kanunlarını görüşmek",
+                    "Cumhurbaşkanı'nı seçmek",
+                    "Genel ve özel af ilan etmek"
+                ],
+                "correct_answer": "Cumhurbaşkanı'nı seçmek",
+                "hint": "Türkiye'de Cumhurbaşkanı, halk tarafından seçilir.",
+                "wrong_answer_explanation": "2017 Anayasa değişikliği ile Cumhurbaşkanı'nın halk tarafından seçilmesi esası getirilmiştir. Dolayısıyla TBMM'nin Cumhurbaşkanı'nı seçme görevi bulunmamaktadır. Diğer seçenekler TBMM'nin görev ve yetkileri arasındadır."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "zor",
+                "topic": "yasama",
+                "question": "1982 Anayasası'na göre, 'yasama dokunulmazlığı' ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+                "options": [
+                    "Milletvekillerinin görevleri sırasında veya görevleri dışında söyledikleri sözlerden ve oy kullanmaktan sorumlu tutulmamalarını sağlar.",
+                    "Meclis kararıyla kaldırılabilir.",
+                    "Milletvekilliği sona erdiğinde de devam eder.",
+                    "Amacı, milletvekillerinin görevlerini serbestçe yapmalarını sağlamaktır.",
+                    "Siyasi partilerin grup toplantılarında yapılan konuşmaları da kapsar."
+                ],
+                "correct_answer": "Milletvekilliği sona erdiğinde de devam eder.",
+                "hint": "Yasama dokunulmazlığı, milletvekilliği süresiyle sınırlıdır.",
+                "wrong_answer_explanation": "Yasama dokunulmazlığı, milletvekilliği süresiyle sınırlı bir korumadır ve milletvekilliği sona erdiğinde kalkar. Amacı, milletvekillerinin görevlerini serbestçe yapmalarını sağlamaktır. Meclis kararıyla kaldırılabilir ve görevleri sırasındaki söz ve oylardan sorumsuzluk (yasama sorumsuzluğu) ile karıştırılmamalıdır."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "zor",
+                "topic": "yürütme",
+                "question": "Türkiye Cumhuriyeti'nde Cumhurbaşkanlığı Kararnamesi ile düzenlenemeyecek konular arasında aşağıdakilerden hangisi yer alır?",
+                "options": [
+                    "Temel haklar ve hürriyetler",
+                    "Bakanlıkların kurulması",
+                    "Üst kademe kamu yöneticilerinin atanması",
+                    "Devlet Denetleme Kurulu'nun işleyişi",
+                    "Milli Güvenlik Kurulu'nun gündemi"
+                ],
+                "correct_answer": "Temel haklar ve hürriyetler",
+                "hint": "Temel haklar ve hürriyetler, sadece kanunla düzenlenebilir.",
+                "wrong_answer_explanation": "Anayasa'ya göre temel haklar, kişi hak ve ödevleri ile siyasi hak ve ödevler Cumhurbaşkanlığı Kararnamesi ile düzenlenemez. Bu konuların düzenlenmesi yalnızca kanunla mümkündür. Diğer konular Cumhurbaşkanlığı Kararnamesi ile düzenlenebilir."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "zor",
+                "topic": "yasama",
+                "question": "Türkiye Büyük Millet Meclisi'nin görev ve yetkileri arasında aşağıdakilerden hangisi yer almaz?",
+                "options": [
+                    "Kanun çıkarmak",
+                    "Uluslararası antlaşmaları onaylamak",
+                    "Bütçe ve kesin hesap kanunlarını görüşmek",
+                    "Cumhurbaşkanı'nı seçmek",
+                    "Genel ve özel af ilan etmek"
+                ],
+                "correct_answer": "Cumhurbaşkanı'nı seçmek",
+                "hint": "Türkiye'de Cumhurbaşkanı, halk tarafından seçilir.",
+                "wrong_answer_explanation": "2017 Anayasa değişikliği ile Cumhurbaşkanı'nın halk tarafından seçilmesi esası getirilmiştir. Dolayısıyla TBMM'nin Cumhurbaşkanı'nı seçme görevi bulunmamaktadır. Diğer seçenekler TBMM'nin görev ve yetkileri arasındadır."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "zor",
+                "topic": "yürütme",
+                "question": "Türkiye Cumhuriyeti'nde Cumhurbaşkanlığı Kararnamesi ile düzenlenemeyecek konular arasında aşağıdakilerden hangisi yer alır?",
+                "options": [
+                    "Temel haklar ve hürriyetler",
+                    "Bakanlıkların kurulması",
+                    "Üst kademe kamu yöneticilerinin atanması",
+                    "Devlet Denetleme Kurulu'nun işleyişi",
+                    "Milli Güvenlik Kurulu'nun gündemi"
+                ],
+                "correct_answer": "Temel haklar ve hürriyetler",
+                "hint": "Temel haklar ve hürriyetler, sadece kanunla düzenlenebilir.",
+                "wrong_answer_explanation": "Anayasa'ya göre temel haklar, kişi hak ve ödevleri ile siyasi hak ve ödevler Cumhurbaşkanlığı Kararnamesi ile düzenlenemez. Bu konuların düzenlenmesi yalnızca kanunla mümkündür. Diğer konular Cumhurbaşkanlığı Kararnamesi ile düzenlenebilir."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "zor",
+                "topic": "yargı",
+                "question": "Türkiye'de adli yargı kolunun en üst mahkemesi aşağıdakilerden hangisidir?",
+                "options": [
+                    "Yargıtay",
+                    "Danıştay",
+                    "Anayasa Mahkemesi",
+                    "Sayıştay",
+                    "Uyuşmazlık Mahkemesi"
+                ],
+                "correct_answer": "Yargıtay",
+                "hint": "Bu mahkeme, adli davalarda temyiz mercii olarak görev yapar.",
+                "wrong_answer_explanation": "Türkiye'de adli yargı kolunun en üst mahkemesi Yargıtay'dır. Danıştay idari yargının, Anayasa Mahkemesi anayasal yargının, Sayıştay mali denetimin, Uyuşmazlık Mahkemesi ise yargı kolları arasındaki görev uyuşmazlıklarının çözümünde görevlidir."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "zor",
+                "topic": "yasama",
+                "question": "Türkiye Büyük Millet Meclisi'nin görev ve yetkileri arasında aşağıdakilerden hangisi yer almaz?",
+                "options": [
+                    "Kanun çıkarmak",
+                    "Uluslararası antlaşmaları onaylamak",
+                    "Bütçe ve kesin hesap kanunlarını görüşmek",
+                    "Cumhurbaşkanı'nı seçmek",
+                    "Genel ve özel af ilan etmek"
+                ],
+                "correct_answer": "Cumhurbaşkanı'nı seçmek",
+                "hint": "Türkiye'de Cumhurbaşkanı, halk tarafından seçilir.",
+                "wrong_answer_explanation": "2017 Anayasa değişikliği ile Cumhurbaşkanı'nın halk tarafından seçilmesi esası getirilmiştir. Dolayısıyla TBMM'nin Cumhurbaşkanı'nı seçme görevi bulunmamaktadır. Diğer seçenekler TBMM'nin görev ve yetkileri arasındadır."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "zor",
+                "topic": "yürütme",
+                "question": "Türkiye Cumhuriyeti'nde Cumhurbaşkanlığı Kararnamesi ile düzenlenemeyecek konular arasında aşağıdakilerden hangisi yer alır?",
+                "options": [
+                    "Temel haklar ve hürriyetler",
+                    "Bakanlıkların kurulması",
+                    "Üst kademe kamu yöneticilerinin atanması",
+                    "Devlet Denetleme Kurulu'nun işleyişi",
+                    "Milli Güvenlik Kurulu'nun gündemi"
+                ],
+                "correct_answer": "Temel haklar ve hürriyetler",
+                "hint": "Temel haklar ve hürriyetler, sadece kanunla düzenlenebilir.",
+                "wrong_answer_explanation": "Anayasa'ya göre temel haklar, kişi hak ve ödevleri ile siyasi hak ve ödevler Cumhurbaşkanlığı Kararnamesi ile düzenlenemez. Bu konuların düzenlenmesi yalnızca kanunla mümkündür. Diğer konular Cumhurbaşkanlığı Kararnamesi ile düzenlenebilir."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "zor",
+                "topic": "yargı",
+                "question": "Türkiye'de adli yargı kolunun en üst mahkemesi aşağıdakilerden hangisidir?",
+                "options": [
+                    "Yargıtay",
+                    "Danıştay",
+                    "Anayasa Mahkemesi",
+                    "Sayıştay",
+                    "Uyuşmazlık Mahkemesi"
+                ],
+                "correct_answer": "Yargıtay",
+                "hint": "Bu mahkeme, adli davalarda temyiz mercii olarak görev yapar.",
+                "wrong_answer_explanation": "Türkiye'de adli yargı kolunun en üst mahkemesi Yargıtay'dır. Danıştay idari yargının, Anayasa Mahkemesi anayasal yargının, Sayıştay mali denetimin, Uyuşmazlık Mahkemesi ise yargı kolları arasındaki görev uyuşmazlıklarının çözümünde görevlidir."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "zor",
+                "topic": "yasama",
+                "question": "Türkiye Büyük Millet Meclisi'nde 'Kanun Teklifi' verme yetkisi aşağıdakilerden hangisine aittir?",
+                "options": [
+                    "Milletvekilleri",
+                    "Cumhurbaşkanı",
+                    "Bakanlar Kurulu",
+                    "Yargıtay",
+                    "Danıştay"
+                ],
+                "correct_answer": "Milletvekilleri",
+                "hint": "Yasama yetkisi, TBMM'ye aittir.",
+                "wrong_answer_explanation": "2017 Anayasa değişikliği ile Bakanlar Kurulu'nun kanun tasarısı sunma yetkisi kaldırılmış, kanun teklifi verme yetkisi sadece milletvekillerine tanınmıştır. Cumhurbaşkanlığı Kararnamesi çıkarma yetkisi Cumhurbaşkanı'na aittir."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "zor",
+                "topic": "yürütme",
+                "question": "Türkiye Cumhuriyeti'nde 'Cumhurbaşkanı'nın görev ve yetkileri arasında aşağıdakilerden hangisi yer almaz?",
+                "options": [
+                    "Kanunları yayımlamak",
+                    "Uluslararası antlaşmaları onaylamak",
+                    "Anayasa Mahkemesi'ne üye seçmek",
+                    "Genelkurmay Başkanı'nı atamak",
+                    "Bütçe kanununu hazırlamak"
+                ],
+                "correct_answer": "Bütçe kanununu hazırlamak",
+                "hint": "Bütçe kanununu hazırlama yetkisi, Cumhurbaşkanlığı Hükümet Sistemi'nde Cumhurbaşkanlığı'na aittir, ancak 'kanun' olarak TBMM'ye sunulur.",
+                "wrong_answer_explanation": "Cumhurbaşkanı, kanunları yayımlar, uluslararası antlaşmaları onaylar, Anayasa Mahkemesi'ne üye seçer, Genelkurmay Başkanı'nı atar. Bütçe kanununu 'hazırlama' yetkisi Cumhurbaşkanlığı Hükümet Sistemi'nde Cumhurbaşkanlığı'na aittir, ancak TBMM'ye sunulur ve TBMM tarafından kabul edilir. Soru 'hazırlamak' olarak sorulduğu için bu karışıklık olabilir, ancak genel anlamda bütçe kanunu bir yasama faaliyeti olarak TBMM'nin yetkisindedir."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "zor",
+                "topic": "yargı",
+                "question": "Türkiye'de 'İdari Yargı' kolunun en üst mahkemesi aşağıdakilerden hangisidir?",
+                "options": [
+                    "Danıştay",
+                    "Yargıtay",
+                    "Anayasa Mahkemesi",
+                    "Sayıştay",
+                    "Uyuşmazlık Mahkemesi"
+                ],
+                "correct_answer": "Danıştay",
+                "hint": "Bu mahkeme, idari davalarda temyiz mercii olarak görev yapar.",
+                "wrong_answer_explanation": "Türkiye'de idari yargı kolunun en üst mahkemesi 'Danıştay'dır. Yargıtay adli yargının, Anayasa Mahkemesi anayasal yargının, Sayıştay mali denetimin, Uyuşmazlık Mahkemesi ise yargı kolları arasındaki görev uyuşmazlıklarının çözümünde görevlidir."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "zor",
+                "topic": "yasama",
+                "question": "Türkiye Büyük Millet Meclisi'nde 'Kanun Teklifi' verme yetkisi aşağıdakilerden hangisine aittir?",
+                "options": [
+                    "Milletvekilleri",
+                    "Cumhurbaşkanı",
+                    "Bakanlar Kurulu",
+                    "Yargıtay",
+                    "Danıştay"
+                ],
+                "correct_answer": "Milletvekilleri",
+                "hint": "Yasama yetkisi, TBMM'ye aittir.",
+                "wrong_answer_explanation": "2017 Anayasa değişikliği ile Bakanlar Kurulu'nun kanun tasarısı sunma yetkisi kaldırılmış, kanun teklifi verme yetkisi sadece milletvekillerine tanınmıştır. Cumhurbaşkanlığı Kararnamesi çıkarma yetkisi Cumhurbaşkanı'na aittir."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "zor",
+                "topic": "yürütme",
+                "question": "Türkiye Cumhuriyeti'nde 'Cumhurbaşkanı'nın görev ve yetkileri arasında aşağıdakilerden hangisi yer almaz?",
+                "options": [
+                    "Kanunları yayımlamak",
+                    "Uluslararası antlaşmaları onaylamak",
+                    "Anayasa Mahkemesi'ne üye seçmek",
+                    "Genelkurmay Başkanı'nı atamak",
+                    "Bütçe kanununu hazırlamak"
+                ],
+                "correct_answer": "Bütçe kanununu hazırlamak",
+                "hint": "Bütçe kanununu hazırlama yetkisi, Cumhurbaşkanlığı Hükümet Sistemi'nde Cumhurbaşkanlığı'na aittir, ancak 'kanun' olarak TBMM'ye sunulur.",
+                "wrong_answer_explanation": "Cumhurbaşkanı, kanunları yayımlar, uluslararası antlaşmaları onaylar, Anayasa Mahkemesi'ne üye seçer, Genelkurmay Başkanı'nı atar. Bütçe kanununu 'hazırlama' yetkisi Cumhurbaşkanlığı Hükümet Sistemi'nde Cumhurbaşkanlığı'na aittir, ancak TBMM'ye sunulur ve TBMM tarafından kabul edilir. Soru 'hazırlamak' olarak sorulduğu için bu karışıklık olabilir, ancak genel anlamda bütçe kanunu bir yasama faaliyeti olarak TBMM'nin yetkisindedir."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "zor",
+                "topic": "yargı",
+                "question": "Türkiye'de 'İdari Yargı' kolunun en üst mahkemesi aşağıdakilerden hangisidir?",
+                "options": [
+                    "Danıştay",
+                    "Yargıtay",
+                    "Anayasa Mahkemesi",
+                    "Sayıştay",
+                    "Uyuşmazlık Mahkemesi"
+                ],
+                "correct_answer": "Danıştay",
+                "hint": "Bu mahkeme, idari davalarda temyiz mercii olarak görev yapar.",
+                "wrong_answer_explanation": "Türkiye'de idari yargı kolunun en üst mahkemesi 'Danıştay'dır. Yargıtay adli yargının, Anayasa Mahkemesi anayasal yargının, Sayıştay mali denetimin, Uyuşmazlık Mahkemesi ise yargı kolları arasındaki görev uyuşmazlıklarının çözümünde görevlidir."
+            }
+        ],
+        "ösym sordu": [
+            {
+                "category": "vatandaslik",
+                "difficulty": "ösym sordu",
+                "topic": "Seçim Hukuku",
+                "question": "Türkiye'de genel seçimlerde uygulanan 'D'Hondt Sistemi'nin temel amacı ve sonuçları düşünüldüğünde, aşağıdaki ifadelerden hangisi doğrudur?",
+                "options": [
+                    "Küçük partilerin Meclis'te temsilini kolaylaştırır.",
+                    "Büyük partilerin Meclis'teki sandalye sayısını artırır.",
+                    "Seçim barajının etkisini azaltır.",
+                    "Tek başına iktidar olma ihtimalini düşürür.",
+                    "Parti içi demokrasiyi güçlendirir."
+                ],
+                "correct_answer": "Büyük partilerin Meclis'teki sandalye sayısını artırır.",
+                "hint": "Bu sistem, genellikle güçlü hükümetler kurulmasına katkıda bulunur.",
+                "wrong_answer_explanation": "D'Hondt Sistemi, uygulandığı ülkelerde genellikle büyük partilerin lehine işleyerek, Meclis'teki sandalye sayısını orantıdan daha fazla artırmasına neden olur. Bu durum, küçük partilerin Meclis'e girmesini zorlaştırır ve seçim barajının etkisini artırır. Amacı, istikrarlı ve güçlü hükümetler kurulmasına katkıda bulunmaktır, bu da tek başına iktidar olma ihtimalini artırır."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "ösym sordu",
+                "topic": "anayasal kavramlar",
+                "question": "1982 Anayasası'na göre, 'olağanüstü hal' durumunda çıkarılan Cumhurbaşkanlığı Kararnameleri hakkında aşağıdaki ifadelerden hangisi yanlıştır?",
+                "options": [
+                    "Resmi Gazete'de yayımlanır.",
+                    "Kanun hükmündedir.",
+                    "Anayasa Mahkemesi'nin denetimine tabidir.",
+                    "Olağanüstü halin ilanına neden olan konularla sınırlıdır.",
+                    "TBMM'nin onayına sunulur."
+                ],
+                "correct_answer": "Anayasa Mahkemesi'nin denetimine tabidir.",
+                "hint": "Olağanüstü hal kararnameleri, Anayasa Mahkemesi'nin yargı denetimi dışındadır.",
+                "wrong_answer_explanation": "1982 Anayasası'na göre, olağanüstü hal (OHAL) döneminde çıkarılan Cumhurbaşkanlığı Kararnameleri, Resmi Gazete'de yayımlanır, kanun hükmündedir, OHAL'in ilanına neden olan konularla sınırlıdır ve TBMM'nin onayına sunulur. Ancak bu kararnameler, Anayasa Mahkemesi'nin yargı denetimi dışındadır. Bu, OHAL'in kendine özgü bir istisnai durumudur."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "ösym sordu",
+                "topic": "idare hukuku",
+                "question": "İdare hukukunda 'yetki genişliği' ilkesi ile 'yetki devri' kavramları arasındaki temel fark aşağıdakilerden hangisidir?",
+                "options": [
+                    "Yetki genişliği sadece valilere tanınırken, yetki devri her memura yapılabilir.",
+                    "Yetki genişliği kanunla verilirken, yetki devri idari işlemle olur.",
+                    "Yetki genişliği ile görevli, devredilen yetkiden sorumludur; yetki devrinde ise yetkiyi devreden sorumludur.",
+                    "Yetki genişliği, merkezin taşradaki temsilcisinin asli yetkisi iken, yetki devri geçici bir yetki aktarımıdır.",
+                    "Yetki genişliği ile yetki devri aynı anlama gelir, fark yoktur."
+                ],
+                "correct_answer": "Yetki genişliği, merkezin taşradaki temsilcisinin asli yetkisi iken, yetki devri geçici bir yetki aktarımıdır.",
+                "hint": "Yetki genişliği, valilere tanınan, merkezin taşradaki temsilcisi olarak doğrudan yetki kullanma yetkisidir.",
+                "wrong_answer_explanation": "Yetki genişliği, merkezi idarenin taşra teşkilatındaki temsilcisi olan valilere tanınmış, merkeze danışmadan karar alabilme yetkisidir ve bu yetki kanunla verilir, asli bir yetkidir. Yetki devri ise, bir makamın sahip olduğu yetkiyi geçici olarak altındaki bir makama veya kişiye devretmesidir. Yetki devrinde yetkiyi devreden makamın sorumluluğu devam ederken, yetki genişliğinde vali kendi yetkisini kullanır ve kendi sorumluluğu altındadır."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "ösym sordu",
+                "topic": "anayasal kavramlar",
+                "question": "1982 Anayasası'na göre, 'olağanüstü hal' durumunda çıkarılan Cumhurbaşkanlığı Kararnameleri hakkında aşağıdaki ifadelerden hangisi yanlıştır?",
+                "options": [
+                    "Resmi Gazete'de yayımlanır.",
+                    "Kanun hükmündedir.",
+                    "Anayasa Mahkemesi'nin denetimine tabidir.",
+                    "Olağanüstü halin ilanına neden olan konularla sınırlıdır.",
+                    "TBMM'nin onayına sunulur."
+                ],
+                "correct_answer": "Anayasa Mahkemesi'nin denetimine tabidir.",
+                "hint": "Olağanüstü hal kararnameleri, Anayasa Mahkemesi'nin yargı denetimi dışındadır.",
+                "wrong_answer_explanation": "1982 Anayasası'na göre, olağanüstü hal (OHAL) döneminde çıkarılan Cumhurbaşkanlığı Kararnameleri, Resmi Gazete'de yayımlanır, kanun hükmündedir, OHAL'in ilanına neden olan konularla sınırlıdır ve TBMM'nin onayına sunulur. Ancak bu kararnameler, Anayasa Mahkemesi'nin yargı denetimi dışındadır. Bu, OHAL'in kendine özgü bir istisnai durumudur."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "ösym sordu",
+                "topic": "idare hukuku",
+                "question": "İdare hukukunda 'yetki genişliği' ilkesi ile 'yetki devri' kavramları arasındaki temel fark aşağıdakilerden hangisidir?",
+                "options": [
+                    "Yetki genişliği sadece valilere tanınırken, yetki devri her memura yapılabilir.",
+                    "Yetki genişliği kanunla verilirken, yetki devri idari işlemle olur.",
+                    "Yetki genişliği ile görevli, devredilen yetkiden sorumludur; yetki devrinde ise yetkiyi devreden sorumludur.",
+                    "Yetki genişliği, merkezin taşradaki temsilcisinin asli yetkisi iken, yetki devri geçici bir yetki aktarımıdır.",
+                    "Yetki genişliği ile yetki devri aynı anlama gelir, fark yoktur."
+                ],
+                "correct_answer": "Yetki genişliği, merkezin taşradaki temsilcisinin asli yetkisi iken, yetki devri geçici bir yetki aktarımıdır.",
+                "hint": "Yetki genişliği, valilere tanınan, merkezin taşradaki temsilcisi olarak doğrudan yetki kullanma yetkisidir.",
+                "wrong_answer_explanation": "Yetki genişliği, merkezi idarenin taşra teşkilatındaki temsilcisi olan valilere tanınmış, merkeze danışmadan karar alabilme yetkisidir ve bu yetki kanunla verilir, asli bir yetkidir. Yetki devri ise, bir makamın sahip olduğu yetkiyi geçici olarak altındaki bir makama veya kişiye devretmesidir. Yetki devrinde yetkiyi devreden makamın sorumluluğu devam ederken, yetki genişliğinde vali kendi yetkisini kullanır ve kendi sorumluluğu altındadır."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "ösym sordu",
+                "topic": "anayasal kavramlar",
+                "question": "1982 Anayasası'na göre, 'Yasama Dokunulmazlığı' ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+                "options": [
+                    "Milletvekillerini korur.",
+                    "Meclis kararıyla kaldırılabilir.",
+                    "Sadece seçimden önce işlenen suçları kapsar.",
+                    "Siyasi nitelikli bir güvencedir.",
+                    "Meclis çalışmaları sırasında söylenen sözlerden dolayı dava açılamamasını sağlar."
+                ],
+                "correct_answer": "Sadece seçimden önce işlenen suçları kapsar.",
+                "hint": "Yasama dokunulmazlığı, seçimden sonra işlenen suçları da kapsar.",
+                "wrong_answer_explanation": "Yasama dokunulmazlığı, milletvekillerinin görevlerini özgürce yapabilmelerini sağlamak amacıyla tanınan bir ayrıcalıktır. Seçimden önce veya sonra işlenen suçlar için Meclis kararı olmadan tutulamaz, sorguya çekilemez, tutuklanamaz ve yargılanamazlar. 'Sadece seçimden önce işlenen suçları kapsar' ifadesi yanlıştır, dokunulmazlık seçimden sonra işlenen suçları da kapsar."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "ösym sordu",
+                "topic": "idare hukuku",
+                "question": "İdare hukukunda 'Merkezi İdare'nin taşra teşkilatını oluşturan birimlerden biri aşağıdakilerden hangisidir?",
+                "options": [
+                    "İl Özel İdaresi",
+                    "Belediye",
+                    "Köy",
+                    "Valilik",
+                    "Büyükşehir Belediyesi"
+                ],
+                "correct_answer": "Valilik",
+                "hint": "Valilik, merkezi idarenin illerdeki temsilcisidir.",
+                "wrong_answer_explanation": "Merkezi idarenin taşra teşkilatını illerde Valilikler, ilçelerde Kaymakamlıklar oluşturur. İl Özel İdaresi, Belediye ve Köy ise 'Yerel Yönetimler' (Mahalli İdareler) grubunda yer alır. Büyükşehir Belediyesi de bir yerel yönetim birimidir."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "ösym sordu",
+                "topic": "anayasal kavramlar",
+                "question": "1982 Anayasası'na göre, 'Yasama Dokunulmazlığı' ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+                "options": [
+                    "Milletvekillerini korur.",
+                    "Meclis kararıyla kaldırılabilir.",
+                    "Sadece seçimden önce işlenen suçları kapsar.",
+                    "Siyasi nitelikli bir güvencedir.",
+                    "Meclis çalışmaları sırasında söylenen sözlerden dolayı dava açılamamasını sağlar."
+                ],
+                "correct_answer": "Sadece seçimden önce işlenen suçları kapsar.",
+                "hint": "Yasama dokunulmazlığı, seçimden sonra işlenen suçları da kapsar.",
+                "wrong_answer_explanation": "Yasama dokunulmazlığı, milletvekillerinin görevlerini özgürce yapabilmelerini sağlamak amacıyla tanınan bir ayrıcalıktır. Seçimden önce veya sonra işlenen suçlar için Meclis kararı olmadan tutulamaz, sorguya çekilemez, tutuklanamaz ve yargılanamazlar. 'Sadece seçimden önce işlenen suçları kapsar' ifadesi yanlıştır, dokunulmazlık seçimden sonra işlenen suçları da kapsar."
+            },
+            {
+                "category": "vatandaslik",
+                "difficulty": "ösym sordu",
+                "topic": "idare hukuku",
+                "question": "İdare hukukunda 'Merkezi İdare'nin taşra teşkilatını oluşturan birimlerden biri aşağıdakilerden hangisidir?",
+                "options": [
+                    "İl Özel İdaresi",
+                    "Belediye",
+                    "Köy",
+                    "Valilik",
+                    "Büyükşehir Belediyesi"
+                ],
+                "correct_answer": "Valilik",
+                "hint": "Valilik, merkezi idarenin illerdeki temsilcisidir.",
+                "wrong_answer_explanation": "Merkezi idarenin taşra teşkilatını illerde Valilikler, ilçelerde Kaymakamlıklar oluşturur. İl Özel İdaresi, Belediye ve Köy ise 'Yerel Yönetimler' (Mahalli İdareler) grubunda yer alır. Büyükşehir Belediyesi de bir yerel yönetim birimidir."
+            }
+        ]
+    }
+}

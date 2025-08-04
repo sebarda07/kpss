@@ -1,0 +1,508 @@
+{
+    "genelkultur": {
+        "kolay": [
+            {
+                "category": "genelkultur",
+                "difficulty": "kolay",
+                "topic": "güncel bilgiler",
+                "question": "2024 Paris Yaz Olimpiyatları'nda Türkiye'nin madalya kazandığı spor dallarından biri aşağıdakilerden hangisidir?",
+                "options": [
+                    "Güreş",
+                    "Yüzme",
+                    "Basketbol",
+                    "Voleybol",
+                    "Tenis"
+                ],
+                "correct_answer": "Güreş",
+                "hint": "Türkiye'nin geleneksel olarak güçlü olduğu bir spor dalıdır.",
+                "wrong_answer_explanation": "Güreş, Türkiye'nin olimpiyatlarda en çok madalya kazandığı spor dallarından biridir. 2024 Paris Olimpiyatları'nda da güreşçilerimiz madalya kazanmıştır."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "kolay",
+                "topic": "güncel bilgiler",
+                "question": "2024 Paris Yaz Olimpiyatları'nda Türkiye'nin madalya kazandığı spor dallarından biri aşağıdakilerden hangisidir?",
+                "options": [
+                    "Güreş",
+                    "Yüzme",
+                    "Basketbol",
+                    "Voleybol",
+                    "Tenis"
+                ],
+                "correct_answer": "Güreş",
+                "hint": "Türkiye'nin geleneksel olarak güçlü olduğu bir spor dalıdır.",
+                "wrong_answer_explanation": "Güreş, Türkiye'nin olimpiyatlarda en çok madalya kazandığı spor dallarından biridir. 2024 Paris Olimpiyatları'nda da güreşçilerimiz madalya kazanmıştır."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "kolay",
+                "topic": "güncel bilgiler",
+                "question": "2024 Paris Yaz Olimpiyatları'nda Türkiye'nin madalya kazandığı spor dallarından biri aşağıdakilerden hangisidir?",
+                "options": [
+                    "Güreş",
+                    "Yüzme",
+                    "Basketbol",
+                    "Voleybol",
+                    "Tenis"
+                ],
+                "correct_answer": "Güreş",
+                "hint": "Türkiye'nin geleneksel olarak güçlü olduğu bir spor dalıdır.",
+                "wrong_answer_explanation": "Güreş, Türkiye'nin olimpiyatlarda en çok madalya kazandığı spor dallarından biridir. 2024 Paris Olimpiyatları'nda da güreşçilerimiz madalya kazanmıştır."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "kolay",
+                "topic": "güncel bilgiler",
+                "question": "2024 yılı itibarıyla Türkiye'nin en büyük şehirlerinden biri olan ve 'Marmaray' projesine ev sahipliği yapan şehir aşağıdakilerden hangisidir?",
+                "options": [
+                    "İstanbul",
+                    "Ankara",
+                    "İzmir",
+                    "Bursa",
+                    "Adana"
+                ],
+                "correct_answer": "İstanbul",
+                "hint": "İki kıtayı birbirine bağlayan bir şehirdir.",
+                "wrong_answer_explanation": "Marmaray, İstanbul'da Avrupa ve Asya yakalarını deniz altından birbirine bağlayan bir demiryolu tüneli projesidir. İstanbul, Türkiye'nin en büyük ve kalabalık şehri olmasının yanı sıra, Marmaray gibi mega projelere de ev sahipliği yapmaktadır."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "kolay",
+                "topic": "güncel bilgiler",
+                "question": "2024 yılı itibarıyla Türkiye'nin en büyük şehirlerinden biri olan ve 'Marmaray' projesine ev sahipliği yapan şehir aşağıdakilerden hangisidir?",
+                "options": [
+                    "İstanbul",
+                    "Ankara",
+                    "İzmir",
+                    "Bursa",
+                    "Adana"
+                ],
+                "correct_answer": "İstanbul",
+                "hint": "İki kıtayı birbirine bağlayan bir şehirdir.",
+                "wrong_answer_explanation": "Marmaray, İstanbul'da Avrupa ve Asya yakalarını deniz altından birbirine bağlayan bir demiryolu tüneli projesidir. İstanbul, Türkiye'nin en büyük ve kalabalık şehri olmasının yanı sıra, Marmaray gibi mega projelere de ev sahipliği yapmaktadır."
+            }
+        ],
+        "orta": [
+            {
+                "category": "genelkultur",
+                "difficulty": "orta",
+                "topic": "güncel bilgiler",
+                "question": "Türkiye'nin ilk yerli ve milli elektrikli otomobili olan Togg'un üretildiği şehir aşağıdakilerden hangisidir?",
+                "options": [
+                    "Bursa",
+                    "Kocaeli",
+                    "Sakarya",
+                    "Ankara",
+                    "İzmir"
+                ],
+                "correct_answer": "Bursa",
+                "hint": "Otomotiv sanayisinin kalbi olarak bilinen bir şehirdir.",
+                "wrong_answer_explanation": "Türkiye'nin yerli ve milli elektrikli otomobili Togg, Bursa'nın Gemlik ilçesinde bulunan fabrikada üretilmektedir. Bursa, Türkiye'nin önemli otomotiv üretim merkezlerinden biridir."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "orta",
+                "topic": "genel kültür (sanat/edebiyat)",
+                "question": "Orhan Veli Kanık, Oktay Rıfat Horozcu ve Melih Cevdet Anday'ın öncülüğünü yaptığı, şiirde ölçü, uyak ve nazım şekillerini reddeden edebi akım aşağıdakilerden hangisidir?",
+                "options": [
+                    "Garip Akımı",
+                    "İkinci Yeni",
+                    "Hisarcılar",
+                    "Yedi Meşaleciler",
+                    "Fecr-i Ati"
+                ],
+                "correct_answer": "Garip Akımı",
+                "hint": "Bu akımın diğer adı 'Birinci Yeni'dir.",
+                "wrong_answer_explanation": "Orhan Veli Kanık, Oktay Rıfat Horozcu ve Melih Cevdet Anday, Türk şiirinde 'Garip Akımı'nın (Birinci Yeni) öncüleridir. Bu akım, şiirde ölçü, uyak ve nazım şekillerini reddederek, günlük dili ve sıradan insanı şiire taşımayı amaçlamıştır."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "orta",
+                "topic": "güncel bilgiler",
+                "question": "Türkiye'nin ilk yerli ve milli elektrikli otomobili olan Togg'un üretildiği şehir aşağıdakilerden hangisidir?",
+                "options": [
+                    "Bursa",
+                    "Kocaeli",
+                    "Sakarya",
+                    "Ankara",
+                    "İzmir"
+                ],
+                "correct_answer": "Bursa",
+                "hint": "Otomotiv sanayisinin kalbi olarak bilinen bir şehirdir.",
+                "wrong_answer_explanation": "Türkiye'nin yerli ve milli elektrikli otomobili Togg, Bursa'nın Gemlik ilçesinde bulunan fabrikada üretilmektedir. Bursa, Türkiye'nin önemli otomotiv üretim merkezlerinden biridir."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "orta",
+                "topic": "genel kültür (sanat/edebiyat)",
+                "question": "Orhan Veli Kanık, Oktay Rıfat Horozcu ve Melih Cevdet Anday'ın öncülüğünü yaptığı, şiirde ölçü, uyak ve nazım şekillerini reddeden edebi akım aşağıdakilerden hangisidir?",
+                "options": [
+                    "Garip Akımı",
+                    "İkinci Yeni",
+                    "Hisarcılar",
+                    "Yedi Meşaleciler",
+                    "Fecr-i Ati"
+                ],
+                "correct_answer": "Garip Akımı",
+                "hint": "Bu akımın diğer adı 'Birinci Yeni'dir.",
+                "wrong_answer_explanation": "Orhan Veli Kanık, Oktay Rıfat Horozcu ve Melih Cevdet Anday, Türk şiirinde 'Garip Akımı'nın (Birinci Yeni) öncüleridir. Bu akım, şiirde ölçü, uyak ve nazım şekillerini reddederek, günlük dili ve sıradan insanı şiire taşımayı amaçlamıştır."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "orta",
+                "topic": "güncel bilgiler",
+                "question": "Türkiye'nin ilk yerli ve milli elektrikli otomobili olan Togg'un üretildiği şehir aşağıdakilerden hangisidir?",
+                "options": [
+                    "Bursa",
+                    "Kocaeli",
+                    "Sakarya",
+                    "Ankara",
+                    "İzmir"
+                ],
+                "correct_answer": "Bursa",
+                "hint": "Otomotiv sanayisinin kalbi olarak bilinen bir şehirdir.",
+                "wrong_answer_explanation": "Türkiye'nin yerli ve milli elektrikli otomobili Togg, Bursa'nın Gemlik ilçesinde bulunan fabrikada üretilmektedir. Bursa, Türkiye'nin önemli otomotiv üretim merkezlerinden biridir."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "orta",
+                "topic": "genel kültür (sanat/edebiyat)",
+                "question": "Orhan Veli Kanık, Oktay Rıfat Horozcu ve Melih Cevdet Anday'ın öncülüğünü yaptığı, şiirde ölçü, uyak ve nazım şekillerini reddeden edebi akım aşağıdakilerden hangisidir?",
+                "options": [
+                    "Garip Akımı",
+                    "İkinci Yeni",
+                    "Hisarcılar",
+                    "Yedi Meşaleciler",
+                    "Fecr-i Ati"
+                ],
+                "correct_answer": "Garip Akımı",
+                "hint": "Bu akımın diğer adı 'Birinci Yeni'dir.",
+                "wrong_answer_explanation": "Orhan Veli Kanık, Oktay Rıfat Horozcu ve Melih Cevdet Anday, Türk şiirinde 'Garip Akımı'nın (Birinci Yeni) öncüleridir. Bu akım, şiirde ölçü, uyak ve nazım şekillerini reddederek, günlük dili ve sıradan insanı şiire taşımayı amaçlamıştır."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "orta",
+                "topic": "güncel bilgiler",
+                "question": "Türkiye'nin ilk astronotu kimdir?",
+                "options": [
+                    "Alper Gezeravcı",
+                    "Cem Erman",
+                    "Özgür Gürbüz",
+                    "Deniz Yılmaz",
+                    "Ayşe Can"
+                ],
+                "correct_answer": "Alper Gezeravcı",
+                "hint": "2024 yılında Uluslararası Uzay İstasyonu'na giden Türk astronotudur.",
+                "wrong_answer_explanation": "Türkiye'nin ilk astronotu, 2024 yılında Uluslararası Uzay İstasyonu'na giden Alper Gezeravcı'dır. Bu, Türk uzay tarihinde önemli bir adımdır."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "orta",
+                "topic": "genel kültür (sanat/edebiyat)",
+                "question": "Nobel Edebiyat Ödülü'nü kazanan ilk ve tek Türk yazar aşağıdakilerden hangisidir?",
+                "options": [
+                    "Orhan Pamuk",
+                    "Yaşar Kemal",
+                    "Nazım Hikmet",
+                    "Halide Edip Adıvar",
+                    "Reşat Nuri Güntekin"
+                ],
+                "correct_answer": "Orhan Pamuk",
+                "hint": "Eserlerinde Doğu ve Batı kültürleri arasındaki çatışmayı sıkça işler.",
+                "wrong_answer_explanation": "Nobel Edebiyat Ödülü'nü kazanan ilk ve tek Türk yazar, 2006 yılında bu ödülü alan Orhan Pamuk'tur. Eserlerinde genellikle Doğu ve Batı arasındaki kültürel farklılıkları ve kimlik arayışlarını ele alır."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "orta",
+                "topic": "güncel bilgiler",
+                "question": "Türkiye'nin ilk astronotu kimdir?",
+                "options": [
+                    "Alper Gezeravcı",
+                    "Cem Erman",
+                    "Özgür Gürbüz",
+                    "Deniz Yılmaz",
+                    "Ayşe Can"
+                ],
+                "correct_answer": "Alper Gezeravcı",
+                "hint": "2024 yılında Uluslararası Uzay İstasyonu'na giden Türk astronotudur.",
+                "wrong_answer_explanation": "Türkiye'nin ilk astronotu, 2024 yılında Uluslararası Uzay İstasyonu'na giden Alper Gezeravcı'dır. Bu, Türk uzay tarihinde önemli bir adımdır."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "orta",
+                "topic": "genel kültür (sanat/edebiyat)",
+                "question": "Nobel Edebiyat Ödülü'nü kazanan ilk ve tek Türk yazar aşağıdakilerden hangisidir?",
+                "options": [
+                    "Orhan Pamuk",
+                    "Yaşar Kemal",
+                    "Nazım Hikmet",
+                    "Halide Edip Adıvar",
+                    "Reşat Nuri Güntekin"
+                ],
+                "correct_answer": "Orhan Pamuk",
+                "hint": "Eserlerinde Doğu ve Batı kültürleri arasındaki çatışmayı sıkça işler.",
+                "wrong_answer_explanation": "Nobel Edebiyat Ödülü'nü kazanan ilk ve tek Türk yazar, 2006 yılında bu ödülü alan Orhan Pamuk'tur. Eserlerinde genellikle Doğu ve Batı arasındaki kültürel farklılıkları ve kimlik arayışlarını ele alır."
+            }
+        ],
+        "zor": [
+            {
+                "category": "genelkultur",
+                "difficulty": "zor",
+                "topic": "spor",
+                "question": "Futbol tarihinde 'Altın Top' (Ballon d'Or) ödülünü en çok kazanan futbolcu aşağıdakilerden hangisidir?",
+                "options": [
+                    "Lionel Messi",
+                    "Cristiano Ronaldo",
+                    "Michel Platini",
+                    "Johan Cruyff",
+                    "Diego Maradona"
+                ],
+                "correct_answer": "Lionel Messi",
+                "hint": "Arjantinli süperstar, bu ödülü birden fazla kez kazanmıştır.",
+                "wrong_answer_explanation": "Futbol tarihinde 'Altın Top' (Ballon d'Or) ödülünü en çok kazanan futbolcu Lionel Messi'dir. Kariyeri boyunca bu prestijli ödülü birçok kez kazanarak rekor kırmıştır."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "zor",
+                "topic": "teknoloji/bilim",
+                "question": "Evrenin genişlemesini hızlandıran ve karanlık enerji olarak adlandırılan gizemli gücün varlığını ortaya koyan bilim insanları arasında aşağıdakilerden hangisi yer almaz?",
+                "options": [
+                    "Edwin Hubble",
+                    "Saul Perlmutter",
+                    "Adam Riess",
+                    "Brian Schmidt",
+                    "Stephen Hawking"
+                ],
+                "correct_answer": "Edwin Hubble",
+                "hint": "Hubble, evrenin genişlediğini keşfetti, ancak hızlanarak genişlediğini değil.",
+                "wrong_answer_explanation": "Evrenin hızlanarak genişlediğini keşfeden ve karanlık enerjinin varlığına işaret eden çalışmalar, 2011 Nobel Fizik Ödülü'nü kazanan Saul Perlmutter, Adam Riess ve Brian Schmidt tarafından yapılmıştır. Edwin Hubble, evrenin genişlediğini keşfeden bilim insanıdır, ancak bu genişlemenin hızlandığını değil."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "zor",
+                "topic": "spor",
+                "question": "Futbol tarihinde 'Altın Top' (Ballon d'Or) ödülünü en çok kazanan futbolcu aşağıdakilerden hangisidir?",
+                "options": [
+                    "Lionel Messi",
+                    "Cristiano Ronaldo",
+                    "Michel Platini",
+                    "Johan Cruyff",
+                    "Diego Maradona"
+                ],
+                "correct_answer": "Lionel Messi",
+                "hint": "Arjantinli süperstar, bu ödülü birden fazla kez kazanmıştır.",
+                "wrong_answer_explanation": "Futbol tarihinde 'Altın Top' (Ballon d'Or) ödülünü en çok kazanan futbolcu Lionel Messi'dir. Kariyeri boyunca bu prestijli ödülü birçok kez kazanarak rekor kırmıştır."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "zor",
+                "topic": "teknoloji/bilim",
+                "question": "Evrenin genişlemesini hızlandıran ve karanlık enerji olarak adlandırılan gizemli gücün varlığını ortaya koyan bilim insanları arasında aşağıdakilerden hangisi yer almaz?",
+                "options": [
+                    "Edwin Hubble",
+                    "Saul Perlmutter",
+                    "Adam Riess",
+                    "Brian Schmidt",
+                    "Stephen Hawking"
+                ],
+                "correct_answer": "Edwin Hubble",
+                "hint": "Hubble, evrenin genişlediğini keşfetti, ancak hızlanarak genişlediğini değil.",
+                "wrong_answer_explanation": "Evrenin hızlanarak genişlediğini keşfeden ve karanlık enerjinin varlığına işaret eden çalışmalar, 2011 Nobel Fizik Ödülü'nü kazanan Saul Perlmutter, Adam Riess ve Brian Schmidt tarafından yapılmıştır. Edwin Hubble, evrenin genişlediğini keşfeden bilim insanıdır, ancak bu genişlemenin hızlandığını değil."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "zor",
+                "topic": "spor",
+                "question": "Futbol tarihinde 'Altın Top' (Ballon d'Or) ödülünü en çok kazanan futbolcu aşağıdakilerden hangisidir?",
+                "options": [
+                    "Lionel Messi",
+                    "Cristiano Ronaldo",
+                    "Michel Platini",
+                    "Johan Cruyff",
+                    "Diego Maradona"
+                ],
+                "correct_answer": "Lionel Messi",
+                "hint": "Arjantinli süperstar, bu ödülü birden fazla kez kazanmıştır.",
+                "wrong_answer_explanation": "Futbol tarihinde 'Altın Top' (Ballon d'Or) ödülünü en çok kazanan futbolcu Lionel Messi'dir. Kariyeri boyunca bu prestijli ödülü birçok kez kazanarak rekor kırmıştır."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "zor",
+                "topic": "teknoloji/bilim",
+                "question": "Evrenin genişlemesini hızlandıran ve karanlık enerji olarak adlandırılan gizemli gücün varlığını ortaya koyan bilim insanları arasında aşağıdakilerden hangisi yer almaz?",
+                "options": [
+                    "Edwin Hubble",
+                    "Saul Perlmutter",
+                    "Adam Riess",
+                    "Brian Schmidt",
+                    "Stephen Hawking"
+                ],
+                "correct_answer": "Edwin Hubble",
+                "hint": "Hubble, evrenin genişlediğini keşfetti, ancak hızlanarak genişlediğini değil.",
+                "wrong_answer_explanation": "Evrenin hızlanarak genişlediğini keşfeden ve karanlık enerjinin varlığına işaret eden çalışmalar, 2011 Nobel Fizik Ödülü'nü kazanan Saul Perlmutter, Adam Riess ve Brian Schmidt tarafından yapılmıştır. Edwin Hubble, evrenin genişlediğini keşfeden bilim insanıdır, ancak bu genişlemenin hızlandığını değil."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "zor",
+                "topic": "spor",
+                "question": "Basketbol tarihinde 'NBA'de en çok şampiyonluk kazanan takım aşağıdakilerden hangisidir?",
+                "options": [
+                    "Boston Celtics",
+                    "Los Angeles Lakers",
+                    "Golden State Warriors",
+                    "Chicago Bulls",
+                    "San Antonio Spurs"
+                ],
+                "correct_answer": "Boston Celtics",
+                "hint": "Bu takım, uzun bir rekabet geçmişine sahiptir.",
+                "wrong_answer_explanation": "NBA tarihinde en çok şampiyonluk kazanan takım, 17 şampiyonlukla Boston Celtics'tir. Los Angeles Lakers da 17 şampiyonlukla ikinci sırayı paylaşmaktadır."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "zor",
+                "topic": "teknoloji/bilim",
+                "question": "Albert Einstein'ın 'Genel Görelilik Teorisi'nin temelini oluşturan kavram aşağıdakilerden hangisidir?",
+                "options": [
+                    "Uzay-zamanın bükülmesi",
+                    "Işık hızının sabitliği",
+                    "Kütle-enerji eşdeğerliği",
+                    "Kuantum mekaniği",
+                    "Kara deliklerin varlığı"
+                ],
+                "correct_answer": "Uzay-zamanın bükülmesi",
+                "hint": "Bu teori, kütle çekimini farklı bir bakış açısıyla açıklar.",
+                "wrong_answer_explanation": "Albert Einstein'ın Genel Görelilik Teorisi'nin temelini, kütlenin uzay-zamanı bükmesi ve bu bükülmenin kütle çekimi olarak algılanması fikri oluşturur. Işık hızının sabitliği ve kütle-enerji eşdeğerliği (E=mc²) Özel Görelilik Teorisi ile ilgilidir. Kuantum mekaniği ve kara deliklerin varlığı ise farklı fizik konularıdır."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "zor",
+                "topic": "spor",
+                "question": "Basketbol tarihinde 'NBA'de en çok şampiyonluk kazanan takım aşağıdakilerden hangisidir?",
+                "options": [
+                    "Boston Celtics",
+                    "Los Angeles Lakers",
+                    "Golden State Warriors",
+                    "Chicago Bulls",
+                    "San Antonio Spurs"
+                ],
+                "correct_answer": "Boston Celtics",
+                "hint": "Bu takım, uzun bir rekabet geçmişine sahiptir.",
+                "wrong_answer_explanation": "NBA tarihinde en çok şampiyonluk kazanan takım, 17 şampiyonlukla Boston Celtics'tir. Los Angeles Lakers da 17 şampiyonlukla ikinci sırayı paylaşmaktadır."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "zor",
+                "topic": "teknoloji/bilim",
+                "question": "Albert Einstein'ın 'Genel Görelilik Teorisi'nin temelini oluşturan kavram aşağıdakilerden hangisidir?",
+                "options": [
+                    "Uzay-zamanın bükülmesi",
+                    "Işık hızının sabitliği",
+                    "Kütle-enerji eşdeğerliği",
+                    "Kuantum mekaniği",
+                    "Kara deliklerin varlığı"
+                ],
+                "correct_answer": "Uzay-zamanın bükülmesi",
+                "hint": "Bu teori, kütle çekimini farklı bir bakış açısıyla açıklar.",
+                "wrong_answer_explanation": "Albert Einstein'ın Genel Görelilik Teorisi'nin temelini, kütlenin uzay-zamanı bükmesi ve bu bükülmenin kütle çekimi olarak algılanması fikri oluşturur. Işık hızının sabitliği ve kütle-enerji eşdeğerliği (E=mc²) Özel Görelilik Teorisi ile ilgilidir. Kuantum mekaniği ve kara deliklerin varlığı ise farklı fizik konularıdır."
+            }
+        ],
+        "ösym sordu": [
+            {
+                "category": "genelkultur",
+                "difficulty": "ösym sordu",
+                "topic": "Bilim ve Teknoloji Tarihi",
+                "question": "İslam dünyasında 'El-Cezeri' olarak bilinen bilim insanı, özellikle hangi alandaki çalışmaları ve icatlarıyla tanınmıştır?",
+                "options": [
+                    "Sibernetik ve robotik",
+                    "Matematik ve astronomi",
+                    "Tıp ve eczacılık",
+                    "Kimya ve simya",
+                    "Coğrafya ve haritacılık"
+                ],
+                "correct_answer": "Sibernetik ve robotik",
+                "hint": "Otomatik makineler ve su saatleri üzerine yaptığı çalışmalarla ünlüdür.",
+                "wrong_answer_explanation": "El-Cezeri (Tam adı İsmail Ebu'l-İzz bin İsmail bin Rezzaz el-Cezeri), 12. yüzyılda yaşamış büyük bir mühendis ve mucittir. Özellikle otomatik makineler, su saatleri ve robotik alanındaki çalışmalarıyla tanınır. Bu yönüyle sibernetik ve robotik alanının öncülerinden kabul edilir. Kitab-ül Hiyel (Mekanik Hareketlerden Faydalanarak Yapılan Makine Düzenekleri Kitabı) en önemli eseridir."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "ösym sordu",
+                "topic": "karma/genel kültür",
+                "question": "Türkiye'de 'Göbeklitepe'nin keşfiyle birlikte, insanlık tarihine dair hangi temel bilgi yeniden değerlendirilmeye başlanmıştır?",
+                "options": [
+                    "Yerleşik hayata geçişin tarımla başladığı düşüncesi",
+                    "İlk şehir devletlerinin Mezopotamya'da kurulduğu",
+                    "Yazının icadının insanlık tarihindeki en büyük devrim olduğu",
+                    "Dini inanışların avcı-toplayıcı topluluklarda olmadığı",
+                    "Neolitik dönemde sanatın var olmadığı"
+                ],
+                "correct_answer": "Yerleşik hayata geçişin tarımla başladığı düşüncesi",
+                "hint": "Göbeklitepe, tarımdan önce büyük ve karmaşık yapılar inşa edildiğini göstermiştir.",
+                "wrong_answer_explanation": "Göbeklitepe'nin keşfi, yerleşik hayata geçişin sadece tarımın başlamasıyla değil, dini ve sosyal organizasyonların da tetikleyicisi olabileceği düşüncesini ortaya koymuştur. Bu, 'önce tarım, sonra yerleşik hayat' tezini sorgulatan önemli bir arkeolojik bulgudur, çünkü Göbeklitepe'deki yapılar, tarım henüz yaygınlaşmadan önce inşa edilmiştir."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "ösym sordu",
+                "topic": "karma/genel kültür",
+                "question": "Türkiye'de 'Göbeklitepe'nin keşfiyle birlikte, insanlık tarihine dair hangi temel bilgi yeniden değerlendirilmeye başlanmıştır?",
+                "options": [
+                    "Yerleşik hayata geçişin tarımla başladığı düşüncesi",
+                    "İlk şehir devletlerinin Mezopotamya'da kurulduğu",
+                    "Yazının icadının insanlık tarihindeki en büyük devrim olduğu",
+                    "Dini inanışların avcı-toplayıcı topluluklarda olmadığı",
+                    "Neolitik dönemde sanatın var olmadığı"
+                ],
+                "correct_answer": "Yerleşik hayata geçişin tarımla başladığı düşüncesi",
+                "hint": "Göbeklitepe, tarımdan önce büyük ve karmaşık yapılar inşa edildiğini göstermiştir.",
+                "wrong_answer_explanation": "Göbeklitepe'nin keşfi, yerleşik hayata geçişin sadece tarımın başlamasıyla değil, dini ve sosyal organizasyonların da tetikleyicisi olabileceği düşüncesini ortaya koymuştur. Bu, 'önce tarım, sonra yerleşik hayat' tezini sorgulatan önemli bir arkeolojik bulgudur, çünkü Göbeklitepe'deki yapılar, tarım henüz yaygınlaşmadan önce inşa edilmiştir."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "ösym sordu",
+                "topic": "karma/genel kültür",
+                "question": "Türkiye'de 'Göbeklitepe'nin keşfiyle birlikte, insanlık tarihine dair hangi temel bilgi yeniden değerlendirilmeye başlanmıştır?",
+                "options": [
+                    "Yerleşik hayata geçişin tarımla başladığı düşüncesi",
+                    "İlk şehir devletlerinin Mezopotamya'da kurulduğu",
+                    "Yazının icadının insanlık tarihindeki en büyük devrim olduğu",
+                    "Dini inanışların avcı-toplayıcı topluluklarda olmadığı",
+                    "Neolitik dönemde sanatın var olmadığı"
+                ],
+                "correct_answer": "Yerleşik hayata geçişin tarımla başladığı düşüncesi",
+                "hint": "Göbeklitepe, tarımdan önce büyük ve karmaşık yapılar inşa edildiğini göstermiştir.",
+                "wrong_answer_explanation": "Göbeklitepe'nin keşfi, yerleşik hayata geçişin sadece tarımın başlamasıyla değil, dini ve sosyal organizasyonların da tetikleyicisi olabileceği düşüncesini ortaya koymuştur. Bu, 'önce tarım, sonra yerleşik hayat' tezini sorgulatan önemli bir arkeolojik bulgudur, çünkü Göbeklitepe'deki yapılar, tarım henüz yaygınlaşmadan önce inşa edilmiştir."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "ösym sordu",
+                "topic": "karma/genel kültür",
+                "question": "Türkiye'de '2023 Vizyonu' kapsamında hedeflenen temel amaçlardan biri aşağıdakilerden hangisidir?",
+                "options": [
+                    "Dünyanın en büyük 10 ekonomisinden biri olmak",
+                    "Uzayda koloni kurmak",
+                    "Tüm Avrupa ülkeleriyle serbest dolaşım sağlamak",
+                    "Nükleer enerjiye tamamen geçmek",
+                    "Tüm şehirleri akıllı şehir yapmak"
+                ],
+                "correct_answer": "Dünyanın en büyük 10 ekonomisinden biri olmak",
+                "hint": "Bu vizyon, Cumhuriyet'in 100. yılı için belirlenmiştir.",
+                "wrong_answer_explanation": "Türkiye'nin '2023 Vizyonu', Cumhuriyet'in 100. yılı için belirlenen hedefleri kapsar. Bu hedefler arasında dünyanın en büyük 10 ekonomisinden biri olmak, milli gelir seviyesini yükseltmek, ihracatı artırmak gibi ekonomik ve sosyal hedefler bulunmaktadır. Diğer seçenekler, bu vizyonun doğrudan temel hedefleri arasında yer almaz."
+            },
+            {
+                "category": "genelkultur",
+                "difficulty": "ösym sordu",
+                "topic": "karma/genel kültür",
+                "question": "Türkiye'de '2023 Vizyonu' kapsamında hedeflenen temel amaçlardan biri aşağıdakilerden hangisidir?",
+                "options": [
+                    "Dünyanın en büyük 10 ekonomisinden biri olmak",
+                    "Uzayda koloni kurmak",
+                    "Tüm Avrupa ülkeleriyle serbest dolaşım sağlamak",
+                    "Nükleer enerjiye tamamen geçmek",
+                    "Tüm şehirleri akıllı şehir yapmak"
+                ],
+                "correct_answer": "Dünyanın en büyük 10 ekonomisinden biri olmak",
+                "hint": "Bu vizyon, Cumhuriyet'in 100. yılı için belirlenmiştir.",
+                "wrong_answer_explanation": "Türkiye'nin '2023 Vizyonu', Cumhuriyet'in 100. yılı için belirlenen hedefleri kapsar. Bu hedefler arasında dünyanın en büyük 10 ekonomisinden biri olmak, milli gelir seviyesini yükseltmek, ihracatı artırmak gibi ekonomik ve sosyal hedefler bulunmaktadır. Diğer seçenekler, bu vizyonun doğrudan temel hedefleri arasında yer almaz."
+            }
+        ]
+    }
+}

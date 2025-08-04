@@ -1,0 +1,1750 @@
+[
+    {
+        "date": "2025-07-29 14:26:11",
+        "quiz_type": "Konudan Sınav",
+        "category": "cografya",
+        "difficulty": "Konudan Sınav",
+        "topic": "bölgeler coğrafyası",
+        "total_questions": 10,
+        "correct": 6,
+        "wrong": 4,
+        "unanswered": 0,
+        "net_score": 5.0,
+        "duration": "0:00:02",
+        "wrong_answers_details": [
+            {
+                "question": "Türkiye'de 'Ege Bölgesi'nde' dağların kıyıya dik uzanmasının temel sonuçlarından biri aşağıdakilerden hangisidir?",
+                "options": [
+                    "Körfez ve yarımada sayısının az olması",
+                    "Yağış miktarının fazla olması",
+                    "Kıyı tipinin boyuna olması",
+                    "Deniz etkisinin iç kesimlere sokulması",
+                    "Delta ovalarının yaygın olması"
+                ],
+                "correct_answer": "Deniz etkisinin iç kesimlere sokulması",
+                "user_answer": "Yağış miktarının fazla olması",
+                "category": "cografya",
+                "difficulty": "orta",
+                "topic": "bölgeler coğrafyası",
+                "wrong_answer_explanation": "Ege Bölgesi'nde dağların kıyıya dik uzanması, deniz etkisinin (nemlilik ve ılımanlık) iç kesimlere kadar sokulmasını sağlar. Bu durum, iklimin ve bitki örtüsünün iç kesimlerde de Akdeniz iklimine benzer özellikler göstermesine neden olur. Delta ovaları bu kıyıda daha az görülür, kıyı tipi eninedir ve körfez-yarımada sayısı fazladır."
+            },
+            {
+                "question": "Türkiye'de 'Marmara Bölgesi'nde' sanayinin yoğunlaşmasının temel nedenleri arasında aşağıdakilerden hangisi en az etkilidir?",
+                "options": [
+                    "Ham madde kaynaklarının zenginliği",
+                    "İşgücü temininin kolay olması",
+                    "Pazar alanlarına yakınlık",
+                    "Ulaşım imkanlarının gelişmiş olması",
+                    "Sermaye birikiminin fazla olması"
+                ],
+                "correct_answer": "Ham madde kaynaklarının zenginliği",
+                "user_answer": "İşgücü temininin kolay olması",
+                "category": "cografya",
+                "difficulty": "zor",
+                "topic": "bölgeler coğrafyası",
+                "wrong_answer_explanation": "Marmara Bölgesi'nde sanayinin yoğunlaşmasının temel nedenleri arasında pazar alanlarına yakınlık, ulaşım imkanlarının gelişmiş olması, işgücü temininin kolay olması ve sermaye birikiminin fazla olması yer alır. Ancak bölge, ham madde kaynakları açısından diğer bölgeler kadar zengin değildir; birçok ham madde dışarıdan getirilir. Bu nedenle ham madde kaynaklarının zenginliği en az etkili faktördür."
+            },
+            {
+                "question": "Türkiye'de 'Karadeniz Bölgesi'nde' tarım alanlarının dar ve parçalı olmasının temel nedeni aşağıdakilerden hangisidir?",
+                "options": [
+                    "Yer şekillerinin engebeli olması",
+                    "Toprak verimliliğinin düşük olması",
+                    "İklimin her mevsim yağışlı olması",
+                    "Nüfus yoğunluğunun fazla olması",
+                    "Sanayinin gelişmiş olması"
+                ],
+                "correct_answer": "Yer şekillerinin engebeli olması",
+                "user_answer": "Toprak verimliliğinin düşük olması",
+                "category": "cografya",
+                "difficulty": "zor",
+                "topic": "bölgeler coğrafyası",
+                "wrong_answer_explanation": "Karadeniz Bölgesi'nde dağların kıyıya paralel ve yüksek uzanması, vadilerin ve yamaçların fazla olması, tarım alanlarının dar ve parçalı olmasına neden olmuştur. Bu durum, tarımda makineleşmeyi de zorlaştırmaktadır. Toprak verimliliği ve iklim de etkili olsa da, asıl belirleyici faktör yer şekilleridir."
+            },
+            {
+                "question": "Türkiye'de 'İç Anadolu Bölgesi'nde' tahıl tarımının yaygın olmasının temel nedeni aşağıdakilerden hangisidir?",
+                "options": [
+                    "Sulama imkanlarının gelişmiş olması",
+                    "Nüfus yoğunluğunun fazla olması",
+                    "Her mevsim yağış alması",
+                    "Geniş düzlüklerin bulunması",
+                    "Sanayinin gelişmiş olması"
+                ],
+                "correct_answer": "Geniş düzlüklerin bulunması",
+                "user_answer": "Nüfus yoğunluğunun fazla olması",
+                "category": "cografya",
+                "difficulty": "kolay",
+                "topic": "bölgeler coğrafyası",
+                "wrong_answer_explanation": "İç Anadolu Bölgesi'nde geniş düzlüklerin (platolar ve ovalar) bulunması, buğday ve arpa gibi tahıl tarımının yaygınlaşmasında önemli bir faktördür. Bölgenin iklimi de tahıl tarımına elverişlidir, ancak geniş alanlar bu tarımın yayılışını kolaylaştırır."
+            }
+        ]
+    },
+    {
+        "date": "2025-07-29 14:42:01",
+        "quiz_type": "Konudan Sınav",
+        "category": "vatandaslik",
+        "difficulty": "Konudan Sınav",
+        "topic": "anayasal kavramlar",
+        "total_questions": 6,
+        "correct": 1,
+        "wrong": 5,
+        "unanswered": 0,
+        "net_score": -0.25,
+        "duration": "0:00:01",
+        "wrong_answers_details": [
+            {
+                "question": "1982 Anayasası'na göre, 'Yasama Dokunulmazlığı' ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+                "options": [
+                    "Meclis kararıyla kaldırılabilir.",
+                    "Sadece seçimden önce işlenen suçları kapsar.",
+                    "Meclis çalışmaları sırasında söylenen sözlerden dolayı dava açılamamasını sağlar.",
+                    "Milletvekillerini korur.",
+                    "Siyasi nitelikli bir güvencedir."
+                ],
+                "correct_answer": "Sadece seçimden önce işlenen suçları kapsar.",
+                "user_answer": "Meclis kararıyla kaldırılabilir.",
+                "category": "vatandaslik",
+                "difficulty": "ösym sordu",
+                "topic": "anayasal kavramlar",
+                "wrong_answer_explanation": "Yasama dokunulmazlığı, milletvekillerinin görevlerini özgürce yapabilmelerini sağlamak amacıyla tanınan bir ayrıcalıktır. Seçimden önce veya sonra işlenen suçlar için Meclis kararı olmadan tutulamaz, sorguya çekilemez, tutuklanamaz ve yargılanamazlar. 'Sadece seçimden önce işlenen suçları kapsar' ifadesi yanlıştır, dokunulmazlık seçimden sonra işlenen suçları da kapsar."
+            },
+            {
+                "question": "1982 Anayasası'na göre, 'anayasanın üstünlüğü ve bağlayıcılığı' ilkesi ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+                "options": [
+                    "Anayasa, sadece temel hak ve özgürlükleri düzenler.",
+                    "Anayasa hükümleri, kanunlardan sonra gelir.",
+                    "Sadece yasama organı anayasaya uymak zorundadır.",
+                    "Uluslararası antlaşmalar anayasadan üstündür.",
+                    "Yasama, yürütme ve yargı organları anayasa hükümlerine uymak zorundadır."
+                ],
+                "correct_answer": "Yasama, yürütme ve yargı organları anayasa hükümlerine uymak zorundadır.",
+                "user_answer": "Anayasa, sadece temel hak ve özgürlükleri düzenler.",
+                "category": "vatandaslik",
+                "difficulty": "orta",
+                "topic": "anayasal kavramlar",
+                "wrong_answer_explanation": "1982 Anayasası'nın 11. maddesi 'Anayasa hükümleri, yasama, yürütme ve yargı organlarını, idare makamlarını ve diğer kuruluş ve kişileri bağlayan temel hukuk kurallarıdır.' der. Bu, anayasanın üstünlüğünü ve herkes için bağlayıcı olduğunu ifade eder."
+            },
+            {
+                "question": "1982 Anayasası'na göre, 'olağanüstü hal' durumunda çıkarılan Cumhurbaşkanlığı Kararnameleri hakkında aşağıdaki ifadelerden hangisi yanlıştır?",
+                "options": [
+                    "Kanun hükmündedir.",
+                    "Resmi Gazete'de yayımlanır.",
+                    "Anayasa Mahkemesi'nin denetimine tabidir.",
+                    "TBMM'nin onayına sunulur.",
+                    "Olağanüstü halin ilanına neden olan konularla sınırlıdır."
+                ],
+                "correct_answer": "Anayasa Mahkemesi'nin denetimine tabidir.",
+                "user_answer": "Kanun hükmündedir.",
+                "category": "vatandaslik",
+                "difficulty": "ösym sordu",
+                "topic": "anayasal kavramlar",
+                "wrong_answer_explanation": "1982 Anayasası'na göre, olağanüstü hal (OHAL) döneminde çıkarılan Cumhurbaşkanlığı Kararnameleri, Resmi Gazete'de yayımlanır, kanun hükmündedir, OHAL'in ilanına neden olan konularla sınırlıdır ve TBMM'nin onayına sunulur. Ancak bu kararnameler, Anayasa Mahkemesi'nin yargı denetimi dışındadır. Bu, OHAL'in kendine özgü bir istisnai durumudur."
+            },
+            {
+                "question": "1982 Anayasası'na göre, 'Temel Hak ve Hürriyetlerin Sınırlanması' ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+                "options": [
+                    "Cumhurbaşkanlığı Kararnamesi ile sınırlanabilir.",
+                    "Hiçbir şekilde sınırlanamaz.",
+                    "Sadece kanunla sınırlanabilir.",
+                    "Yönetmelik ile sınırlanabilir.",
+                    "Sadece olağanüstü hallerde sınırlanabilir."
+                ],
+                "correct_answer": "Sadece kanunla sınırlanabilir.",
+                "user_answer": "Cumhurbaşkanlığı Kararnamesi ile sınırlanabilir.",
+                "category": "vatandaslik",
+                "difficulty": "orta",
+                "topic": "anayasal kavramlar",
+                "wrong_answer_explanation": "1982 Anayasası'nın 13. maddesine göre, temel hak ve hürriyetler, ancak kanunla ve Anayasa'nın ilgili maddelerinde belirtilen sınırlama sebeplerine bağlı olarak sınırlanabilir. Cumhurbaşkanlığı Kararnamesi veya yönetmelik ile sınırlanamaz."
+            },
+            {
+                "question": "1982 Anayasası'na göre, 'anayasanın üstünlüğü ve bağlayıcılığı' ilkesi ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+                "options": [
+                    "Anayasa, sadece temel hak ve özgürlükleri düzenler.",
+                    "Sadece yasama organı anayasaya uymak zorundadır.",
+                    "Anayasa hükümleri, kanunlardan sonra gelir.",
+                    "Uluslararası antlaşmalar anayasadan üstündür.",
+                    "Yasama, yürütme ve yargı organları anayasa hükümlerine uymak zorundadır."
+                ],
+                "correct_answer": "Yasama, yürütme ve yargı organları anayasa hükümlerine uymak zorundadır.",
+                "user_answer": "Anayasa, sadece temel hak ve özgürlükleri düzenler.",
+                "category": "vatandaslik",
+                "difficulty": "orta",
+                "topic": "anayasal kavramlar",
+                "wrong_answer_explanation": "1982 Anayasası'nın 11. maddesi 'Anayasa hükümleri, yasama, yürütme ve yargı organlarını, idare makamlarını ve diğer kuruluş ve kişileri bağlayan temel hukuk kurallarıdır.' der. Bu, anayasanın üstünlüğünü ve herkes için bağlayıcı olduğunu ifade eder."
+            }
+        ]
+    },
+    {
+        "date": "2025-07-29 16:08:31",
+        "quiz_type": "Özel Deneme",
+        "category": "Karma",
+        "difficulty": "Özel Deneme",
+        "topic": "Karma",
+        "total_questions": 60,
+        "correct": 0,
+        "wrong": 0,
+        "unanswered": 60,
+        "net_score": 0.0,
+        "duration": "0:00:18",
+        "wrong_answers_details": []
+    },
+    {
+        "date": "2025-07-29 16:08:57",
+        "quiz_type": "Özel Deneme",
+        "category": "Karma",
+        "difficulty": "Özel Deneme",
+        "topic": "Karma",
+        "total_questions": 60,
+        "correct": 17,
+        "wrong": 43,
+        "unanswered": 0,
+        "net_score": 6.25,
+        "duration": "0:00:10",
+        "wrong_answers_details": [
+            {
+                "question": "Halifeliğin kaldırılmasının temel nedenleri arasında aşağıdakilerden hangisi yer almaz?",
+                "options": [
+                    "Ulusal egemenlik ilkesini güçlendirmek",
+                    "Ülke ekonomisini canlandırmak",
+                    "Laik devlet düzenine geçişi hızlandırmak",
+                    "İkilikleri ortadan kaldırmak",
+                    "Cumhuriyet rejimini sağlamlaştırmak"
+                ],
+                "correct_answer": "Ülke ekonomisini canlandırmak",
+                "user_answer": "Laik devlet düzenine geçişi hızlandırmak",
+                "category": "tarih",
+                "difficulty": "zor",
+                "topic": "inkılap tarihi",
+                "wrong_answer_explanation": "Halifeliğin kaldırılması (3 Mart 1924), laik devlet düzenine geçişi hızlandırmak, ikilikleri ortadan kaldırmak, ulusal egemenlik ilkesini güçlendirmek ve Cumhuriyet rejimini sağlamlaştırmak gibi siyasi ve sosyal amaçlar taşımıştır. Ülke ekonomisini doğrudan canlandırmak, bu inkılabın temel nedenleri arasında yer almaz."
+            },
+            {
+                "question": "Osmanlı Devleti'nde 'Denge Politikası'nın ilk kez uygulandığı savaş ve bu politikayı uygulamaya iten temel sebep nedir?",
+                "options": [
+                    "1877-78 Osmanlı-Rus Savaşı - Balkanlardaki milliyetçilik hareketleri",
+                    "Navarin Olayı - Yunan isyanının desteklenmesi",
+                    "Kırım Savaşı - Rusya'nın sıcak denizlere inme politikası",
+                    "1856 Paris Antlaşması - Avrupa devletlerinin garantörlüğü",
+                    "1833 Hünkar İskelesi Antlaşması - Mehmet Ali Paşa isyanı"
+                ],
+                "correct_answer": "1833 Hünkar İskelesi Antlaşması - Mehmet Ali Paşa isyanı",
+                "user_answer": "Kırım Savaşı - Rusya'nın sıcak denizlere inme politikası",
+                "category": "tarih",
+                "difficulty": "zor",
+                "topic": "osmanlı devleti siyasi",
+                "wrong_answer_explanation": "Osmanlı Devleti'nde denge politikası ilk kez 1833 Hünkar İskelesi Antlaşması ile, Mısır Valisi Mehmet Ali Paşa isyanına karşı Rusya'dan yardım alınmasıyla başlamıştır. Bu durum, Osmanlı'nın zayıflığı karşısında Avrupa devletleri arasında denge kurma çabasının bir göstergesidir. Kırım Savaşı daha sonraki bir dönemdir."
+            },
+            {
+                "question": "Osmanlı Devleti'nde 'Miri Topraklar'ın temel özelliği aşağıdakilerden hangisidir?",
+                "options": [
+                    "Mülkiyeti devlete ait olan topraklardır.",
+                    "Özel mülkiyete tabi topraklardır.",
+                    "Mülkiyeti padişaha ait olan topraklardır.",
+                    "Vakıf gelirleriyle yönetilen topraklardır.",
+                    "Cemaatlere ait olan topraklardır."
+                ],
+                "correct_answer": "Mülkiyeti devlete ait olan topraklardır.",
+                "user_answer": "Mülkiyeti padişaha ait olan topraklardır.",
+                "category": "tarih",
+                "difficulty": "orta",
+                "topic": "osmanlı devleti kültür ve uygarlık",
+                "wrong_answer_explanation": "Osmanlı Devleti'nde toprakların büyük bir kısmı 'Miri Topraklar' olup, mülkiyeti devlete aitti. Bu topraklarda halk sadece kullanım hakkına sahipti ve devlete vergi öderdi. Özel mülkiyete tabi olan topraklara 'Mülk Topraklar' denirdi."
+            },
+            {
+                "question": "Türkiye'de 'Marmara Bölgesi'nin' diğer bölgelere göre daha yoğun nüfuslu olmasının temel nedeni aşağıdakilerden hangisidir?",
+                "options": [
+                    "Ulaşım ağının gelişmiş olması",
+                    "Sanayi ve ticaretin gelişmiş olması",
+                    "Tarım alanlarının verimli olması",
+                    "İklimin ılıman olması",
+                    "Yer şekillerinin sade olması"
+                ],
+                "correct_answer": "Sanayi ve ticaretin gelişmiş olması",
+                "user_answer": "Tarım alanlarının verimli olması",
+                "category": "cografya",
+                "difficulty": "orta",
+                "topic": "bölgeler coğrafyası",
+                "wrong_answer_explanation": "Marmara Bölgesi, Türkiye'nin en gelişmiş sanayi, ticaret, ulaşım ve hizmet sektörlerine sahip bölgesidir. Bu durum, bölgenin iş imkanları açısından zengin olmasına ve dolayısıyla diğer bölgelerden yoğun göç alarak nüfus yoğunluğunun artmasına neden olmuştur. Diğer faktörler de etkili olsa da, sanayi ve ticaretin gelişmişliği en belirleyici faktördür."
+            },
+            {
+                "question": "Türkiye'nin en büyük gölü olan Van Gölü'nün oluşumunda etkili olan temel faktör nedir?",
+                "options": [
+                    "Heyelan set",
+                    "Tektonik",
+                    "Buzul",
+                    "Karstik",
+                    "Volkanik set"
+                ],
+                "correct_answer": "Volkanik set",
+                "user_answer": "Buzul",
+                "category": "cografya",
+                "difficulty": "orta",
+                "topic": "türkiye'nin fiziki özellikleri",
+                "wrong_answer_explanation": "Van Gölü, Nemrut Dağı'ndan çıkan lavların bir vadiyi tıkaması sonucu oluşan bir volkanik set gölüdür. Tektonik göller fay hatları üzerinde, karstik göller eriyebilen kayaçlar üzerinde oluşur."
+            },
+            {
+                "question": "Türkiye'de 'nüfusun en yoğun olduğu' bölge aşağıdakilerden hangisidir?",
+                "options": [
+                    "Ege Bölgesi",
+                    "Marmara Bölgesi",
+                    "İç Anadolu Bölgesi",
+                    "Doğu Anadolu Bölgesi",
+                    "Akdeniz Bölgesi"
+                ],
+                "correct_answer": "Marmara Bölgesi",
+                "user_answer": "İç Anadolu Bölgesi",
+                "category": "cografya",
+                "difficulty": "kolay",
+                "topic": "türkiye'nin nüfus ve yerleşme",
+                "wrong_answer_explanation": "Türkiye'de sanayi, ticaret, ulaşım ve hizmet sektörlerinin en gelişmiş olduğu Marmara Bölgesi, aynı zamanda nüfusun en yoğun olduğu bölgedir. İstanbul bu yoğunluğun en büyük nedenidir."
+            },
+            {
+                "question": "Osmanlı Devleti'nde 'Mimar Sinan'ın kalfalık eseri olarak kabul edilen cami aşağıdakilerden hangisidir?",
+                "options": [
+                    "Sultanahmet Camii",
+                    "Selimiye Camii",
+                    "Süleymaniye Camii",
+                    "Fatih Camii",
+                    "Şehzade Camii"
+                ],
+                "correct_answer": "Şehzade Camii",
+                "user_answer": "Süleymaniye Camii",
+                "category": "tarih",
+                "difficulty": "ösym sordu",
+                "topic": "osmanlı devleti kültür ve uygarlık",
+                "wrong_answer_explanation": "Mimar Sinan'ın kendi ifadesiyle 'kalfalık eseri' Şehzade Camii, 'çıraklık eseri' Haseki Camii, 'ustalık eseri' ise Selimiye Camii'dir. Süleymaniye Camii de onun önemli eserlerinden biridir ancak kalfalık eseri değildir."
+            },
+            {
+                "question": "Atatürk'ün 'Cumhuriyetçilik' ilkesini doğrudan tamamlayan ve güçlendiren bütünleyici ilke aşağıdakilerden hangisidir?",
+                "options": [
+                    "Ulusal Bağımsızlık",
+                    "Akılcılık",
+                    "Bilimsellik",
+                    "Ulusal Egemenlik",
+                    "Çağdaşlaşma"
+                ],
+                "correct_answer": "Ulusal Egemenlik",
+                "user_answer": "Bilimsellik",
+                "category": "tarih",
+                "difficulty": "zor",
+                "topic": "atatürk'ün ilke ve inkılapları",
+                "wrong_answer_explanation": "Cumhuriyetçilik ilkesi, devlet yönetiminde halkın egemenliğini esas alır. Bu nedenle 'Ulusal Egemenlik', Cumhuriyetçilik ilkesinin en temel ve doğrudan bütünleyici ilkesidir. Diğerleri farklı ilkelerle ilişkilidir veya genel modernleşme hedefleridir."
+            },
+            {
+                "question": "Atatürk'ün 'Cumhuriyetçilik' ilkesi ile doğrudan ilişkili olan inkılap aşağıdakilerden hangisidir?",
+                "options": [
+                    "Şapka Kanunu",
+                    "Harf İnkılabı",
+                    "Türk Medeni Kanunu",
+                    "Saltanatın kaldırılması",
+                    "Soyadı Kanunu"
+                ],
+                "correct_answer": "Saltanatın kaldırılması",
+                "user_answer": "Türk Medeni Kanunu",
+                "category": "tarih",
+                "difficulty": "ösym sordu",
+                "topic": "inkılap tarihi",
+                "wrong_answer_explanation": "Cumhuriyetçilik ilkesi, devlet yönetiminde halk egemenliğini esas alır. Saltanatın kaldırılması (1 Kasım 1922), padişahlık yönetimini sona erdirerek Cumhuriyet rejimine geçişin en önemli adımıdır ve bu ilke ile doğrudan ilişkilidir."
+            },
+            {
+                "question": "Tanzimat Fermanı'nın ilan edilmesinde etkili olan dış faktörlerden biri aşağıdakilerden hangisidir?",
+                "options": [
+                    "Sırp İsyanı",
+                    "Navarin Olayı",
+                    "Kırım Savaşı",
+                    "Mısır Meselesi",
+                    "Fransız İhtilali"
+                ],
+                "correct_answer": "Mısır Meselesi",
+                "user_answer": "Kırım Savaşı",
+                "category": "tarih",
+                "difficulty": "orta",
+                "topic": "20. yüzyıl osmanlı devleti",
+                "wrong_answer_explanation": "Tanzimat Fermanı'nın ilanında Mısır Meselesi önemli bir dış faktördür. Osmanlı, Mehmet Ali Paşa isyanına karşı Avrupa devletlerinin desteğini almak ve iç işlerine karışmalarını engellemek amacıyla bu fermanı ilan etmiştir. Fransız İhtilali iç faktörlerden çok dış faktör olarak etkisi olsa da fermanın doğrudan sebebi değildir."
+            },
+            {
+                "question": "II. Dünya Savaşı sonrasında ABD'nin Avrupa'ya ekonomik yardım yapmasını öngören ve komünizmin yayılmasını engellemeyi amaçlayan plan aşağıdakilerden hangisidir?",
+                "options": [
+                    "Marshall Planı",
+                    "Comecon",
+                    "Varşova Paktı",
+                    "Molotof Planı",
+                    "Truman Doktrini"
+                ],
+                "correct_answer": "Marshall Planı",
+                "user_answer": "Varşova Paktı",
+                "category": "tarih",
+                "difficulty": "ösym sordu",
+                "topic": "çağdaş türk ve dünya tarihi",
+                "wrong_answer_explanation": "II. Dünya Savaşı sonrasında ABD'nin Avrupa ekonomilerini canlandırmak ve komünizmin yayılmasını engellemek amacıyla başlattığı ekonomik yardım programı Marshall Planı'dır. Truman Doktrini ise askeri ve ekonomik yardımı, özellikle Yunanistan ve Türkiye'ye, komünist tehdide karşı sağlamıştır."
+            },
+            {
+                "question": "Türkiye'de 'buzul gölleri'nin en yaygın görüldüğü yerler ve oluşum nedenleri düşünüldüğünde, aşağıdaki ifadelerden hangisi yanlıştır?",
+                "options": [
+                    "Yüksek dağlık alanlarda bulunurlar.",
+                    "Akdeniz Bölgesi'ndeki Toroslar'da da görülürler.",
+                    "Dördüncü jeolojik zamanda buzul aşındırmasıyla oluşmuşlardır.",
+                    "Genellikle sirk çukurlarında yer alırlar.",
+                    "Ege Bölgesi'nde yaygın olarak bulunurlar."
+                ],
+                "correct_answer": "Ege Bölgesi'nde yaygın olarak bulunurlar.",
+                "user_answer": "Dördüncü jeolojik zamanda buzul aşındırmasıyla oluşmuşlardır.",
+                "category": "cografya",
+                "difficulty": "zor",
+                "topic": "türkiye'nin fiziki özellikleri",
+                "wrong_answer_explanation": "Buzul gölleri (sirk gölleri), Türkiye'de yüksek dağlık alanlarda (Toroslar, Doğu Anadolu Dağları, Uludağ gibi) Dördüncü Jeolojik Zaman'daki buzul aşındırmasıyla oluşmuş sirk çukurlarında yer alırlar. Ege Bölgesi'nde ise yüksek dağlar ve buzul izleri çok az olduğu için buzul gölleri yaygın değildir."
+            },
+            {
+                "question": "Türkiye Cumhuriyeti'nde 'Cumhurbaşkanı'nın görev ve yetkileri arasında aşağıdakilerden hangisi yer almaz?",
+                "options": [
+                    "Anayasa Mahkemesi'ne üye seçmek",
+                    "Genelkurmay Başkanı'nı atamak",
+                    "Uluslararası antlaşmaları onaylamak",
+                    "Bütçe kanununu hazırlamak",
+                    "Kanunları yayımlamak"
+                ],
+                "correct_answer": "Bütçe kanununu hazırlamak",
+                "user_answer": "Uluslararası antlaşmaları onaylamak",
+                "category": "vatandaslik",
+                "difficulty": "zor",
+                "topic": "yürütme",
+                "wrong_answer_explanation": "Cumhurbaşkanı, kanunları yayımlar, uluslararası antlaşmaları onaylar, Anayasa Mahkemesi'ne üye seçer, Genelkurmay Başkanı'nı atar. Bütçe kanununu 'hazırlama' yetkisi Cumhurbaşkanlığı Hükümet Sistemi'nde Cumhurbaşkanlığı'na aittir, ancak TBMM'ye sunulur ve TBMM tarafından kabul edilir. Soru 'hazırlamak' olarak sorulduğu için bu karışıklık olabilir, ancak genel anlamda bütçe kanunu bir yasama faaliyeti olarak TBMM'nin yetkisindedir."
+            },
+            {
+                "question": "Türkiye'de 'Ege Bölgesi'nde' dağların kıyıya dik uzanmasının temel sonuçlarından biri aşağıdakilerden hangisidir?",
+                "options": [
+                    "Delta ovalarının yaygın olması",
+                    "Deniz etkisinin iç kesimlere sokulması",
+                    "Kıyı tipinin boyuna olması",
+                    "Körfez ve yarımada sayısının az olması",
+                    "Yağış miktarının fazla olması"
+                ],
+                "correct_answer": "Deniz etkisinin iç kesimlere sokulması",
+                "user_answer": "Kıyı tipinin boyuna olması",
+                "category": "cografya",
+                "difficulty": "orta",
+                "topic": "bölgeler coğrafyası",
+                "wrong_answer_explanation": "Ege Bölgesi'nde dağların kıyıya dik uzanması, deniz etkisinin (nemlilik ve ılımanlık) iç kesimlere kadar sokulmasını sağlar. Bu durum, iklimin ve bitki örtüsünün iç kesimlerde de Akdeniz iklimine benzer özellikler göstermesine neden olur. Delta ovaları bu kıyıda daha az görülür, kıyı tipi eninedir ve körfez-yarımada sayısı fazladır."
+            },
+            {
+                "question": "Cumhuriyet'in ilan edilmesinin temel amacı aşağıdakilerden hangisidir?",
+                "options": [
+                    "Çok partili hayata geçmek",
+                    "Uluslararası alanda tanınmak",
+                    "Ekonomik kalkınmayı sağlamak",
+                    "Devlet başkanlığı sorununu çözmek",
+                    "Saltanatı geri getirmek"
+                ],
+                "correct_answer": "Devlet başkanlığı sorununu çözmek",
+                "user_answer": "Ekonomik kalkınmayı sağlamak",
+                "category": "tarih",
+                "difficulty": "kolay",
+                "topic": "inkılap tarihi",
+                "wrong_answer_explanation": "Saltanatın kaldırılmasıyla ortaya çıkan devlet başkanlığı sorununu çözmek ve devletin rejimini kesinleştirmek, Cumhuriyet'in ilan edilmesinin (29 Ekim 1923) temel amacıdır. Cumhuriyet'in ilanıyla birlikte devletin adı ve yönetim şekli netleşmiştir."
+            },
+            {
+                "question": "Montrö Boğazlar Sözleşmesi'nin (1936) Türkiye açısından en önemli kazanımı aşağıdakilerden hangisidir?",
+                "options": [
+                    "Uluslararası bir komisyonun varlığının devam etmesi",
+                    "Boğazlar üzerinde tam egemenlik hakkı kazanılması",
+                    "Boğazlar gelirlerinin Türkiye'ye bırakılması",
+                    "Boğazların tüm devletlerin savaş gemilerine açık hale gelmesi",
+                    "Boğazların tamamen silahsızlandırılması"
+                ],
+                "correct_answer": "Boğazlar üzerinde tam egemenlik hakkı kazanılması",
+                "user_answer": "Boğazlar gelirlerinin Türkiye'ye bırakılması",
+                "category": "tarih",
+                "difficulty": "ösym sordu",
+                "topic": "atatürk dönemi iç ve dış politikalar",
+                "wrong_answer_explanation": "Montrö Boğazlar Sözleşmesi ile Türkiye, Boğazlar üzerinde tam egemenlik hakkını yeniden kazanmış, Boğazlar Komisyonu kaldırılmış ve Boğazların güvenliği Türkiye'ye bırakılmıştır. Bu, Lozan'da çözülemeyen Boğazlar Meselesi'nin Türkiye lehine çözüldüğü önemli bir diplomatik başarıdır."
+            },
+            {
+                "question": "Türkiye'de 'balıkçılık' faaliyetlerinin gelişmesini olumsuz etkileyen faktörler arasında aşağıdakilerden hangisi yer almaz?",
+                "options": [
+                    "Modern avlanma tekniklerinin yetersizliği",
+                    "Kıyı balıkçılığının yaygın olması",
+                    "Kaçak ve bilinçsiz avlanma",
+                    "Deniz kirliliği",
+                    "Balık stoklarının azalması"
+                ],
+                "correct_answer": "Kıyı balıkçılığının yaygın olması",
+                "user_answer": "Kaçak ve bilinçsiz avlanma",
+                "category": "cografya",
+                "difficulty": "zor",
+                "topic": "hayvancılık",
+                "wrong_answer_explanation": "Kıyı balıkçılığının yaygın olması, balıkçılık faaliyetlerinin bir özelliğidir ve doğrudan olumsuz bir etki değildir. Deniz kirliliği, kaçak ve bilinçsiz avlanma, modern avlanma tekniklerinin yetersizliği ve balık stoklarının azalması ise Türkiye'de balıkçılık faaliyetlerini olumsuz etkileyen önemli faktörlerdir."
+            },
+            {
+                "question": "Cumhuriyet'in ilan edilmesinin temel amacı aşağıdakilerden hangisidir?",
+                "options": [
+                    "Uluslararası alanda tanınmak",
+                    "Ekonomik kalkınmayı sağlamak",
+                    "Çok partili hayata geçmek",
+                    "Saltanatı geri getirmek",
+                    "Devlet başkanlığı sorununu çözmek"
+                ],
+                "correct_answer": "Devlet başkanlığı sorununu çözmek",
+                "user_answer": "Çok partili hayata geçmek",
+                "category": "tarih",
+                "difficulty": "orta",
+                "topic": "inkılap tarihi",
+                "wrong_answer_explanation": "Saltanatın kaldırılmasıyla ortaya çıkan devlet başkanlığı sorununu çözmek ve devletin rejimini kesinleştirmek, Cumhuriyet'in ilan edilmesinin (29 Ekim 1923) temel amacıdır. Cumhuriyet'in ilanıyla birlikte devletin adı ve yönetim şekli netleşmiştir."
+            },
+            {
+                "question": "Sivas Kongresi'nin toplanmasının temel amacı aşağıdakilerden hangisidir?",
+                "options": [
+                    "Yeni bir anayasa hazırlamak",
+                    "Milli Mücadele'yi tek merkezden yönetmek ve ulusal birliği sağlamak",
+                    "Silahlı mücadeleyi sonlandırmak",
+                    "Bölgesel direnişleri örgütlemek",
+                    "İstanbul Hükümeti ile uzlaşma sağlamak"
+                ],
+                "correct_answer": "Milli Mücadele'yi tek merkezden yönetmek ve ulusal birliği sağlamak",
+                "user_answer": "Silahlı mücadeleyi sonlandırmak",
+                "category": "tarih",
+                "difficulty": "orta",
+                "topic": "kurtuluş savaşı",
+                "wrong_answer_explanation": "Sivas Kongresi (4-11 Eylül 1919), tüm Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyetlerini tek çatı altında birleştirerek Milli Mücadele'yi tek merkezden yönetmek ve ulusal birliği sağlamak amacıyla toplanmıştır. Bölgesel direnişler Erzurum Kongresi'nde de ele alınmıştır, ancak Sivas ulusal çapta birleşmeyi hedeflemiştir."
+            },
+            {
+                "question": "Soğuk Savaş döneminde, SSCB'nin Doğu Bloku ülkeleriyle kurduğu askeri ittifak aşağıdakilerden hangisidir?",
+                "options": [
+                    "Varşova Paktı",
+                    "CENTO",
+                    "SEATO",
+                    "NATO",
+                    "COMECON"
+                ],
+                "correct_answer": "Varşova Paktı",
+                "user_answer": "SEATO",
+                "category": "tarih",
+                "difficulty": "zor",
+                "topic": "çağdaş türk ve dünya tarihi",
+                "wrong_answer_explanation": "Soğuk Savaş döneminde, Sovyetler Birliği'nin liderliğinde Doğu Bloku ülkelerinin Batı Bloku'nun NATO'suna karşı kurduğu askeri ittifak 'Varşova Paktı'dır (1955). NATO ise Batı Bloku'nun askeri ittifakıdır. COMECON ise Doğu Bloku'nun ekonomik işbirliği örgütüdür."
+            },
+            {
+                "question": "Türkiye'de 'Peri Bacaları'nın oluşumunda etkili olan temel jeolojik süreçler aşağıdakilerden hangisidir?",
+                "options": [
+                    "Volkanizma ve dış kuvvetlerin aşındırması",
+                    "Buzul aşındırması ve birikmesi",
+                    "Karstik erime ve birikme",
+                    "Heyelan ve kütle hareketleri",
+                    "Tektonik hareketler ve çöküntü"
+                ],
+                "correct_answer": "Volkanizma ve dış kuvvetlerin aşındırması",
+                "user_answer": "Karstik erime ve birikme",
+                "category": "cografya",
+                "difficulty": "ösym sordu",
+                "topic": "türkiye'nin fiziki özellikleri",
+                "wrong_answer_explanation": "Peri Bacaları, volkanik arazilerde (tüf, andezit gibi) volkanik patlamalar sonucu oluşan kayaçların, rüzgar ve akarsu gibi dış kuvvetler tarafından farklı derecelerde aşındırılmasıyla oluşmuş ilginç yer şekilleridir. Kapadokya bölgesi bu oluşumların en güzel örneklerine ev sahipliği yapar."
+            },
+            {
+                "question": "Atatürk'ün 'Devletçilik' ilkesi hangi alanda devletin öncülüğünü savunur?",
+                "options": [
+                    "Eğitim",
+                    "Ekonomi",
+                    "Savunma",
+                    "Hukuk",
+                    "Sağlık"
+                ],
+                "correct_answer": "Ekonomi",
+                "user_answer": "Savunma",
+                "category": "tarih",
+                "difficulty": "orta",
+                "topic": "atatürk'ün ilke ve inkılapları",
+                "wrong_answer_explanation": "Devletçilik ilkesi, ekonomik alanda devletin öncülüğünü ve büyük yatırımların devlet eliyle yapılmasını ifade eder. Diğer alanlar farklı ilkelerle ilişkilidir."
+            },
+            {
+                "question": "2024 yılı itibarıyla Türkiye'nin en büyük şehirlerinden biri olan ve 'Marmaray' projesine ev sahipliği yapan şehir aşağıdakilerden hangisidir?",
+                "options": [
+                    "İzmir",
+                    "İstanbul",
+                    "Ankara",
+                    "Bursa",
+                    "Adana"
+                ],
+                "correct_answer": "İstanbul",
+                "user_answer": "Ankara",
+                "category": "genelkultur",
+                "difficulty": "kolay",
+                "topic": "güncel bilgiler",
+                "wrong_answer_explanation": "Marmaray, İstanbul'da Avrupa ve Asya yakalarını deniz altından birbirine bağlayan bir demiryolu tüneli projesidir. İstanbul, Türkiye'nin en büyük ve kalabalık şehri olmasının yanı sıra, Marmaray gibi mega projelere de ev sahipliği yapmaktadır."
+            },
+            {
+                "question": "1982 Anayasası'na göre, 'Sosyal ve Ekonomik Haklar ve Ödevler' grubunda yer alan haklardan biri aşağıdakilerden hangisidir?",
+                "options": [
+                    "Düşünce ve Kanaat Hürriyeti",
+                    "Konut Dokunulmazlığı",
+                    "Özel Hayatın Gizliliği",
+                    "Seçme ve Seçilme Hakkı",
+                    "Eğitim ve Öğrenim Hakkı"
+                ],
+                "correct_answer": "Eğitim ve Öğrenim Hakkı",
+                "user_answer": "Özel Hayatın Gizliliği",
+                "category": "vatandaslik",
+                "difficulty": "orta",
+                "topic": "temel hak ödevler",
+                "wrong_answer_explanation": "Eğitim ve Öğrenim Hakkı, 1982 Anayasası'nda 'Sosyal ve Ekonomik Haklar ve Ödevler' başlığı altında düzenlenmiştir. Özel hayatın gizliliği, düşünce ve kanaat hürriyeti, konut dokunulmazlığı 'Kişi Hakları ve Ödevleri' grubunda; seçme ve seçilme hakkı ise 'Siyasi Haklar ve Ödevler' grubunda yer alır."
+            },
+            {
+                "question": "Osmanlı Devleti'nde 'Meşrutiyet' yönetimine geçişi sağlayan ilk anayasal belge aşağıdakilerden hangisidir?",
+                "options": [
+                    "Sened-i İttifak",
+                    "Vaka-i Hayriye",
+                    "Islahat Fermanı",
+                    "Tanzimat Fermanı",
+                    "Kanun-i Esasi"
+                ],
+                "correct_answer": "Kanun-i Esasi",
+                "user_answer": "Islahat Fermanı",
+                "category": "tarih",
+                "difficulty": "kolay",
+                "topic": "20. yüzyıl osmanlı devleti",
+                "wrong_answer_explanation": "Osmanlı Devleti'nde Meşrutiyet yönetimine geçişi sağlayan ve halkın sınırlı da olsa yönetime katılmasını sağlayan ilk anayasal belge 1876 Kanun-i Esasi'dir. Sened-i İttifak padişahın yetkilerini sınırlayan ilk belgedir ancak Meşrutiyet'i getirmemiştir."
+            },
+            {
+                "question": "Türkiye'nin Asya ve Avrupa kıtaları arasında bir köprü konumunda olmasının temel sonuçlarından biri aşağıdakilerden hangisidir?",
+                "options": [
+                    "Uluslararası ticaret yolları üzerinde yer alması",
+                    "Farklı iklim tiplerinin görülmesi",
+                    "Tarım ürünleri çeşitliliğinin fazla olması",
+                    "Nüfus yoğunluğunun fazla olması",
+                    "Deprem riskinin yüksek olması"
+                ],
+                "correct_answer": "Uluslararası ticaret yolları üzerinde yer alması",
+                "user_answer": "Tarım ürünleri çeşitliliğinin fazla olması",
+                "category": "cografya",
+                "difficulty": "kolay",
+                "topic": "türkiye'nin coğrafi konumu",
+                "wrong_answer_explanation": "Türkiye'nin Asya ve Avrupa kıtaları arasında bir köprü konumunda olması, önemli uluslararası ticaret ve enerji yolları üzerinde yer almasını sağlamıştır. Bu durum, ülkenin jeopolitik önemini artırır. Diğer seçenekler farklı coğrafi özelliklerle ilgilidir."
+            },
+            {
+                "question": "Türkiye'de 'demir-çelik sanayisi'nin Karabük ve Ereğli'de yoğunlaşmasında aşağıdaki faktörlerden hangisi diğerlerine göre daha az etkili olmuştur?",
+                "options": [
+                    "Deniz yolu ulaşımının elverişliliği",
+                    "Pazar alanlarına yakınlık",
+                    "Su kaynaklarının yeterliliği",
+                    "Ham maddeye (demir cevheri) yakınlık",
+                    "Taşkömürü yataklarına yakınlık"
+                ],
+                "correct_answer": "Ham maddeye (demir cevheri) yakınlık",
+                "user_answer": "Su kaynaklarının yeterliliği",
+                "category": "cografya",
+                "difficulty": "ösym sordu",
+                "topic": "sanayi ve endüstri",
+                "wrong_answer_explanation": "Karabük ve Ereğli'deki demir-çelik sanayisi, enerji kaynağı olan taşkömürü yataklarına (Zonguldak) yakınlık ve deniz yolu ulaşımının elverişliliği (limanlar) nedeniyle kurulmuştur. Su kaynakları ve pazar alanları da önemlidir. Ancak demir cevheri yatakları bu bölgelerde bulunmadığı için, ham maddeye yakınlık bu sanayinin burada kurulmasında belirleyici bir faktör olmamıştır. Demir cevheri Sivas (Divriği) ve Malatya (Hekimhan-Hasançelebi) gibi yerlerden taşınır."
+            },
+            {
+                "question": "Türkiye'de 'İdari Yargı' kolunun en üst mahkemesi aşağıdakilerden hangisidir?",
+                "options": [
+                    "Yargıtay",
+                    "Anayasa Mahkemesi",
+                    "Sayıştay",
+                    "Uyuşmazlık Mahkemesi",
+                    "Danıştay"
+                ],
+                "correct_answer": "Danıştay",
+                "user_answer": "Sayıştay",
+                "category": "vatandaslik",
+                "difficulty": "zor",
+                "topic": "yargı",
+                "wrong_answer_explanation": "Türkiye'de idari yargı kolunun en üst mahkemesi 'Danıştay'dır. Yargıtay adli yargının, Anayasa Mahkemesi anayasal yargının, Sayıştay mali denetimin, Uyuşmazlık Mahkemesi ise yargı kolları arasındaki görev uyuşmazlıklarının çözümünde görevlidir."
+            },
+            {
+                "question": "Türkiye'de 'Bozkır' bitki örtüsünün en yaygın olduğu bölge aşağıdakilerden hangisidir?",
+                "options": [
+                    "Doğu Anadolu Bölgesi",
+                    "Karadeniz Bölgesi",
+                    "Ege Bölgesi",
+                    "Akdeniz Bölgesi",
+                    "İç Anadolu Bölgesi"
+                ],
+                "correct_answer": "İç Anadolu Bölgesi",
+                "user_answer": "Ege Bölgesi",
+                "category": "cografya",
+                "difficulty": "ösym sordu",
+                "topic": "türkiye'nin iklimi ve bitki örtüsü",
+                "wrong_answer_explanation": "Bozkır (step) bitki örtüsü, yazları sıcak ve kurak, kışları soğuk ve kar yağışlı geçen karasal iklim bölgelerinin karakteristik bitki örtüsüdür. Türkiye'de İç Anadolu Bölgesi'nde bozkır bitki örtüsü en yaygın olarak görülür."
+            },
+            {
+                "question": "Türkiye'de 'nüfusun yaş gruplarına göre dağılımı' incelendiğinde, son yıllarda 'genç bağımlı nüfus' oranında görülen azalmanın temel nedeni aşağıdakilerden hangisidir?",
+                "options": [
+                    "Ortalama yaşam süresinin uzaması",
+                    "Doğum oranlarının düşmesi",
+                    "Eğitim seviyesinin düşmesi",
+                    "Kırdan kente göçün hızlanması",
+                    "Bebek ölüm oranlarının artması"
+                ],
+                "correct_answer": "Doğum oranlarının düşmesi",
+                "user_answer": "Eğitim seviyesinin düşmesi",
+                "category": "cografya",
+                "difficulty": "zor",
+                "topic": "türkiye'nin nüfus ve yerleşme",
+                "wrong_answer_explanation": "Genç bağımlı nüfus (0-14 yaş grubu), doğum oranlarının düşmesiyle doğrudan azalır. Ortalama yaşam süresinin uzaması yaşlı bağımlı nüfusu artırır, bebek ölüm oranlarının artması ise genç nüfusu azaltır ancak bu doğrudan bir neden değildir. Kırdan kente göç ve eğitim seviyesi dolaylı etkilerdir."
+            },
+            {
+                "question": "İdare hukukunda 'Merkezi İdare'nin taşra teşkilatını oluşturan birimlerden biri aşağıdakilerden hangisidir?",
+                "options": [
+                    "Köy",
+                    "Belediye",
+                    "İl Özel İdaresi",
+                    "Valilik",
+                    "Büyükşehir Belediyesi"
+                ],
+                "correct_answer": "Valilik",
+                "user_answer": "İl Özel İdaresi",
+                "category": "vatandaslik",
+                "difficulty": "ösym sordu",
+                "topic": "idare hukuku",
+                "wrong_answer_explanation": "Merkezi idarenin taşra teşkilatını illerde Valilikler, ilçelerde Kaymakamlıklar oluşturur. İl Özel İdaresi, Belediye ve Köy ise 'Yerel Yönetimler' (Mahalli İdareler) grubunda yer alır. Büyükşehir Belediyesi de bir yerel yönetim birimidir."
+            },
+            {
+                "question": "Osmanlı Devleti'nde 'Kapıkulu Ocakları'nın temel özelliği aşağıdakilerden hangisidir?",
+                "options": [
+                    "Vergi toplama yetkisine sahip olmaları",
+                    "Sadece Türklerden oluşmaları",
+                    "Sipahi sınıfına dahil olmaları",
+                    "Doğrudan padişaha bağlı olmaları",
+                    "Sadece barış zamanında görev yapmaları"
+                ],
+                "correct_answer": "Doğrudan padişaha bağlı olmaları",
+                "user_answer": "Sipahi sınıfına dahil olmaları",
+                "category": "tarih",
+                "difficulty": "orta",
+                "topic": "osmanlı devleti kültür ve uygarlık",
+                "wrong_answer_explanation": "Kapıkulu Ocakları, doğrudan padişaha bağlı, maaşlı ve profesyonel askerlerden oluşan bir ordu birimiydi. Devşirme sistemiyle oluşturulurlardı ve etnik kökenleri farklı olabilirdi. Sipahi sınıfı ise tımar sistemine bağlı atlı askerlerdi."
+            },
+            {
+                "question": "Evrenin genişlemesini hızlandıran ve karanlık enerji olarak adlandırılan gizemli gücün varlığını ortaya koyan bilim insanları arasında aşağıdakilerden hangisi yer almaz?",
+                "options": [
+                    "Edwin Hubble",
+                    "Brian Schmidt",
+                    "Stephen Hawking",
+                    "Saul Perlmutter",
+                    "Adam Riess"
+                ],
+                "correct_answer": "Edwin Hubble",
+                "user_answer": "Stephen Hawking",
+                "category": "genelkultur",
+                "difficulty": "zor",
+                "topic": "teknoloji/bilim",
+                "wrong_answer_explanation": "Evrenin hızlanarak genişlediğini keşfeden ve karanlık enerjinin varlığına işaret eden çalışmalar, 2011 Nobel Fizik Ödülü'nü kazanan Saul Perlmutter, Adam Riess ve Brian Schmidt tarafından yapılmıştır. Edwin Hubble, evrenin genişlediğini keşfeden bilim insanıdır, ancak bu genişlemenin hızlandığını değil."
+            },
+            {
+                "question": "Türkiye'nin ilk astronotu kimdir?",
+                "options": [
+                    "Cem Erman",
+                    "Deniz Yılmaz",
+                    "Ayşe Can",
+                    "Alper Gezeravcı",
+                    "Özgür Gürbüz"
+                ],
+                "correct_answer": "Alper Gezeravcı",
+                "user_answer": "Ayşe Can",
+                "category": "genelkultur",
+                "difficulty": "orta",
+                "topic": "güncel bilgiler",
+                "wrong_answer_explanation": "Türkiye'nin ilk astronotu, 2024 yılında Uluslararası Uzay İstasyonu'na giden Alper Gezeravcı'dır. Bu, Türk uzay tarihinde önemli bir adımdır."
+            },
+            {
+                "question": "Türk Tarih Kurumu ve Türk Dil Kurumu'nun kurulması, Atatürk ilkelerinden hangisi ile doğrudan ilişkilidir?",
+                "options": [
+                    "Halkçılık",
+                    "Milliyetçilik",
+                    "İnkılapçılık",
+                    "Cumhuriyetçilik",
+                    "Laiklik"
+                ],
+                "correct_answer": "Milliyetçilik",
+                "user_answer": "İnkılapçılık",
+                "category": "tarih",
+                "difficulty": "orta",
+                "topic": "inkılap tarihi",
+                "wrong_answer_explanation": "Türk Tarih Kurumu ve Türk Dil Kurumu, Türk milli kimliğini güçlendirme, Türk tarihini ve dilini araştırma ve koruma amacıyla kurulmuş olup, doğrudan Milliyetçilik ilkesiyle bağlantılıdır."
+            },
+            {
+                "question": "Türkiye'nin 1937'de Sadabat Paktı'na üye olmasında etkili olan temel amaç aşağıdakilerden hangisidir?",
+                "options": [
+                    "Akdeniz'deki güvenliği artırmak",
+                    "Batı sınırlarını güvence altına almak",
+                    "Balkanlarda barışı sağlamak",
+                    "Ortadoğu'da yayılmacı politika izlemek",
+                    "Doğu sınırlarını güvence altına almak"
+                ],
+                "correct_answer": "Doğu sınırlarını güvence altına almak",
+                "user_answer": "Balkanlarda barışı sağlamak",
+                "category": "tarih",
+                "difficulty": "kolay",
+                "topic": "atatürk dönemi iç ve dış politikalar",
+                "wrong_answer_explanation": "Sadabat Paktı (1937), Türkiye, İran, Irak ve Afganistan arasında imzalanmış olup, temel amacı İkinci Dünya Savaşı öncesinde Doğu sınırlarını güvence altına almak ve bölgesel barışı korumaktır."
+            },
+            {
+                "question": "II. Dünya Savaşı'nın başlamasına neden olan temel olay aşağıdakilerden hangisidir?",
+                "options": [
+                    "Japonya'nın Pearl Harbor'a saldırması",
+                    "Almanya'nın Avusturya'yı ilhakı",
+                    "İtalya'nın Habeşistan'ı işgali",
+                    "Almanya'nın Polonya'yı işgali",
+                    "Münih Konferansı"
+                ],
+                "correct_answer": "Almanya'nın Polonya'yı işgali",
+                "user_answer": "İtalya'nın Habeşistan'ı işgali",
+                "category": "tarih",
+                "difficulty": "orta",
+                "topic": "çağdaş türk ve dünya tarihi",
+                "wrong_answer_explanation": "II. Dünya Savaşı, 1 Eylül 1939'da Almanya'nın Polonya'yı işgal etmesiyle başlamıştır. Bu işgal üzerine İngiltere ve Fransa, Almanya'ya savaş ilan etmiştir. Diğer olaylar savaş öncesi gerilimi artıran gelişmelerdir."
+            },
+            {
+                "question": "Türkiye'nin 1932'de Milletler Cemiyeti'ne üye olmasında etkili olan temel ilke aşağıdakilerden hangisidir?",
+                "options": [
+                    "Barışçılık",
+                    "Halkçılık",
+                    "Devletçilik",
+                    "Yayılmacılık",
+                    "Bağımsızlık"
+                ],
+                "correct_answer": "Barışçılık",
+                "user_answer": "Devletçilik",
+                "category": "tarih",
+                "difficulty": "orta",
+                "topic": "atatürk dönemi iç ve dış politikalar",
+                "wrong_answer_explanation": "Türkiye'nin Milletler Cemiyeti'ne üye olması, Atatürk'ün 'Yurtta Barış, Dünyada Barış' ilkesi doğrultusunda, uluslararası barışa katkıda bulunma amacını taşır. Bu durum Barışçılık ilkesiyle doğrudan ilişkilidir."
+            },
+            {
+                "question": "TBMM Hükümeti'nin imzaladığı ilk uluslararası antlaşma hangisidir ve hangi devletle yapılmıştır?",
+                "options": [
+                    "Ankara Antlaşması - Fransa",
+                    "Kars Antlaşması - Kafkas Cumhuriyetleri",
+                    "Moskova Antlaşması - Sovyet Rusya",
+                    "Lozan Barış Antlaşması - İtilaf Devletleri",
+                    "Gümrü Antlaşması - Ermenistan"
+                ],
+                "correct_answer": "Gümrü Antlaşması - Ermenistan",
+                "user_answer": "Moskova Antlaşması - Sovyet Rusya",
+                "category": "tarih",
+                "difficulty": "ösym sordu",
+                "topic": "kurtuluş savaşı",
+                "wrong_answer_explanation": "TBMM Hükümeti'nin imzaladığı ilk uluslararası antlaşma, Doğu Cephesi'ndeki başarının ardından Ermenistan ile yapılan Gümrü Antlaşması'dır. Moskova ve Kars Antlaşmaları daha sonra imzalanmıştır."
+            },
+            {
+                "question": "Türkiye'de 'Göbeklitepe'nin keşfiyle birlikte, insanlık tarihine dair hangi temel bilgi yeniden değerlendirilmeye başlanmıştır?",
+                "options": [
+                    "Yerleşik hayata geçişin tarımla başladığı düşüncesi",
+                    "Dini inanışların avcı-toplayıcı topluluklarda olmadığı",
+                    "Yazının icadının insanlık tarihindeki en büyük devrim olduğu",
+                    "Neolitik dönemde sanatın var olmadığı",
+                    "İlk şehir devletlerinin Mezopotamya'da kurulduğu"
+                ],
+                "correct_answer": "Yerleşik hayata geçişin tarımla başladığı düşüncesi",
+                "user_answer": "Yazının icadının insanlık tarihindeki en büyük devrim olduğu",
+                "category": "genelkultur",
+                "difficulty": "ösym sordu",
+                "topic": "karma/genel kültür",
+                "wrong_answer_explanation": "Göbeklitepe'nin keşfi, yerleşik hayata geçişin sadece tarımın başlamasıyla değil, dini ve sosyal organizasyonların da tetikleyicisi olabileceği düşüncesini ortaya koymuştur. Bu, 'önce tarım, sonra yerleşik hayat' tezini sorgulatan önemli bir arkeolojik bulgudur, çünkü Göbeklitepe'deki yapılar, tarım henüz yaygınlaşmadan önce inşa edilmiştir."
+            },
+            {
+                "question": "Türkiye'de 'boru hattı ulaşımı'nın özellikle petrol ve doğal gaz taşımacılığında tercih edilmesinin temel nedeni aşağıdakilerden hangisidir?",
+                "options": [
+                    "Güvenli ve kesintisiz taşıma",
+                    "Çevre dostu olması",
+                    "Yüksek hız",
+                    "Düşük yatırım maliyeti",
+                    "Her yere ulaşım imkanı"
+                ],
+                "correct_answer": "Güvenli ve kesintisiz taşıma",
+                "user_answer": "Yüksek hız",
+                "category": "cografya",
+                "difficulty": "zor",
+                "topic": "ulaşım",
+                "wrong_answer_explanation": "Boru hattı ulaşımı, petrol ve doğal gaz gibi sıvı ve gaz halindeki ürünlerin uzun mesafelerde güvenli, kesintisiz ve büyük hacimlerde taşınması için en uygun yöntemdir. Yatırım maliyeti başlangıçta yüksek olsa da, işletme maliyeti düşüktür ve diğer ulaşım türlerine göre daha güvenlidir."
+            },
+            {
+                "question": "Türk anayasa tarihinde 'Kanun-i Esasi' hangi yılda kabul edilmiştir?",
+                "options": [
+                    "1876",
+                    "1982",
+                    "1961",
+                    "1921",
+                    "1924"
+                ],
+                "correct_answer": "1876",
+                "user_answer": "1961",
+                "category": "vatandaslik",
+                "difficulty": "orta",
+                "topic": "türk anayasa tarihi",
+                "wrong_answer_explanation": "Kanun-i Esasi, Osmanlı Devleti'nin ilk anayasası olup 1876 yılında kabul edilmiştir. Diğer yıllar Cumhuriyet döneminin anayasalarına aittir."
+            },
+            {
+                "question": "Nobel Edebiyat Ödülü'nü kazanan ilk ve tek Türk yazar aşağıdakilerden hangisidir?",
+                "options": [
+                    "Reşat Nuri Güntekin",
+                    "Orhan Pamuk",
+                    "Nazım Hikmet",
+                    "Halide Edip Adıvar",
+                    "Yaşar Kemal"
+                ],
+                "correct_answer": "Orhan Pamuk",
+                "user_answer": "Nazım Hikmet",
+                "category": "genelkultur",
+                "difficulty": "orta",
+                "topic": "genel kültür (sanat/edebiyat)",
+                "wrong_answer_explanation": "Nobel Edebiyat Ödülü'nü kazanan ilk ve tek Türk yazar, 2006 yılında bu ödülü alan Orhan Pamuk'tur. Eserlerinde genellikle Doğu ve Batı arasındaki kültürel farklılıkları ve kimlik arayışlarını ele alır."
+            }
+        ]
+    },
+    {
+        "date": "2025-07-29 16:22:21",
+        "quiz_type": "Özel Deneme",
+        "category": "Karma",
+        "difficulty": "Özel Deneme",
+        "topic": "Karma",
+        "total_questions": 60,
+        "correct": 10,
+        "wrong": 50,
+        "unanswered": 0,
+        "net_score": -2.5,
+        "duration": "0:00:26",
+        "wrong_answers_details": [
+            {
+                "question": "Osmanlı Devleti'nde 'Meşrutiyet' yönetimine geçişi sağlayan ilk anayasal belge aşağıdakilerden hangisidir?",
+                "options": [
+                    "Sened-i İttifak",
+                    "Tanzimat Fermanı",
+                    "Islahat Fermanı",
+                    "Kanun-i Esasi",
+                    "Vaka-i Hayriye"
+                ],
+                "correct_answer": "Kanun-i Esasi",
+                "user_answer": "Sened-i İttifak",
+                "category": "tarih",
+                "difficulty": "kolay",
+                "topic": "20. yüzyıl osmanlı devleti",
+                "wrong_answer_explanation": "Osmanlı Devleti'nde Meşrutiyet yönetimine geçişi sağlayan ve halkın sınırlı da olsa yönetime katılmasını sağlayan ilk anayasal belge 1876 Kanun-i Esasi'dir. Sened-i İttifak padişahın yetkilerini sınırlayan ilk belgedir ancak Meşrutiyet'i getirmemiştir."
+            },
+            {
+                "question": "Türkiye'nin Hatay'ı Anavatana katma sürecinde, Milletler Cemiyeti'nin gönderdiği raporu hazırlayan kişi aşağıdakilerden hangisidir?",
+                "options": [
+                    "Amiral Bristol",
+                    "Sandler",
+                    "Lord Curzon",
+                    "General Harbord",
+                    "Wilson"
+                ],
+                "correct_answer": "Sandler",
+                "user_answer": "Amiral Bristol",
+                "category": "tarih",
+                "difficulty": "orta",
+                "topic": "atatürk dönemi iç ve dış politikalar",
+                "wrong_answer_explanation": "Hatay Meselesi'nde Milletler Cemiyeti tarafından görevlendirilen ve bölgede incelemeler yaparak rapor hazırlayan kişi Sandler'dir. Sandler Raporu, Hatay'ın iç işlerinde bağımsız, dış işlerinde Suriye'ye bağlı özel bir statüye sahip olmasını önermiştir."
+            },
+            {
+                "question": "Atatürk'ün 'Cumhuriyetçilik' ilkesini doğrudan tamamlayan ve güçlendiren bütünleyici ilke aşağıdakilerden hangisidir?",
+                "options": [
+                    "Ulusal Bağımsızlık",
+                    "Çağdaşlaşma",
+                    "Bilimsellik",
+                    "Akılcılık",
+                    "Ulusal Egemenlik"
+                ],
+                "correct_answer": "Ulusal Egemenlik",
+                "user_answer": "Ulusal Bağımsızlık",
+                "category": "tarih",
+                "difficulty": "zor",
+                "topic": "atatürk'ün ilke ve inkılapları",
+                "wrong_answer_explanation": "Cumhuriyetçilik ilkesi, devlet yönetiminde halkın egemenliğini esas alır. Bu nedenle 'Ulusal Egemenlik', Cumhuriyetçilik ilkesinin en temel ve doğrudan bütünleyici ilkesidir. Diğerleri farklı ilkelerle ilişkilidir veya genel modernleşme hedefleridir."
+            },
+            {
+                "question": "Atatürk ilkelerinden 'İnkılapçılık' ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+                "options": [
+                    "Durağan bir yapıyı temsil eder.",
+                    "Geleneksel değerlere bağlı kalmayı savunur.",
+                    "Sadece mevcut inkılapları korumayı amaçlar.",
+                    "Sürekli yenilenmeyi ve gelişmeyi öngörür.",
+                    "Geçmişe dönüşü hedefler."
+                ],
+                "correct_answer": "Sürekli yenilenmeyi ve gelişmeyi öngörür.",
+                "user_answer": "Durağan bir yapıyı temsil eder.",
+                "category": "tarih",
+                "difficulty": "ösym sordu",
+                "topic": "atatürk'ün ilke ve inkılapları",
+                "wrong_answer_explanation": "İnkılapçılık ilkesi, sürekli yenilenmeyi, gelişmeyi ve çağdaşlaşmayı öngörür. Durağanlığı reddeder ve Türk toplumunun çağdaş uygarlık seviyesinin üzerine çıkmasını hedefler. Sadece mevcut inkılapları korumak veya geçmişe dönmek gibi bir amacı yoktur."
+            },
+            {
+                "question": "Türklerin İslamiyet'e geçişini hızlandıran ve İslam dünyasında önemli bir rol oynamalarını sağlayan, 1040 yılında Gazneliler ile yapılan savaş aşağıdakilerden hangisidir?",
+                "options": [
+                    "Talas Savaşı",
+                    "Malazgirt Savaşı",
+                    "Miryokefalon Savaşı",
+                    "Dandanakan Savaşı",
+                    "Kösedağ Savaşı"
+                ],
+                "correct_answer": "Dandanakan Savaşı",
+                "user_answer": "Talas Savaşı",
+                "category": "tarih",
+                "difficulty": "orta",
+                "topic": "ilk türk islam devletleri-türklerin islamiyeti kabulü",
+                "wrong_answer_explanation": "1040 Dandanakan Savaşı, Büyük Selçuklu Devleti'nin Gazneliler karşısında kazandığı kesin zaferle kurulmasını sağlamış ve Türklerin İslam dünyasında siyasi ve askeri güç olarak yükselişini hızlandırmıştır. Talas Savaşı (751) Türklerin İslamiyet'i kitleler halinde kabul etmesinde etkili olmuştur."
+            },
+            {
+                "question": "Büyük Selçuklu Devleti'nde, devletin eğitim ve bilim hayatına büyük katkı sağlayan, Nizamiye Medreseleri'nin kurulmasına öncülük eden vezir aşağıdakilerden hangisidir?",
+                "options": [
+                    "Tuğrul Bey",
+                    "Alparslan",
+                    "Nizamülmülk",
+                    "Melikşah",
+                    "Çağrı Bey"
+                ],
+                "correct_answer": "Nizamülmülk",
+                "user_answer": "Tuğrul Bey",
+                "category": "tarih",
+                "difficulty": "orta",
+                "topic": "ilk türk islam devletlerinde kültür ve uygarlık",
+                "wrong_answer_explanation": "Büyük Selçuklu Devleti'nin en önemli vezirlerinden Nizamülmülk, özellikle Bağdat'taki Nizamiye Medresesi başta olmak üzere birçok medresenin kurulmasına öncülük ederek eğitim ve bilim hayatına büyük katkı sağlamıştır. Ayrıca Siyasetname adlı eseri de yazmıştır."
+            },
+            {
+                "question": "Büyük Selçuklu Devleti'nde, Melikşah döneminde kurulan ve devletin siyasi, idari ve askeri yapısını düzenleyen önemli devlet adamı aşağıdakilerden hangisidir?",
+                "options": [
+                    "Tuğrul Bey",
+                    "Nizamülmülk",
+                    "Çağrı Bey",
+                    "Alparslan",
+                    "Sultan Sencer"
+                ],
+                "correct_answer": "Nizamülmülk",
+                "user_answer": "Tuğrul Bey",
+                "category": "tarih",
+                "difficulty": "zor",
+                "topic": "ilk türk islam devletlerinde kültür ve uygarlık",
+                "wrong_answer_explanation": "Büyük Selçuklu Devleti'nin en önemli vezirlerinden Nizamülmülk, Melikşah döneminde devletin idari ve siyasi yapısının güçlenmesinde büyük rol oynamış, Siyasetname adlı eseri yazmış ve Nizamiye Medreseleri'ni kurmuştur. Diğerleri farklı Selçuklu hükümdarlarıdır."
+            },
+            {
+                "question": "Miladi Takvim'in kabul edilmesinin temel amacı aşağıdakilerden hangisidir?",
+                "options": [
+                    "Takvim birliğini sağlamak",
+                    "Ekonomik kalkınmayı sağlamak",
+                    "Dini takvimleri ortadan kaldırmak",
+                    "Uluslararası ticari ilişkileri kolaylaştırmak",
+                    "Batılılaşmayı hızlandırmak"
+                ],
+                "correct_answer": "Uluslararası ticari ilişkileri kolaylaştırmak",
+                "user_answer": "Takvim birliğini sağlamak",
+                "category": "tarih",
+                "difficulty": "orta",
+                "topic": "inkılap tarihi",
+                "wrong_answer_explanation": "Miladi Takvim'in kabul edilmesi (1926), özellikle Avrupa ülkeleriyle olan ticari ve ekonomik ilişkilerde uyumu sağlamak ve uluslararası alanda yaşanan takvim farklılıklarından kaynaklanan sorunları gidermek amacıyla yapılmıştır. Batılılaşma da bir sonuçtur."
+            },
+            {
+                "question": "Türk Tarih Kurumu ve Türk Dil Kurumu'nun kurulması, Atatürk ilkelerinden hangisi ile doğrudan ilişkilidir?",
+                "options": [
+                    "Halkçılık",
+                    "Milliyetçilik",
+                    "İnkılapçılık",
+                    "Cumhuriyetçilik",
+                    "Laiklik"
+                ],
+                "correct_answer": "Milliyetçilik",
+                "user_answer": "Halkçılık",
+                "category": "tarih",
+                "difficulty": "orta",
+                "topic": "inkılap tarihi",
+                "wrong_answer_explanation": "Türk Tarih Kurumu ve Türk Dil Kurumu, Türk milli kimliğini güçlendirme, Türk tarihini ve dilini araştırma ve koruma amacıyla kurulmuş olup, doğrudan Milliyetçilik ilkesiyle bağlantılıdır."
+            },
+            {
+                "question": "1926 Türk Medeni Kanunu ile kadınlara tanınan haklardan biri olmayan aşağıdakilerden hangisidir?",
+                "options": [
+                    "Tek eşle evlilik hakkı",
+                    "Boşanma hakkı",
+                    "Miras hakkı",
+                    "Şahitlikte erkekle eşitlik",
+                    "Seçme ve seçilme hakkı"
+                ],
+                "correct_answer": "Seçme ve seçilme hakkı",
+                "user_answer": "Tek eşle evlilik hakkı",
+                "category": "tarih",
+                "difficulty": "zor",
+                "topic": "inkılap tarihi",
+                "wrong_answer_explanation": "1926 Türk Medeni Kanunu ile kadınlara tek eşle evlilik, boşanma, miras ve şahitlikte erkekle eşitlik gibi medeni haklar tanınmıştır. Ancak seçme ve seçilme hakkı (siyasi haklar) bu kanunla değil, daha sonraki yıllarda yapılan yasal düzenlemelerle verilmiştir (1930, 1933, 1934)."
+            },
+            {
+                "question": "Atatürk ilkelerinden 'Devletçilik' ilkesinin uygulanmaya başlanmasında etkili olan temel faktör aşağıdakilerden hangisidir?",
+                "options": [
+                    "Cumhuriyet'in ilanı",
+                    "Lozan Barış Antlaşması",
+                    "1929 Dünya Ekonomik Krizi",
+                    "Kurtuluş Savaşı",
+                    "I. Dünya Savaşı"
+                ],
+                "correct_answer": "1929 Dünya Ekonomik Krizi",
+                "user_answer": "Cumhuriyet'in ilanı",
+                "category": "tarih",
+                "difficulty": "ösym sordu",
+                "topic": "inkılap tarihi",
+                "wrong_answer_explanation": "Devletçilik ilkesi, özellikle 1929 Dünya Ekonomik Krizi'nin etkisiyle özel sektörün ekonomik kalkınmayı tek başına gerçekleştirememesi üzerine uygulanmaya başlanmıştır. Devlet, bu dönemde ekonomik alanda daha fazla sorumluluk üstlenmiştir."
+            },
+            {
+                "question": "Sivas Kongresi'nin toplanmasının temel amacı aşağıdakilerden hangisidir?",
+                "options": [
+                    "Bölgesel direnişleri örgütlemek",
+                    "İstanbul Hükümeti ile uzlaşma sağlamak",
+                    "Milli Mücadele'yi tek merkezden yönetmek ve ulusal birliği sağlamak",
+                    "Yeni bir anayasa hazırlamak",
+                    "Silahlı mücadeleyi sonlandırmak"
+                ],
+                "correct_answer": "Milli Mücadele'yi tek merkezden yönetmek ve ulusal birliği sağlamak",
+                "user_answer": "Bölgesel direnişleri örgütlemek",
+                "category": "tarih",
+                "difficulty": "orta",
+                "topic": "kurtuluş savaşı",
+                "wrong_answer_explanation": "Sivas Kongresi (4-11 Eylül 1919), tüm Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyetlerini tek çatı altında birleştirerek Milli Mücadele'yi tek merkezden yönetmek ve ulusal birliği sağlamak amacıyla toplanmıştır. Bölgesel direnişler Erzurum Kongresi'nde de ele alınmıştır, ancak Sivas ulusal çapta birleşmeyi hedeflemiştir."
+            },
+            {
+                "question": "Erzurum Kongresi'nde alınan kararlar arasında aşağıdakilerden hangisi yer almaz?",
+                "options": [
+                    "Azınlıklara siyasi ve sosyal dengemizi bozacak imtiyazlar verilemez.",
+                    "Kuvay-ı Milliye'yi etkin, milli iradeyi hakim kılmak esastır.",
+                    "Geçici bir hükümet kurulacağı belirtilmiştir.",
+                    "Saltanatın kaldırılması kararı alınmıştır.",
+                    "Manda ve himaye reddedilmiştir."
+                ],
+                "correct_answer": "Saltanatın kaldırılması kararı alınmıştır.",
+                "user_answer": "Azınlıklara siyasi ve sosyal dengemizi bozacak imtiyazlar verilemez.",
+                "category": "tarih",
+                "difficulty": "orta",
+                "topic": "kurtuluş savaşı",
+                "wrong_answer_explanation": "Erzurum Kongresi'nde (23 Temmuz-7 Ağustos 1919) manda ve himaye reddedilmiş, Kuvay-ı Milliye'yi etkin, milli iradeyi hakim kılmak esas alınmış, geçici bir hükümet kurulacağı belirtilmiş ve azınlıklara ayrıcalık verilmeyeceği vurgulanmıştır. Ancak saltanatın kaldırılması kararı, Cumhuriyet'in ilanından önce, 1 Kasım 1922'de TBMM tarafından alınmıştır."
+            },
+            {
+                "question": "Kurtuluş Savaşı'nda, 'Doğu Cephesi'nde' Ermenilere karşı kazanılan zaferin ardından imzalanan antlaşma aşağıdakilerden hangisidir?",
+                "options": [
+                    "Moskova Antlaşması",
+                    "Kars Antlaşması",
+                    "Gümrü Antlaşması",
+                    "Lozan Barış Antlaşması",
+                    "Ankara Antlaşması"
+                ],
+                "correct_answer": "Gümrü Antlaşması",
+                "user_answer": "Moskova Antlaşması",
+                "category": "tarih",
+                "difficulty": "zor",
+                "topic": "kurtuluş savaşı",
+                "wrong_answer_explanation": "Kurtuluş Savaşı'nda Doğu Cephesi'nde Kazım Karabekir komutasındaki ordunun Ermenilere karşı kazandığı zaferin ardından 3 Aralık 1920'de Gümrü Antlaşması imzalanmıştır. Bu antlaşma, TBMM Hükümeti'nin uluslararası alandaki ilk siyasi başarısıdır. Moskova ve Kars Antlaşmaları daha sonra imzalanmıştır."
+            },
+            {
+                "question": "TBMM Hükümeti'nin imzaladığı ilk uluslararası antlaşma hangisidir ve hangi devletle yapılmıştır?",
+                "options": [
+                    "Moskova Antlaşması - Sovyet Rusya",
+                    "Ankara Antlaşması - Fransa",
+                    "Gümrü Antlaşması - Ermenistan",
+                    "Kars Antlaşması - Kafkas Cumhuriyetleri",
+                    "Lozan Barış Antlaşması - İtilaf Devletleri"
+                ],
+                "correct_answer": "Gümrü Antlaşması - Ermenistan",
+                "user_answer": "Moskova Antlaşması - Sovyet Rusya",
+                "category": "tarih",
+                "difficulty": "ösym sordu",
+                "topic": "kurtuluş savaşı",
+                "wrong_answer_explanation": "TBMM Hükümeti'nin imzaladığı ilk uluslararası antlaşma, Doğu Cephesi'ndeki başarının ardından Ermenistan ile yapılan Gümrü Antlaşması'dır. Moskova ve Kars Antlaşmaları daha sonra imzalanmıştır."
+            },
+            {
+                "question": "Osmanlı Devleti'nde 'Lonca Teşkilatı'nın görevleri arasında aşağıdakilerden hangisi yer almaz?",
+                "options": [
+                    "Fiyatları belirlemek (narh koymak)",
+                    "Askeri eğitim vermek",
+                    "Üyeler arasında dayanışmayı sağlamak",
+                    "Mesleki ahlakı korumak",
+                    "Üretilen malların kalitesini denetlemek"
+                ],
+                "correct_answer": "Askeri eğitim vermek",
+                "user_answer": "Fiyatları belirlemek (narh koymak)",
+                "category": "tarih",
+                "difficulty": "orta",
+                "topic": "osmanlı devleti kültür ve uygarlık",
+                "wrong_answer_explanation": "Lonca Teşkilatı, Osmanlı Devleti'nde esnaf ve zanaatkârların mesleki örgütlenmesiydi. Üretim kalitesini denetlemek, fiyatları belirlemek (narh), üyeler arasında dayanışmayı sağlamak ve mesleki ahlakı korumak gibi görevleri vardı. Askeri eğitim vermek, askeri ocakların göreviydi."
+            },
+            {
+                "question": "Osmanlı Devleti'nin kurucusu kimdir?",
+                "options": [
+                    "Fatih Sultan Mehmet",
+                    "I. Murat",
+                    "Yıldırım Bayezid",
+                    "Orhan Bey",
+                    "Osman Bey"
+                ],
+                "correct_answer": "Osman Bey",
+                "user_answer": "Fatih Sultan Mehmet",
+                "category": "tarih",
+                "difficulty": "kolay",
+                "topic": "osmanlı devleti siyasi",
+                "wrong_answer_explanation": "Osmanlı Devleti, adını kurucusu Osman Bey'den almıştır. Orhan Bey devletin teşkilatlanmasında önemli rol oynamıştır."
+            },
+            {
+                "question": "Osmanlı Devleti'nin kurucusu kimdir?",
+                "options": [
+                    "I. Murat",
+                    "Yıldırım Bayezid",
+                    "Osman Bey",
+                    "Orhan Bey",
+                    "Fatih Sultan Mehmet"
+                ],
+                "correct_answer": "Osman Bey",
+                "user_answer": "I. Murat",
+                "category": "tarih",
+                "difficulty": "kolay",
+                "topic": "osmanlı devleti siyasi",
+                "wrong_answer_explanation": "Osmanlı Devleti, adını kurucusu Osman Bey'den almıştır. Orhan Bey devletin teşkilatlanmasında önemli rol oynamıştır."
+            },
+            {
+                "question": "Osmanlı Devleti'nin ilk başkenti neresidir?",
+                "options": [
+                    "Edirne",
+                    "İstanbul",
+                    "Söğüt",
+                    "Bursa",
+                    "İznik"
+                ],
+                "correct_answer": "Söğüt",
+                "user_answer": "Edirne",
+                "category": "tarih",
+                "difficulty": "kolay",
+                "topic": "osmanlı devleti siyasi",
+                "wrong_answer_explanation": "Osmanlı Devleti'nin ilk başkenti, beyliğin kurulduğu yer olan Söğüt'tür. Daha sonra sırasıyla Karacahisar, Bilecik, Bursa, Edirne ve son olarak İstanbul başkent olmuştur."
+            },
+            {
+                "question": "Osmanlı Devleti'nde Fatih Sultan Mehmet döneminde İstanbul'un fethiyle birlikte sona eren dönem aşağıdakilerden hangisidir?",
+                "options": [
+                    "Dağılma Dönemi",
+                    "Duraklama Dönemi",
+                    "Kuruluş Dönemi",
+                    "Gerileme Dönemi",
+                    "Yükselme Dönemi"
+                ],
+                "correct_answer": "Kuruluş Dönemi",
+                "user_answer": "Dağılma Dönemi",
+                "category": "tarih",
+                "difficulty": "orta",
+                "topic": "osmanlı devleti siyasi",
+                "wrong_answer_explanation": "İstanbul'un 1453 yılında Fatih Sultan Mehmet tarafından fethi, Osmanlı Devleti'nin Kuruluş Dönemi'ni sona erdirmiş ve Yükselme Dönemi'ni başlatmıştır. Bu fetih, Osmanlı'nın bir dünya gücü haline gelmesinde önemli bir adımdır."
+            },
+            {
+                "question": "II. Dünya Savaşı öncesinde Almanya'nın 'Hayat Sahası' (Lebensraum) politikası ile aşağıdakilerden hangisi arasında doğrudan bir ilişki olduğu söylenemez?",
+                "options": [
+                    "Sudetenland'ın ilhakı",
+                    "Molotof-Ribbentrop Paktı",
+                    "Anschluss (Avusturya'nın ilhakı)",
+                    "Münih Konferansı",
+                    "Versay Antlaşması'nın getirdiği kısıtlamalar"
+                ],
+                "correct_answer": "Molotof-Ribbentrop Paktı",
+                "user_answer": "Sudetenland'ın ilhakı",
+                "category": "tarih",
+                "difficulty": "zor",
+                "topic": "çağdaş türk ve dünya tarihi",
+                "wrong_answer_explanation": "Almanya'nın 'Hayat Sahası' politikası, özellikle doğuya doğru toprak genişletme ve Alman ırkına yaşam alanı yaratma ideolojisidir. Versay Antlaşması'nın getirdiği kısıtlamalar, Anschluss ve Sudetenland'ın ilhakı bu yayılmacı politikanın doğrudan sonuçları veya araçlarıdır. Münih Konferansı da bu yayılmacılığa karşı bir uzlaşma çabasıdır. Molotof-Ribbentrop Paktı (Alman-Sovyet Saldırmazlık Paktı) ise Almanya'nın Polonya'yı işgalini kolaylaştırmak amacıyla Sovyetler Birliği ile yaptığı stratejik bir antlaşmadır ve doğrudan 'Hayat Sahası' ideolojisinin bir parçası değildir, daha çok taktiksel bir adımdır."
+            },
+            {
+                "question": "Türkiye'nin en doğusunda yer alan ilimiz aşağıdakilerden hangisidir?",
+                "options": [
+                    "Ardahan",
+                    "Iğdır",
+                    "Van",
+                    "Hakkari",
+                    "Kars"
+                ],
+                "correct_answer": "Iğdır",
+                "user_answer": "Ardahan",
+                "category": "cografya",
+                "difficulty": "kolay",
+                "topic": "türkiye'nin coğrafi konumu",
+                "wrong_answer_explanation": "Türkiye'nin en doğu ucunda yer alan ilimiz Iğdır'dır. Kars ve Ardahan kuzeydoğuda, Van ve Hakkari ise doğu ve güneydoğudadır."
+            },
+            {
+                "question": "Türkiye'de 'Akdeniz iklimi'nin bitki örtüsü aşağıdakilerden hangisidir?",
+                "options": [
+                    "Bozkır",
+                    "Tundra",
+                    "Orman",
+                    "Tayga",
+                    "Maki"
+                ],
+                "correct_answer": "Maki",
+                "user_answer": "Bozkır",
+                "category": "cografya",
+                "difficulty": "kolay",
+                "topic": "türkiye'nin iklimi ve bitki örtüsü",
+                "wrong_answer_explanation": "Akdeniz ikliminin karakteristik bitki örtüsü, yaz kuraklığına dayanıklı, her mevsim yeşil kalan bodur çalılardan oluşan makidir. Bozkır karasal iklimin, orman ise Karadeniz ikliminin bitki örtüsüdür."
+            },
+            {
+                "question": "Türkiye'de 'nüfusun en yoğun olduğu' bölge aşağıdakilerden hangisidir?",
+                "options": [
+                    "Doğu Anadolu Bölgesi",
+                    "Marmara Bölgesi",
+                    "Akdeniz Bölgesi",
+                    "İç Anadolu Bölgesi",
+                    "Ege Bölgesi"
+                ],
+                "correct_answer": "Marmara Bölgesi",
+                "user_answer": "Doğu Anadolu Bölgesi",
+                "category": "cografya",
+                "difficulty": "kolay",
+                "topic": "türkiye'nin nüfus ve yerleşme",
+                "wrong_answer_explanation": "Türkiye'de sanayi, ticaret, ulaşım ve hizmet sektörlerinin en gelişmiş olduğu Marmara Bölgesi, aynı zamanda nüfusun en yoğun olduğu bölgedir. İstanbul bu yoğunluğun en büyük nedenidir."
+            },
+            {
+                "question": "Türkiye'de 'nüfus yoğunluğu' kavramı ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+                "options": [
+                    "Kırsal bölgelerde her zaman yüksektir.",
+                    "Sadece erkek nüfusu dikkate alınarak hesaplanır.",
+                    "Sanayileşmiş bölgelerde her zaman düşüktür.",
+                    "Toplam nüfusun yüzölçümüne bölünmesiyle bulunur.",
+                    "Sadece tarım alanlarına göre hesaplanır."
+                ],
+                "correct_answer": "Toplam nüfusun yüzölçümüne bölünmesiyle bulunur.",
+                "user_answer": "Kırsal bölgelerde her zaman yüksektir.",
+                "category": "cografya",
+                "difficulty": "orta",
+                "topic": "türkiye'nin nüfus ve yerleşme",
+                "wrong_answer_explanation": "Nüfus yoğunluğu, bir bölgedeki toplam nüfusun o bölgenin yüzölçümüne bölünmesiyle bulunur (aritmetik nüfus yoğunluğu). Tarım alanlarına göre hesaplanan tarımsal nüfus yoğunluğu veya sadece erkek nüfusu dikkate alınarak hesaplanmaz. Sanayileşmiş bölgelerde genellikle yüksek, kırsal bölgelerde ise değişkendir."
+            },
+            {
+                "question": "Türkiye'de 'kırdan kente göç'ün temel sonuçlarından biri aşağıdakilerden hangisi değildir?",
+                "options": [
+                    "Gecekondulaşmanın artması",
+                    "Altyapı sorunlarının artması",
+                    "Tarım alanlarının genişlemesi",
+                    "Kırsal nüfusun yaşlanması",
+                    "Kentlerde işsizliğin artması"
+                ],
+                "correct_answer": "Tarım alanlarının genişlemesi",
+                "user_answer": "Gecekondulaşmanın artması",
+                "category": "cografya",
+                "difficulty": "orta",
+                "topic": "türkiye'nin nüfus ve yerleşme",
+                "wrong_answer_explanation": "Kırdan kente göç, kentlerde işsizliğin ve gecekondulaşmanın artmasına, altyapı sorunlarına ve kırsal nüfusun yaşlanmasına neden olur. Ancak bu durum, tarım alanlarının genişlemesine değil, aksine tarım alanlarının boş kalmasına veya amaç dışı kullanılmasına neden olabilir."
+            },
+            {
+                "question": "Türkiye'de iç bölgelerde görülen karasal iklimin, kıyı bölgelerdeki Akdeniz ve Karadeniz iklimlerine göre yıllık sıcaklık farklarının daha fazla olmasının temel nedeni aşağıdakilerden hangisidir?",
+                "options": [
+                    "Yükselti faktörü",
+                    "Bitki örtüsü",
+                    "Nemlilik oranı",
+                    "Enlem etkisi",
+                    "Denizellik etkisi"
+                ],
+                "correct_answer": "Nemlilik oranı",
+                "user_answer": "Yükselti faktörü",
+                "category": "cografya",
+                "difficulty": "orta",
+                "topic": "türkiye'nin iklimi ve bitki örtüsü",
+                "wrong_answer_explanation": "İç bölgelerde nem oranının düşük olması, gündüz ile gece ve yaz ile kış arasındaki sıcaklık farklarının artmasına neden olur. Nem, birikmiş ısıyı tutarak sıcaklık dalgalanmalarını azaltır. Kıyı bölgelerde denizellik nedeniyle nem oranı yüksek olduğundan sıcaklık farkları daha azdır."
+            },
+            {
+                "question": "Türkiye'de 'Akdeniz iklimi'nin görüldüğü yerlerde yazların sıcak ve kurak geçmesinin temel nedeni aşağıdakilerden hangisidir?",
+                "options": [
+                    "Yükselti faktörü",
+                    "Denizellik etkisi",
+                    "Enlem etkisi",
+                    "Karasallık etkisi",
+                    "Subtropikal yüksek basınç etkisi"
+                ],
+                "correct_answer": "Subtropikal yüksek basınç etkisi",
+                "user_answer": "Yükselti faktörü",
+                "category": "cografya",
+                "difficulty": "orta",
+                "topic": "türkiye'nin iklimi ve bitki örtüsü",
+                "wrong_answer_explanation": "Akdeniz ikliminde yazların sıcak ve kurak geçmesinin temel nedeni, yaz aylarında subtropikal yüksek basınç (Azor Yüksek Basıncı) alanının Akdeniz'e doğru genişlemesi ve bölgeyi etkisi altına almasıdır. Bu durum, alçalıcı hava hareketleri nedeniyle yağış oluşumunu engeller ve sıcak, kurak bir yaz dönemi yaratır."
+            },
+            {
+                "question": "Türkiye'de 'dağınık yerleşme' tipinin yaygın olduğu bölgelerin temel özelliği aşağıdakilerden hangisidir?",
+                "options": [
+                    "Tarım alanlarının geniş ve düz olması",
+                    "Sanayi faaliyetlerinin gelişmiş olması",
+                    "Ulaşım ağının gelişmiş olması",
+                    "Su kaynaklarının bol ve dağınık olması",
+                    "Nüfus yoğunluğunun fazla olması"
+                ],
+                "correct_answer": "Su kaynaklarının bol ve dağınık olması",
+                "user_answer": "Tarım alanlarının geniş ve düz olması",
+                "category": "cografya",
+                "difficulty": "orta",
+                "topic": "türkiye'nin nüfus ve yerleşme",
+                "wrong_answer_explanation": "Dağınık yerleşme tipi, su kaynaklarının bol ve dağınık olduğu, tarım alanlarının engebeli ve parçalı olduğu bölgelerde (özellikle Karadeniz Bölgesi) yaygındır. Her ailenin kendi su kaynağına yakın ve tarım arazisine bitişik ev yapması bu yerleşme tipini ortaya çıkarır."
+            },
+            {
+                "question": "Türkiye'de 'çay' üretiminin sadece Doğu Karadeniz Bölgesi'nde yoğunlaşmasının temel nedeni aşağıdakilerden hangisidir?",
+                "options": [
+                    "Güneşlenme süresinin uzun olması",
+                    "Geniş ve düz tarım alanları",
+                    "Nüfus yoğunluğunun fazla olması",
+                    "Her mevsim yağış alması ve ılıman iklim",
+                    "Toprak verimliliğinin yüksek olması"
+                ],
+                "correct_answer": "Her mevsim yağış alması ve ılıman iklim",
+                "user_answer": "Güneşlenme süresinin uzun olması",
+                "category": "cografya",
+                "difficulty": "orta",
+                "topic": "tarım",
+                "wrong_answer_explanation": "Çay bitkisi, her mevsim yağış alan, ılıman ve nemli iklim koşullarını seven bir bitkidir. Türkiye'de bu koşulları en iyi sağlayan bölge Doğu Karadeniz (özellikle Rize) olduğu için çay üretimi bu bölgede yoğunlaşmıştır. Diğer seçenekler çay tarımı için belirleyici faktörler değildir."
+            },
+            {
+                "question": "Türkiye'de 'balıkçılık' faaliyetlerinin gelişmesini olumsuz etkileyen faktörler arasında aşağıdakilerden hangisi yer almaz?",
+                "options": [
+                    "Balık stoklarının azalması",
+                    "Kıyı balıkçılığının yaygın olması",
+                    "Kaçak ve bilinçsiz avlanma",
+                    "Deniz kirliliği",
+                    "Modern avlanma tekniklerinin yetersizliği"
+                ],
+                "correct_answer": "Kıyı balıkçılığının yaygın olması",
+                "user_answer": "Balık stoklarının azalması",
+                "category": "cografya",
+                "difficulty": "zor",
+                "topic": "hayvancılık",
+                "wrong_answer_explanation": "Kıyı balıkçılığının yaygın olması, balıkçılık faaliyetlerinin bir özelliğidir ve doğrudan olumsuz bir etki değildir. Deniz kirliliği, kaçak ve bilinçsiz avlanma, modern avlanma tekniklerinin yetersizliği ve balık stoklarının azalması ise Türkiye'de balıkçılık faaliyetlerini olumsuz etkileyen önemli faktörlerdir."
+            },
+            {
+                "question": "Türkiye'de 'kanyon vadiler'in en yaygın görüldüğü bölge aşağıdakilerden hangisidir?",
+                "options": [
+                    "Karadeniz Bölgesi",
+                    "Doğu Anadolu Bölgesi",
+                    "İç Anadolu Bölgesi",
+                    "Akdeniz Bölgesi (Toroslar)",
+                    "Ege Bölgesi"
+                ],
+                "correct_answer": "Akdeniz Bölgesi (Toroslar)",
+                "user_answer": "Karadeniz Bölgesi",
+                "category": "cografya",
+                "difficulty": "zor",
+                "topic": "türkiye'nin fiziki özellikleri",
+                "wrong_answer_explanation": "Kanyon vadiler, özellikle karstik arazilerde (kireçtaşı gibi eriyebilen kayaçlar) akarsuların derine aşındırmasıyla oluşan derin ve dar vadilerdir. Türkiye'de Akdeniz Bölgesi'ndeki Toros Dağları'nda (Göksu Kanyonu, Köprülü Kanyon gibi) yaygın olarak görülürler."
+            },
+            {
+                "question": "Türkiye'de 'Karadeniz Bölgesi'nde' tarım alanlarının dar ve parçalı olmasının temel nedeni aşağıdakilerden hangisidir?",
+                "options": [
+                    "Sanayinin gelişmiş olması",
+                    "Yer şekillerinin engebeli olması",
+                    "Nüfus yoğunluğunun fazla olması",
+                    "Toprak verimliliğinin düşük olması",
+                    "İklimin her mevsim yağışlı olması"
+                ],
+                "correct_answer": "Yer şekillerinin engebeli olması",
+                "user_answer": "Sanayinin gelişmiş olması",
+                "category": "cografya",
+                "difficulty": "zor",
+                "topic": "bölgeler coğrafyası",
+                "wrong_answer_explanation": "Karadeniz Bölgesi'nde dağların kıyıya paralel ve yüksek uzanması, vadilerin ve yamaçların fazla olması, tarım alanlarının dar ve parçalı olmasına neden olmuştur. Bu durum, tarımda makineleşmeyi de zorlaştırmaktadır. Toprak verimliliği ve iklim de etkili olsa da, asıl belirleyici faktör yer şekilleridir."
+            },
+            {
+                "question": "Türkiye'de 'konveksiyonel (yükselim) yağışlar'ın en belirgin özelliği ve en çok görüldüğü dönem aşağıdakilerden hangisidir?",
+                "options": [
+                    "Deniz üzerinden gelen nemli hava kütlelerinin soğumasıyla oluşur - Sonbahar",
+                    "Cephelerin karşılaşmasıyla oluşur - Kış",
+                    "Dağ yamaçları boyunca yükselen havanın soğumasıyla oluşur - Her mevsim",
+                    "Yüksek basınç alanlarının etkisiyle oluşur - Yaz",
+                    "Isınan havanın yükselip soğumasıyla oluşur - İlkbahar ve yaz başı"
+                ],
+                "correct_answer": "Isınan havanın yükselip soğumasıyla oluşur - İlkbahar ve yaz başı",
+                "user_answer": "Deniz üzerinden gelen nemli hava kütlelerinin soğumasıyla oluşur - Sonbahar",
+                "category": "cografya",
+                "difficulty": "zor",
+                "topic": "türkiye'nin iklimi ve bitki örtüsü",
+                "wrong_answer_explanation": "Konveksiyonel (yükselim) yağışlar, özellikle ilkbahar ve yaz başlarında, ısınan havanın yükselerek soğuması ve yoğuşması sonucu oluşur. İç Anadolu Bölgesi'nde 'Kırkikindi Yağışları' adıyla bilinir. Cephesel yağışlar kışın, orografik (yamaç) yağışlar ise Karadeniz'de her mevsim görülebilir."
+            },
+            {
+                "question": "Türkiye'nin 'mutlak (matematik) konumu' ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+                "options": [
+                    "Kuzey Yarım Küre'de yer alır.",
+                    "Gölge boyları hiçbir zaman sıfır olmaz.",
+                    "Başlangıç Meridyeni'nin doğusunda yer alır.",
+                    "En uzun gündüz süresi 21 Haziran'da yaşanır.",
+                    "Dört mevsim belirgin olarak yaşanır."
+                ],
+                "correct_answer": "Dört mevsim belirgin olarak yaşanır.",
+                "user_answer": "Kuzey Yarım Küre'de yer alır.",
+                "category": "cografya",
+                "difficulty": "zor",
+                "topic": "türkiye'nin coğrafi konumu",
+                "wrong_answer_explanation": "Türkiye'nin dört mevsimi belirgin olarak yaşaması, Orta Kuşak'ta yer almasının bir sonucudur ve bu göreceli (özel) konumla ilgilidir, mutlak (matematik) konumla doğrudan ilişkili değildir. Diğer seçenekler Türkiye'nin mutlak konumuyla ilgili doğru ifadelerdir."
+            },
+            {
+                "question": "Türkiye'de 'kağıt sanayisi'nin genellikle ormanlık alanlara yakın yerlerde kurulmasının temel nedeni aşağıdakilerden hangisidir?",
+                "options": [
+                    "İşgücü temininin kolay olması",
+                    "Ham maddenin (odun) çabuk bozulması ve taşıma maliyetinin yüksek olması",
+                    "Su kaynaklarının yeterliliği",
+                    "Enerji kaynaklarına yakınlık",
+                    "Pazar alanlarına yakınlık"
+                ],
+                "correct_answer": "Ham maddenin (odun) çabuk bozulması ve taşıma maliyetinin yüksek olması",
+                "user_answer": "İşgücü temininin kolay olması",
+                "category": "cografya",
+                "difficulty": "ösym sordu",
+                "topic": "sanayi ve endüstri",
+                "wrong_answer_explanation": "Kağıt sanayisi, ham maddesi olan odunun çabuk bozulabilen ve hacimli bir ürün olması nedeniyle taşıma maliyetlerinin yüksek olmasından dolayı genellikle ormanlık alanlara yakın yerlerde kurulur. Bu durum, ham maddeye yakınlık prensibiyle açıklanır."
+            },
+            {
+                "question": "Türkiye'de 'demir-çelik sanayisi'nin Karabük ve Ereğli'de yoğunlaşmasında aşağıdaki faktörlerden hangisi diğerlerine göre daha az etkili olmuştur?",
+                "options": [
+                    "Pazar alanlarına yakınlık",
+                    "Deniz yolu ulaşımının elverişliliği",
+                    "Su kaynaklarının yeterliliği",
+                    "Ham maddeye (demir cevheri) yakınlık",
+                    "Taşkömürü yataklarına yakınlık"
+                ],
+                "correct_answer": "Ham maddeye (demir cevheri) yakınlık",
+                "user_answer": "Pazar alanlarına yakınlık",
+                "category": "cografya",
+                "difficulty": "ösym sordu",
+                "topic": "sanayi ve endüstri",
+                "wrong_answer_explanation": "Karabük ve Ereğli'deki demir-çelik sanayisi, enerji kaynağı olan taşkömürü yataklarına (Zonguldak) yakınlık ve deniz yolu ulaşımının elverişliliği (limanlar) nedeniyle kurulmuştur. Su kaynakları ve pazar alanları da önemlidir. Ancak demir cevheri yatakları bu bölgelerde bulunmadığı için, ham maddeye yakınlık bu sanayinin burada kurulmasında belirleyici bir faktör olmamıştır. Demir cevheri Sivas (Divriği) ve Malatya (Hekimhan-Hasançelebi) gibi yerlerden taşınır."
+            },
+            {
+                "question": "Türkiye'de 'tütün' tarımının devlet kontrolünde olmasının temel nedeni aşağıdakilerden hangisidir?",
+                "options": [
+                    "Üretim alanlarını genişletmek",
+                    "Çiftçiyi desteklemek",
+                    "Kaliteyi korumak ve üretimi dengelemek",
+                    "İhracat gelirlerini artırmak",
+                    "Tüketimi artırmak"
+                ],
+                "correct_answer": "Kaliteyi korumak ve üretimi dengelemek",
+                "user_answer": "Üretim alanlarını genişletmek",
+                "category": "cografya",
+                "difficulty": "ösym sordu",
+                "topic": "tarım",
+                "wrong_answer_explanation": "Tütün tarımı, Türkiye'de devlet kontrolünde yapılan bir tarım faaliyetidir. Bunun temel nedeni, tütünün kalitesini korumak, üretim miktarını dengelemek ve kaçakçılığı önlemektir. Aşırı üretim veya kalitesiz ürünler, hem iç pazarı hem de ihracatı olumsuz etkileyebilir."
+            },
+            {
+                "question": "Hukuk kurallarının temel özelliklerinden biri olan 'yaptırım' (müeyyide) ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+                "options": [
+                    "Cezalandırma veya tazminat amacı taşır.",
+                    "Maddi bir zorlama içerir.",
+                    "Devlet gücüyle desteklenir.",
+                    "Hukuk kurallarına uyulmaması durumunda uygulanır.",
+                    "Sadece para cezası şeklinde olabilir."
+                ],
+                "correct_answer": "Sadece para cezası şeklinde olabilir.",
+                "user_answer": "Cezalandırma veya tazminat amacı taşır.",
+                "category": "vatandaslik",
+                "difficulty": "kolay",
+                "topic": "temel hukuk kavramları",
+                "wrong_answer_explanation": "Hukuk kurallarının yaptırımları sadece para cezası şeklinde olmaz; hapis cezası, iptal, cebri icra, tazminat gibi farklı şekillerde de karşımıza çıkabilir. Yaptırım, hukuk kuralına uyulmadığında devlet gücüyle uygulanan tepkidir."
+            },
+            {
+                "question": "Türk anayasa tarihinde 'Kanun-i Esasi' hangi yılda kabul edilmiştir?",
+                "options": [
+                    "1961",
+                    "1876",
+                    "1924",
+                    "1921",
+                    "1982"
+                ],
+                "correct_answer": "1876",
+                "user_answer": "1961",
+                "category": "vatandaslik",
+                "difficulty": "orta",
+                "topic": "türk anayasa tarihi",
+                "wrong_answer_explanation": "Kanun-i Esasi, Osmanlı Devleti'nin ilk anayasası olup 1876 yılında kabul edilmiştir. Diğer yıllar Cumhuriyet döneminin anayasalarına aittir."
+            },
+            {
+                "question": "Türk anayasa tarihinde, 'Çok Partili Hayata Geçiş'in ilk denemesinin yapıldığı anayasa aşağıdakilerden hangisidir?",
+                "options": [
+                    "1961 Anayasası",
+                    "1924 Anayasası",
+                    "1982 Anayasası",
+                    "1921 Teşkilat-ı Esasiye Kanunu",
+                    "Kanun-i Esasi (1876)"
+                ],
+                "correct_answer": "1924 Anayasası",
+                "user_answer": "1961 Anayasası",
+                "category": "vatandaslik",
+                "difficulty": "orta",
+                "topic": "türk anayasa tarihi",
+                "wrong_answer_explanation": "Türk anayasa tarihinde çok partili hayata geçişin ilk denemeleri 1924 Anayasası döneminde (Terakkiperver Cumhuriyet Fırkası ve Serbest Cumhuriyet Fırkası'nın kurulmasıyla) yaşanmıştır. 1961 Anayasası ise çok partili hayatın tam anlamıyla yerleştiği bir dönemin anayasasıdır."
+            },
+            {
+                "question": "1982 Anayasası'na göre, 'anayasanın üstünlüğü ve bağlayıcılığı' ilkesi ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+                "options": [
+                    "Sadece yasama organı anayasaya uymak zorundadır.",
+                    "Anayasa hükümleri, kanunlardan sonra gelir.",
+                    "Yasama, yürütme ve yargı organları anayasa hükümlerine uymak zorundadır.",
+                    "Uluslararası antlaşmalar anayasadan üstündür.",
+                    "Anayasa, sadece temel hak ve özgürlükleri düzenler."
+                ],
+                "correct_answer": "Yasama, yürütme ve yargı organları anayasa hükümlerine uymak zorundadır.",
+                "user_answer": "Sadece yasama organı anayasaya uymak zorundadır.",
+                "category": "vatandaslik",
+                "difficulty": "orta",
+                "topic": "anayasal kavramlar",
+                "wrong_answer_explanation": "1982 Anayasası'nın 11. maddesi 'Anayasa hükümleri, yasama, yürütme ve yargı organlarını, idare makamlarını ve diğer kuruluş ve kişileri bağlayan temel hukuk kurallarıdır.' der. Bu, anayasanın üstünlüğünü ve herkes için bağlayıcı olduğunu ifade eder."
+            },
+            {
+                "question": "Türkiye Büyük Millet Meclisi'nde 'Kanun Teklifi' verme yetkisi aşağıdakilerden hangisine aittir?",
+                "options": [
+                    "Danıştay",
+                    "Bakanlar Kurulu",
+                    "Cumhurbaşkanı",
+                    "Milletvekilleri",
+                    "Yargıtay"
+                ],
+                "correct_answer": "Milletvekilleri",
+                "user_answer": "Danıştay",
+                "category": "vatandaslik",
+                "difficulty": "zor",
+                "topic": "yasama",
+                "wrong_answer_explanation": "2017 Anayasa değişikliği ile Bakanlar Kurulu'nun kanun tasarısı sunma yetkisi kaldırılmış, kanun teklifi verme yetkisi sadece milletvekillerine tanınmıştır. Cumhurbaşkanlığı Kararnamesi çıkarma yetkisi Cumhurbaşkanı'na aittir."
+            },
+            {
+                "question": "Türkiye Büyük Millet Meclisi'nde 'Kanun Teklifi' verme yetkisi aşağıdakilerden hangisine aittir?",
+                "options": [
+                    "Bakanlar Kurulu",
+                    "Cumhurbaşkanı",
+                    "Danıştay",
+                    "Milletvekilleri",
+                    "Yargıtay"
+                ],
+                "correct_answer": "Milletvekilleri",
+                "user_answer": "Bakanlar Kurulu",
+                "category": "vatandaslik",
+                "difficulty": "zor",
+                "topic": "yasama",
+                "wrong_answer_explanation": "2017 Anayasa değişikliği ile Bakanlar Kurulu'nun kanun tasarısı sunma yetkisi kaldırılmış, kanun teklifi verme yetkisi sadece milletvekillerine tanınmıştır. Cumhurbaşkanlığı Kararnamesi çıkarma yetkisi Cumhurbaşkanı'na aittir."
+            },
+            {
+                "question": "İdare hukukunda 'Merkezi İdare'nin taşra teşkilatını oluşturan birimlerden biri aşağıdakilerden hangisidir?",
+                "options": [
+                    "Belediye",
+                    "Büyükşehir Belediyesi",
+                    "Köy",
+                    "Valilik",
+                    "İl Özel İdaresi"
+                ],
+                "correct_answer": "Valilik",
+                "user_answer": "Belediye",
+                "category": "vatandaslik",
+                "difficulty": "ösym sordu",
+                "topic": "idare hukuku",
+                "wrong_answer_explanation": "Merkezi idarenin taşra teşkilatını illerde Valilikler, ilçelerde Kaymakamlıklar oluşturur. İl Özel İdaresi, Belediye ve Köy ise 'Yerel Yönetimler' (Mahalli İdareler) grubunda yer alır. Büyükşehir Belediyesi de bir yerel yönetim birimidir."
+            },
+            {
+                "question": "2024 Paris Yaz Olimpiyatları'nda Türkiye'nin madalya kazandığı spor dallarından biri aşağıdakilerden hangisidir?",
+                "options": [
+                    "Basketbol",
+                    "Voleybol",
+                    "Tenis",
+                    "Yüzme",
+                    "Güreş"
+                ],
+                "correct_answer": "Güreş",
+                "user_answer": "Basketbol",
+                "category": "genelkultur",
+                "difficulty": "kolay",
+                "topic": "güncel bilgiler",
+                "wrong_answer_explanation": "Güreş, Türkiye'nin olimpiyatlarda en çok madalya kazandığı spor dallarından biridir. 2024 Paris Olimpiyatları'nda da güreşçilerimiz madalya kazanmıştır."
+            },
+            {
+                "question": "Türkiye'nin ilk astronotu kimdir?",
+                "options": [
+                    "Ayşe Can",
+                    "Alper Gezeravcı",
+                    "Özgür Gürbüz",
+                    "Deniz Yılmaz",
+                    "Cem Erman"
+                ],
+                "correct_answer": "Alper Gezeravcı",
+                "user_answer": "Ayşe Can",
+                "category": "genelkultur",
+                "difficulty": "orta",
+                "topic": "güncel bilgiler",
+                "wrong_answer_explanation": "Türkiye'nin ilk astronotu, 2024 yılında Uluslararası Uzay İstasyonu'na giden Alper Gezeravcı'dır. Bu, Türk uzay tarihinde önemli bir adımdır."
+            },
+            {
+                "question": "Basketbol tarihinde 'NBA'de en çok şampiyonluk kazanan takım aşağıdakilerden hangisidir?",
+                "options": [
+                    "Chicago Bulls",
+                    "San Antonio Spurs",
+                    "Golden State Warriors",
+                    "Los Angeles Lakers",
+                    "Boston Celtics"
+                ],
+                "correct_answer": "Boston Celtics",
+                "user_answer": "Chicago Bulls",
+                "category": "genelkultur",
+                "difficulty": "zor",
+                "topic": "spor",
+                "wrong_answer_explanation": "NBA tarihinde en çok şampiyonluk kazanan takım, 17 şampiyonlukla Boston Celtics'tir. Los Angeles Lakers da 17 şampiyonlukla ikinci sırayı paylaşmaktadır."
+            },
+            {
+                "question": "Futbol tarihinde 'Altın Top' (Ballon d'Or) ödülünü en çok kazanan futbolcu aşağıdakilerden hangisidir?",
+                "options": [
+                    "Diego Maradona",
+                    "Lionel Messi",
+                    "Michel Platini",
+                    "Cristiano Ronaldo",
+                    "Johan Cruyff"
+                ],
+                "correct_answer": "Lionel Messi",
+                "user_answer": "Diego Maradona",
+                "category": "genelkultur",
+                "difficulty": "zor",
+                "topic": "spor",
+                "wrong_answer_explanation": "Futbol tarihinde 'Altın Top' (Ballon d'Or) ödülünü en çok kazanan futbolcu Lionel Messi'dir. Kariyeri boyunca bu prestijli ödülü birçok kez kazanarak rekor kırmıştır."
+            },
+            {
+                "question": "Türkiye'de '2023 Vizyonu' kapsamında hedeflenen temel amaçlardan biri aşağıdakilerden hangisidir?",
+                "options": [
+                    "Uzayda koloni kurmak",
+                    "Nükleer enerjiye tamamen geçmek",
+                    "Tüm Avrupa ülkeleriyle serbest dolaşım sağlamak",
+                    "Tüm şehirleri akıllı şehir yapmak",
+                    "Dünyanın en büyük 10 ekonomisinden biri olmak"
+                ],
+                "correct_answer": "Dünyanın en büyük 10 ekonomisinden biri olmak",
+                "user_answer": "Uzayda koloni kurmak",
+                "category": "genelkultur",
+                "difficulty": "ösym sordu",
+                "topic": "karma/genel kültür",
+                "wrong_answer_explanation": "Türkiye'nin '2023 Vizyonu', Cumhuriyet'in 100. yılı için belirlenen hedefleri kapsar. Bu hedefler arasında dünyanın en büyük 10 ekonomisinden biri olmak, milli gelir seviyesini yükseltmek, ihracatı artırmak gibi ekonomik ve sosyal hedefler bulunmaktadır. Diğer seçenekler, bu vizyonun doğrudan temel hedefleri arasında yer almaz."
+            }
+        ]
+    },
+    {
+        "date": "2025-08-04 15:22:53",
+        "quiz_type": "Özel Deneme",
+        "category": "Karma",
+        "difficulty": "Özel Deneme",
+        "topic": "Karma",
+        "total_questions": 60,
+        "correct": 0,
+        "wrong": 0,
+        "unanswered": 60,
+        "net_score": 0.0,
+        "duration": "0:00:11",
+        "wrong_answers_details": []
+    },
+    {
+        "date": "2025-08-04 16:35:40",
+        "quiz_type": "Özel Deneme",
+        "category": "Karma",
+        "difficulty": "Özel Deneme",
+        "topic": "Karma",
+        "total_questions": 60,
+        "correct": 0,
+        "wrong": 0,
+        "unanswered": 60,
+        "net_score": 0.0,
+        "duration": "1:12:58",
+        "wrong_answers_details": []
+    },
+    {
+        "date": "2025-08-04 16:37:45",
+        "quiz_type": "Özel Deneme",
+        "category": "Karma",
+        "difficulty": "Özel Deneme",
+        "topic": "Karma",
+        "total_questions": 60,
+        "correct": 0,
+        "wrong": 0,
+        "unanswered": 60,
+        "net_score": 0.0,
+        "duration": "0:00:01",
+        "wrong_answers_details": []
+    }
+]
